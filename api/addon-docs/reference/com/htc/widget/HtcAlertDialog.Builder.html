@@ -1,0 +1,3561 @@
+<!DOCTYPE html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+
+  <meta name="description" content="Javadoc API documentation." />
+
+<link rel="shortcut icon" type="image/x-icon" href="https://www.htcdev.com/api/addon-docs/reference/favicon.ico" />
+<title>
+
+  HtcAlertDialog.Builder - HTC SDK Addon APIs.
+
+
+</title>
+<link href="../../../../assets/doclava-developer-docs.css" rel="stylesheet" type="text/css" />
+<link href="../../../../assets/customizations.css" rel="stylesheet" type="text/css" />
+<script src="../../../../assets/search_autocomplete.js" type="text/javascript"></script>
+<script src="../../../../assets/jquery-resizable.min.js" type="text/javascript"></script>
+<script src="../../../../assets/doclava-developer-docs.js" type="text/javascript"></script>
+<script src="../../../../assets/prettify.js" type="text/javascript"></script>
+<script type="text/javascript">
+  setToRoot("../../../", "../../../../assets/");
+</script>
+<script src="../../../../assets/doclava-developer-reference.js" type="text/javascript"></script>
+<script src="../../../../assets/navtree_data.js" type="text/javascript"></script>
+<script src="../../../../assets/customizations.js" type="text/javascript"></script>
+<noscript>
+  <style type="text/css">
+    html,body{overflow:auto;}
+    #body-content{position:relative; top:0;}
+    #doc-content{overflow:visible;border-left:3px solid #666;}
+    #side-nav{padding:0;}
+    #side-nav .toggle-list ul {display:block;}
+    #resize-packages-nav{border-bottom:3px solid #666;}
+  </style>
+</noscript>
+</head>
+
+<body class="2.0">
+
+<div id="header">
+    <div id="headerLeft">
+    
+    </div>
+    <div id="headerRight">
+      
+  <div id="search" >
+      <div id="searchForm">
+          <form accept-charset="utf-8" class="gsc-search-box" 
+                onsubmit="return submit_search()">
+            <table class="gsc-search-box" cellpadding="0" cellspacing="0"><tbody>
+                <tr>
+                  <td class="gsc-input">
+                    <input id="search_autocomplete" class="gsc-input" type="text" size="33" autocomplete="off"
+                      title="search developer docs" name="q"
+                      value="search developer docs"
+                      onFocus="search_focus_changed(this, true)"
+                      onBlur="search_focus_changed(this, false)"
+                      onkeydown="return search_changed(event, true, '../../../')"
+                      onkeyup="return search_changed(event, false, '../../../')" />
+                  <div id="search_filtered_div" class="no-display">
+                      <table id="search_filtered" cellspacing=0>
+                      </table>
+                  </div>
+                  </td>
+                  <td class="gsc-search-button">
+                    <input type="submit" value="Search" title="search" id="search-button" class="gsc-search-button" />
+                  </td>
+                  <td class="gsc-clear-button">
+                    <div title="clear results" class="gsc-clear-button">&nbsp;</div>
+                  </td>
+                </tr></tbody>
+              </table>
+          </form>
+      </div><!-- searchForm -->
+  </div><!-- search -->
+      
+        
+  <div id="api-level-toggle">
+    <input type="checkbox" id="apiLevelCheckbox" onclick="toggleApiLevelSelector(this)" />
+    <label for="apiLevelCheckbox" class="disabled">Filter by API Level: </label>
+    <select id="apiLevelSelector">
+      <!-- option elements added by buildApiLevelSelector() -->
+    </select>
+  </div>
+  <script>
+   var SINCE_DATA = [ '2.0', '2.1', '2.2', '4.0', '4.1', '4.2', '4.3', '4.4', '4.5', '4.6', '4.7', '4.8', '4.9', '4.10', '4.11', '4.12', '4.20' ];
+    
+    var SINCE_LABELS = [ '2.0', '2.1', '2.2', '4.0', '4.1', '4.2', '4.3', '4.4', '4.5', '4.6', '4.7', '4.8', '4.9', '4.10', '4.11', '4.12', '4.20' ];
+    buildApiLevelSelector();
+    addLoadEvent(changeApiLevel);
+  </script>
+
+
+      
+    </div>
+</div><!-- header -->
+
+
+  <div class="g-section g-tpl-240" id="body-content">
+    <div class="g-unit g-first side-nav-resizable" id="side-nav">
+      <div id="swapper">
+        <div id="nav-panels">
+          <div id="resize-packages-nav">
+            <div id="packages-nav">
+              <div id="index-links"><nobr>
+                <a href="../../../packages.html"  >Package Index</a> | 
+                <a href="../../../classes.html" >Class Index</a></nobr>
+              </div>
+              <ul>
+                
+    <li class="api apilevel-2.0">
+  <a href="../../../android/package-summary.html">android</a></li>
+
+    <li class="api apilevel-2.0">
+  <a href="../app/package-summary.html">com.htc.app</a></li>
+
+    <li class="api apilevel-2.0">
+  <a href="../content/package-summary.html">com.htc.content</a></li>
+    <li class="api apilevel-4.0">
+  <a href="../fragment/content/package-summary.html">com.htc.fragment.content</a></li>
+    <li class="api apilevel-4.0">
+  <a href="../fragment/widget/package-summary.html">com.htc.fragment.widget</a></li>
+    
+    <li class="api apilevel-">
+  <a href="../lockscreen/fusion/open/package-summary.html">com.htc.lockscreen.fusion.open</a></li>
+    <li class="api apilevel-">
+  <a href="../lockscreen/open/phone/package-summary.html">com.htc.lockscreen.open.phone</a></li>
+    
+    <li class="api apilevel-2.0">
+  <a href="../painting/engine/package-summary.html">com.htc.painting.engine</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../painting/engine/render/package-summary.html">com.htc.painting.engine.render</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../painting/engine/stroke/package-summary.html">com.htc.painting.engine.stroke</a></li>
+    <li class="api apilevel-4.2">
+  <a href="../painting/pal/package-summary.html">com.htc.painting.pal</a></li>
+    <li class="api apilevel-4.0">
+  <a href="../painting/penmenu/package-summary.html">com.htc.painting.penmenu</a></li>
+    <li class="api apilevel-4.0">
+  <a href="../painting/penmenu/highlight/package-summary.html">com.htc.painting.penmenu.highlight</a></li>
+    <li class="api apilevel-4.0">
+  <a href="../painting/penmenu15/package-summary.html">com.htc.painting.penmenu15</a></li>
+    <li class="api apilevel-4.8">
+  <a href="../painting/penmenu15/view/package-summary.html">com.htc.painting.penmenu15.view</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../painting/tool/pen/package-summary.html">com.htc.painting.tool.pen</a></li>
+    <li class="api apilevel-4.1">
+  <a href="../pen/package-summary.html">com.htc.pen</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../provider/package-summary.html">com.htc.provider</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../res/package-summary.html">com.htc.res</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../util/skin/package-summary.html">com.htc.util.skin</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../view/package-summary.html">com.htc.view</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../view/table/package-summary.html">com.htc.view.table</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../view/util/package-summary.html">com.htc.view.util</a></li>
+    <li class="selected api apilevel-2.0">
+  <a href="package-summary.html">com.htc.widget</a></li>
+              </ul><br/>
+            </div> <!-- end packages -->
+          </div> <!-- end resize-packages -->
+          <div id="classes-nav">
+            <ul>
+              
+    <li><h2>Interfaces</h2>
+      <ul>
+          <li class="api apilevel-"><a href="ActionBarContainer.OnResourceUpdateListener.html">ActionBarContainer.OnResourceUpdateListener</a></li>
+          <li class="api apilevel-4.0"><a href="HtcAbsListView.AddAnimationListener.html">HtcAbsListView.AddAnimationListener</a></li>
+          <li class="api apilevel-4.0"><a href="HtcAbsListView.DeleteAnimationListener.html">HtcAbsListView.DeleteAnimationListener</a></li>
+          <li class="api apilevel-2.0"><a href="HtcAbsListView.IntroAnimationListener.html">HtcAbsListView.IntroAnimationListener</a></li>
+          <li class="api apilevel-4.0"><a href="HtcAbsListView.MultiChoiceModeListener.html">HtcAbsListView.MultiChoiceModeListener</a></li>
+          <li class="api apilevel-2.0"><a href="HtcAbsListView.OnScrollListener.html">HtcAbsListView.OnScrollListener</a></li>
+          <li class="api apilevel-2.0"><a href="HtcAbsListView.RecyclerListener.html">HtcAbsListView.RecyclerListener</a></li>
+          <li class="api apilevel-4.0"><a href="HtcAbsListView.scrollToAddedPositionListener.html">HtcAbsListView.scrollToAddedPositionListener</a></li>
+          <li class="api apilevel-4.0"><a href="HtcAbsListView.SelectionBoundsAdjuster.html">HtcAbsListView.SelectionBoundsAdjuster</a></li>
+          <li class="api apilevel-2.0"><a href="HtcAdapterView.OnItemClickListener.html">HtcAdapterView.OnItemClickListener</a></li>
+          <li class="api apilevel-2.0"><a href="HtcAdapterView.OnItemLongClickListener.html">HtcAdapterView.OnItemLongClickListener</a></li>
+          <li class="api apilevel-2.0"><a href="HtcAdapterView.OnItemSelectedListener.html">HtcAdapterView.OnItemSelectedListener</a></li>
+          <li class="api apilevel-2.0"><a href="HtcDatePicker.OnDateChangedListener.html">HtcDatePicker.OnDateChangedListener</a></li>
+          <li class="api apilevel-2.0"><a href="HtcDatePickerDialog.OnDateSetListener.html">HtcDatePickerDialog.OnDateSetListener</a></li>
+          <li class="api apilevel-2.0"><a href="HtcNumberPicker.OnScrollIdleStateListener.html">HtcNumberPicker.OnScrollIdleStateListener</a></li>
+          <li class="api apilevel-2.0"><a href="HtcTimePicker.OnTimeSetListener.html">HtcTimePicker.OnTimeSetListener</a></li>
+          <li class="api apilevel-2.0"><a href="HtcTimePickerDialog.OnTimeSetListener.html">HtcTimePickerDialog.OnTimeSetListener</a></li>
+          <li class="api apilevel-4.7"><a href="QuickContactBadge.QueryCallback.html">QuickContactBadge.QueryCallback</a></li>
+      </ul>
+    </li>
+              
+    <li><h2>Classes</h2>
+      <ul>
+          <li class="api apilevel-"><a href="ActionBarContainer.html">ActionBarContainer</a></li>
+          <li class="api apilevel-"><a href="ActionBarContainer.LayoutParams.html">ActionBarContainer.LayoutParams</a></li>
+          <li class="api apilevel-"><a href="ActionBarDropDown.html">ActionBarDropDown</a></li>
+          <li class="api apilevel-"><a href="ActionBarDropDownSearch.html">ActionBarDropDownSearch</a></li>
+          <li class="api apilevel-"><a href="ActionBarExt.html">ActionBarExt</a></li>
+          <li class="api apilevel-"><a href="ActionBarItemView.html">ActionBarItemView</a></li>
+          <li class="api apilevel-"><a href="ActionBarQuickContact.html">ActionBarQuickContact</a></li>
+          <li class="api apilevel-"><a href="ActionBarSearch.html">ActionBarSearch</a></li>
+          <li class="api apilevel-"><a href="ActionBarText.html">ActionBarText</a></li>
+          <li class="api apilevel-2.0"><a href="CarouselActivity.html">CarouselActivity</a></li>
+          <li class="api apilevel-2.0"><a href="CarouselHost.html">CarouselHost</a></li>
+          <li class="api apilevel-2.0"><a href="CarouselWidget.html">CarouselWidget</a></li>
+          <li class="api apilevel-2.0"><a href="HtcAbsListView.html">HtcAbsListView</a></li>
+          <li class="api apilevel-2.0"><a href="HtcAbsListView.LayoutParams.html">HtcAbsListView.LayoutParams</a></li>
+          <li class="api apilevel-2.0"><a href="HtcAdapterView.html">HtcAdapterView</a>&lt;T&nbsp;extends&nbsp;<a href="http://developer.android.com/reference/android/widget/Adapter.html">Adapter</a>&gt;</li>
+          <li class="api apilevel-2.0"><a href="HtcAdapterView.AdapterContextMenuInfo.html">HtcAdapterView.AdapterContextMenuInfo</a></li>
+          <li class="api apilevel-2.0"><a href="HtcAlertDialog.html">HtcAlertDialog</a></li>
+          <li class="selected api apilevel-2.0"><a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></li>
+          <li class="api apilevel-2.0"><a href="HtcDatePicker.html">HtcDatePicker</a></li>
+          <li class="api apilevel-2.0"><a href="HtcDatePickerDialog.html">HtcDatePickerDialog</a></li>
+          <li class="api apilevel-2.0"><a href="HtcListView.html">HtcListView</a></li>
+          <li class="api apilevel-4.0"><a href="HtcListView.FixedViewInfo.html">HtcListView.FixedViewInfo</a></li>
+          <li class="api apilevel-2.0"><a href="HtcNumberPicker.html">HtcNumberPicker</a></li>
+          <li class="api apilevel-2.0"><a href="HtcTimePicker.html">HtcTimePicker</a></li>
+          <li class="api apilevel-2.0"><a href="HtcTimePickerDialog.html">HtcTimePickerDialog</a></li>
+          <li class="api apilevel-2.0"><a href="MyTableView.html">MyTableView</a></li>
+          <li class="api apilevel-2.0"><a href="QuickContactBadge.html">QuickContactBadge</a></li>
+          <li class="api apilevel-2.0"><a href="TableViewScrollControl.html">TableViewScrollControl</a></li>
+      </ul>
+    </li>
+              
+              
+    <li><h2>Enums</h2>
+      <ul>
+          <li class="api apilevel-2.0"><a href="HtcAdapterView.ListStyle.html">HtcAdapterView.ListStyle</a></li>
+      </ul>
+    </li>
+              
+              
+            </ul><br/>
+          </div><!-- end classes -->
+        </div><!-- end nav-panels -->
+        <div id="nav-tree" style="display:none">
+          <div id="index-links"><nobr>
+            <a href="../../../packages.html"  >Package Index</a> | 
+            <a href="../../../classes.html" >Class Index</a></nobr>
+          </div>
+        </div><!-- end nav-tree -->
+      </div><!-- end swapper -->
+    </div> <!-- end side-nav -->
+    <script>
+      if (!isMobile) {
+        $("<a href='HtcAlertDialog.Builder.html#' id='nav-swap' onclick='swapNav();return false;' style='font-size:10px;line-height:9px;margin-left:1em;text-decoration:none;'><span id='tree-link'>Use Tree Navigation</span><span id='panel-link' style='display:none'>Use Panel Navigation</span></a>").appendTo("#side-nav");
+        chooseDefaultNav();
+        if ($("#nav-tree").is(':visible')) {
+          init_default_navtree("../../../");
+        } else {
+          addLoadEvent(function() {
+            scrollIntoView("packages-nav");
+            scrollIntoView("classes-nav");
+          });
+        }
+        $("#swapper").css({borderBottom:"2px solid #aaa"});
+      } else {
+        swapNav(); // tree view should be used on mobile
+      }
+    </script>
+
+
+
+<div class="g-unit" id="doc-content">
+
+<div id="api-info-block">
+
+
+
+  
+   
+  
+  
+  
+  
+
+
+<div class="sum-details-links">
+
+
+Summary:
+
+
+
+
+
+
+
+  <a href="HtcAlertDialog.Builder.html#lfields">Fields</a>
+  
+
+
+
+  &#124; <a href="HtcAlertDialog.Builder.html#pubctors">Ctors</a>
+  
+
+
+
+  &#124; <a href="HtcAlertDialog.Builder.html#pubmethods">Methods</a>
+  
+
+
+
+  &#124; <a href="HtcAlertDialog.Builder.html#inhmethods">Inherited Methods</a>
+
+&#124; <a href="HtcAlertDialog.Builder.html#" onclick="return toggleAllClassInherited()" id="toggleAllClassInherited">[Expand All]</a>
+
+</div><!-- end sum-details-links -->
+<div class="api-level">
+  
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+
+  
+  
+
+</div>
+</div><!-- end api-info-block -->
+
+
+<!-- ======== START OF CLASS DATA ======== -->
+
+<div id="jd-header">
+    public
+    static 
+     
+    
+    class
+<h1>HtcAlertDialog.Builder</h1>
+
+
+
+  
+    extends <a href="http://developer.android.com/reference/java/lang/Object.html">Object</a><br/>
+  
+  
+  
+
+  
+  
+  
+
+
+</div><!-- end header -->
+
+<div id="naMessage"></div>
+
+<div id="jd-content" class="api apilevel-2.0">
+<table class="jd-inheritance-table">
+
+
+    <tr>
+         	
+        <td colspan="2" class="jd-inheritance-class-cell"><a href="http://developer.android.com/reference/java/lang/Object.html">java.lang.Object</a></td>
+    </tr>
+    
+
+    <tr>
+        
+            <td class="jd-inheritance-space">&nbsp;&nbsp;&nbsp;&#x21b3;</td>
+         	
+        <td colspan="1" class="jd-inheritance-class-cell">com.htc.widget.HtcAlertDialog.Builder</td>
+    </tr>
+    
+
+</table>
+
+
+
+
+
+
+
+<div class="jd-descr">
+
+
+
+
+
+
+</div><!-- jd-descr -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="jd-descr">
+
+
+<h2>Summary</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- =========== FIELD SUMMARY =========== -->
+<table id="lfields" class="jd-sumtable"><tr><th colspan="12">Fields</th></tr>
+
+
+    
+      <tr class="alt-color api apilevel-2.0" >
+          <td class="jd-typecol"><nobr>
+          protected
+          
+          final
+          <a href="../app/HtcAlertController.AlertParams.html">HtcAlertController.AlertParams</a></nobr></td>
+          <td class="jd-linkcol"><a href="HtcAlertDialog.Builder.html#P">P</a></td>
+          <td class="jd-descrcol" width="100%"></td>
+      </tr>
+      
+    
+
+</table>
+
+
+
+
+
+
+
+<!-- ======== CONSTRUCTOR SUMMARY ======== -->
+<table id="pubctors" class="jd-sumtable"><tr><th colspan="12">Public Constructors</th></tr>
+
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            </nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#HtcAlertDialog.Builder(android.content.Context)">HtcAlertDialog.Builder</a></span>(<a href="http://developer.android.com/reference/android/content/Context.html">Context</a> context)</nobr>
+        
+        <div class="jd-descrdiv">Constructor using a context for this builder and the <code><a href="HtcAlertDialog.html">HtcAlertDialog</a></code> it creates.</div>
+  
+  </td></tr>
+
+
+
+</table>
+
+
+
+
+
+
+<!-- ========== METHOD SUMMARY =========== -->
+<table id="pubmethods" class="jd-sumtable"><tr><th colspan="12">Public Methods</th></tr>
+
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.html">HtcAlertDialog</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#create()">create</a></span>()</nobr>
+        
+        <div class="jd-descrdiv">Creates a <code><a href="HtcAlertDialog.html">HtcAlertDialog</a></code> with the arguments supplied to this builder.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setAdapter(android.widget.ListAdapter, android.content.DialogInterface.OnClickListener)">setAdapter</a></span>(<a href="http://developer.android.com/reference/android/widget/ListAdapter.html">ListAdapter</a> adapter, <a href="http://developer.android.com/reference/android/content/DialogInterface.OnClickListener.html">DialogInterface.OnClickListener</a> listener)</nobr>
+        
+        <div class="jd-descrdiv">Sets a list of items, which are supplied by the given <code><a href="http://developer.android.com/reference/android/widget/ListAdapter.html">ListAdapter</a></code>, to be
+ displayed in the dialog as the content, you will be notified of the
+ selected item via the supplied listener.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setCancelable(boolean)">setCancelable</a></span>(boolean cancelable)</nobr>
+        
+        <div class="jd-descrdiv">Sets whether the dialog is cancelable or not default is true.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setCursor(android.database.Cursor, android.content.DialogInterface.OnClickListener, java.lang.String)">setCursor</a></span>(<a href="http://developer.android.com/reference/android/database/Cursor.html">Cursor</a> cursor, <a href="http://developer.android.com/reference/android/content/DialogInterface.OnClickListener.html">DialogInterface.OnClickListener</a> listener, <a href="http://developer.android.com/reference/java/lang/String.html">String</a> labelColumn)</nobr>
+        
+        <div class="jd-descrdiv">Sets a list of items, which are supplied by the given <code><a href="http://developer.android.com/reference/android/database/Cursor.html">Cursor</a></code>, to be
+ displayed in the dialog as the content, you will be notified of the
+ selected item via the supplied listener.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setCustomTitle(android.view.View)">setCustomTitle</a></span>(<a href="http://developer.android.com/reference/android/view/View.html">View</a> customTitleView)</nobr>
+        
+        <div class="jd-descrdiv">Sets the title using the custom view <code>customTitleView</code>.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setIcon(android.graphics.drawable.Drawable)">setIcon</a></span>(<a href="http://developer.android.com/reference/android/graphics/drawable/Drawable.html">Drawable</a> icon)</nobr>
+        
+        <div class="jd-descrdiv">Sets the <code><a href="http://developer.android.com/reference/android/graphics/drawable/Drawable.html">Drawable</a></code> to be used in the title.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setIcon(int)">setIcon</a></span>(int iconId)</nobr>
+        
+        <div class="jd-descrdiv">Sets the resource id of the <code><a href="http://developer.android.com/reference/android/graphics/drawable/Drawable.html">Drawable</a></code> to be used in the title.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setInverseBackgroundForced(boolean)">setInverseBackgroundForced</a></span>(boolean useInverseBackground)</nobr>
+        
+        <div class="jd-descrdiv">Sets the Dialog to use the inverse background, regardless of what the
+ contents is.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-4.8" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setIsAutoMotive(boolean)">setIsAutoMotive</a></span>(boolean b)</nobr>
+        
+        <div class="jd-descrdiv">This api is for enable AutoMotive mode
+ When you call this api, your activity must lock at landscape mode always.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setItems(int, android.content.DialogInterface.OnClickListener)">setItems</a></span>(int itemsId, <a href="http://developer.android.com/reference/android/content/DialogInterface.OnClickListener.html">DialogInterface.OnClickListener</a> listener)</nobr>
+        
+        <div class="jd-descrdiv">Sets a list of items to be displayed in the dialog as the content, you will be notified of the
+ selected item via the supplied listener.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setItems(java.lang.CharSequence[], android.content.DialogInterface.OnClickListener)">setItems</a></span>(<a href="http://developer.android.com/reference/java/lang/CharSequence.html">CharSequence[]</a> items, <a href="http://developer.android.com/reference/android/content/DialogInterface.OnClickListener.html">DialogInterface.OnClickListener</a> listener)</nobr>
+        
+        <div class="jd-descrdiv">Sets a list of items to be displayed in the dialog as the content, you will be notified of the
+ selected item via the supplied listener.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setMessage(java.lang.CharSequence, int)">setMessage</a></span>(<a href="http://developer.android.com/reference/java/lang/CharSequence.html">CharSequence</a> message, int nAutoLinkMask)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setMessage(java.lang.CharSequence)">setMessage</a></span>(<a href="http://developer.android.com/reference/java/lang/CharSequence.html">CharSequence</a> message)</nobr>
+        
+        <div class="jd-descrdiv">Sets the message to display.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setMessage(int)">setMessage</a></span>(int messageId)</nobr>
+        
+        <div class="jd-descrdiv">Sets the message to display using the given resource id.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setMultiChoiceItems(java.lang.CharSequence[], boolean[], android.content.DialogInterface.OnMultiChoiceClickListener)">setMultiChoiceItems</a></span>(<a href="http://developer.android.com/reference/java/lang/CharSequence.html">CharSequence[]</a> items, boolean[] checkedItems, <a href="http://developer.android.com/reference/android/content/DialogInterface.OnMultiChoiceClickListener.html">DialogInterface.OnMultiChoiceClickListener</a> listener)</nobr>
+        
+        <div class="jd-descrdiv">Sets a list of items to be displayed in the dialog as the content,
+ you will be notified of the selected item via the supplied listener.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setMultiChoiceItems(android.database.Cursor, java.lang.String, java.lang.String, android.content.DialogInterface.OnMultiChoiceClickListener)">setMultiChoiceItems</a></span>(<a href="http://developer.android.com/reference/android/database/Cursor.html">Cursor</a> cursor, <a href="http://developer.android.com/reference/java/lang/String.html">String</a> isCheckedColumn, <a href="http://developer.android.com/reference/java/lang/String.html">String</a> labelColumn, <a href="http://developer.android.com/reference/android/content/DialogInterface.OnMultiChoiceClickListener.html">DialogInterface.OnMultiChoiceClickListener</a> listener)</nobr>
+        
+        <div class="jd-descrdiv">Sets a list of items to be displayed in the dialog as the content,
+ you will be notified of the selected item via the supplied listener.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setMultiChoiceItems(int, boolean[], android.content.DialogInterface.OnMultiChoiceClickListener)">setMultiChoiceItems</a></span>(int itemsId, boolean[] checkedItems, <a href="http://developer.android.com/reference/android/content/DialogInterface.OnMultiChoiceClickListener.html">DialogInterface.OnMultiChoiceClickListener</a> listener)</nobr>
+        
+        <div class="jd-descrdiv">Sets a list of items to be displayed in the dialog as the content,
+ you will be notified of the selected item via the supplied listener.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setNegativeButton(java.lang.CharSequence, android.content.DialogInterface.OnClickListener)">setNegativeButton</a></span>(<a href="http://developer.android.com/reference/java/lang/CharSequence.html">CharSequence</a> text, <a href="http://developer.android.com/reference/android/content/DialogInterface.OnClickListener.html">DialogInterface.OnClickListener</a> listener)</nobr>
+        
+        <div class="jd-descrdiv">Sets a listener to be invoked when the negative button of the dialog is pressed.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setNegativeButton(int, android.content.DialogInterface.OnClickListener)">setNegativeButton</a></span>(int textId, <a href="http://developer.android.com/reference/android/content/DialogInterface.OnClickListener.html">DialogInterface.OnClickListener</a> listener)</nobr>
+        
+        <div class="jd-descrdiv">Sets a listener to be invoked when the negative button of the dialog is pressed.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setNegativeButtonDisabled(boolean)">setNegativeButtonDisabled</a></span>(boolean disabled)</nobr>
+        
+        <div class="jd-descrdiv">Disables the Dialog negative button</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setNeutralButton(int, android.content.DialogInterface.OnClickListener)">setNeutralButton</a></span>(int textId, <a href="http://developer.android.com/reference/android/content/DialogInterface.OnClickListener.html">DialogInterface.OnClickListener</a> listener)</nobr>
+        
+        <div class="jd-descrdiv">Sets a listener to be invoked when the neutral button of the dialog is pressed.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setNeutralButton(java.lang.CharSequence, android.content.DialogInterface.OnClickListener)">setNeutralButton</a></span>(<a href="http://developer.android.com/reference/java/lang/CharSequence.html">CharSequence</a> text, <a href="http://developer.android.com/reference/android/content/DialogInterface.OnClickListener.html">DialogInterface.OnClickListener</a> listener)</nobr>
+        
+        <div class="jd-descrdiv">Sets a listener to be invoked when the neutral button of the dialog is pressed.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setNeutralButtonDisabled(boolean)">setNeutralButtonDisabled</a></span>(boolean disabled)</nobr>
+        
+        <div class="jd-descrdiv">Disables the Dialog neutral button</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setOnCancelListener(android.content.DialogInterface.OnCancelListener)">setOnCancelListener</a></span>(<a href="http://developer.android.com/reference/android/content/DialogInterface.OnCancelListener.html">DialogInterface.OnCancelListener</a> onCancelListener)</nobr>
+        
+        <div class="jd-descrdiv">Sets the callback that will be called if the dialog is canceled.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setOnItemSelectedListener(android.widget.AdapterView.OnItemSelectedListener)">setOnItemSelectedListener</a></span>(<a href="http://developer.android.com/reference/android/widget/AdapterView.OnItemSelectedListener.html">AdapterView.OnItemSelectedListener</a> listener)</nobr>
+        
+        <div class="jd-descrdiv">Sets a listener to be invoked when an item in the list is selected.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setOnKeyListener(android.content.DialogInterface.OnKeyListener)">setOnKeyListener</a></span>(<a href="http://developer.android.com/reference/android/content/DialogInterface.OnKeyListener.html">DialogInterface.OnKeyListener</a> onKeyListener)</nobr>
+        
+        <div class="jd-descrdiv">Sets the callback that will be called if a key is dispatched to the dialog.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setPositiveButton(int, android.content.DialogInterface.OnClickListener)">setPositiveButton</a></span>(int textId, <a href="http://developer.android.com/reference/android/content/DialogInterface.OnClickListener.html">DialogInterface.OnClickListener</a> listener)</nobr>
+        
+        <div class="jd-descrdiv">Sets a listener to be invoked when the positive button of the dialog is pressed.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setPositiveButton(java.lang.CharSequence, android.content.DialogInterface.OnClickListener)">setPositiveButton</a></span>(<a href="http://developer.android.com/reference/java/lang/CharSequence.html">CharSequence</a> text, <a href="http://developer.android.com/reference/android/content/DialogInterface.OnClickListener.html">DialogInterface.OnClickListener</a> listener)</nobr>
+        
+        <div class="jd-descrdiv">Sets a listener to be invoked when the positive button of the dialog is pressed.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setPositiveButtonDisabled(boolean)">setPositiveButtonDisabled</a></span>(boolean disabled)</nobr>
+        
+        <div class="jd-descrdiv">Disables the Dialog positive button</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setSingleChoiceItems(java.lang.CharSequence[], int, android.content.DialogInterface.OnClickListener)">setSingleChoiceItems</a></span>(<a href="http://developer.android.com/reference/java/lang/CharSequence.html">CharSequence[]</a> items, int checkedItem, <a href="http://developer.android.com/reference/android/content/DialogInterface.OnClickListener.html">DialogInterface.OnClickListener</a> listener)</nobr>
+        
+        <div class="jd-descrdiv">Sets a list of items to be displayed in the dialog as the content, you will be notified of
+ the selected item via the supplied listener.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setSingleChoiceItems(android.widget.ListAdapter, int, android.content.DialogInterface.OnClickListener)">setSingleChoiceItems</a></span>(<a href="http://developer.android.com/reference/android/widget/ListAdapter.html">ListAdapter</a> adapter, int checkedItem, <a href="http://developer.android.com/reference/android/content/DialogInterface.OnClickListener.html">DialogInterface.OnClickListener</a> listener)</nobr>
+        
+        <div class="jd-descrdiv">Sets a list of items to be displayed in the dialog as the content, you will be notified of
+ the selected item via the supplied listener.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setSingleChoiceItems(int, int, android.content.DialogInterface.OnClickListener)">setSingleChoiceItems</a></span>(int itemsId, int checkedItem, <a href="http://developer.android.com/reference/android/content/DialogInterface.OnClickListener.html">DialogInterface.OnClickListener</a> listener)</nobr>
+        
+        <div class="jd-descrdiv">Sets a list of items to be displayed in the dialog as the content, you will be notified of
+ the selected item via the supplied listener.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setSingleChoiceItems(android.database.Cursor, int, java.lang.String, android.content.DialogInterface.OnClickListener)">setSingleChoiceItems</a></span>(<a href="http://developer.android.com/reference/android/database/Cursor.html">Cursor</a> cursor, int checkedItem, <a href="http://developer.android.com/reference/java/lang/String.html">String</a> labelColumn, <a href="http://developer.android.com/reference/android/content/DialogInterface.OnClickListener.html">DialogInterface.OnClickListener</a> listener)</nobr>
+        
+        <div class="jd-descrdiv">Sets a list of items to be displayed in the dialog as the content, you will be notified of
+ the selected item via the supplied listener.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setTitle(java.lang.CharSequence)">setTitle</a></span>(<a href="http://developer.android.com/reference/java/lang/CharSequence.html">CharSequence</a> title)</nobr>
+        
+        <div class="jd-descrdiv">Sets the title displayed in the <code><a href="http://developer.android.com/reference/android/app/Dialog.html">Dialog</a></code>.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setTitle(int)">setTitle</a></span>(int titleId)</nobr>
+        
+        <div class="jd-descrdiv">Sets the title using the given resource id.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setTitleCenterEnabled(boolean)">setTitleCenterEnabled</a></span>(boolean enable)</nobr>
+        
+        <div class="jd-descrdiv">Sets the Dialog to enable title center</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setTitleDividerVisible(boolean)">setTitleDividerVisible</a></span>(boolean visible)</nobr>
+        
+        <div class="jd-descrdiv">Sets the Dialog title divider visibility</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-4.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setView(android.view.View, int, int, int, int)">setView</a></span>(<a href="http://developer.android.com/reference/android/view/View.html">View</a> view, int viewSpacingLeft, int viewSpacingTop, int viewSpacingRight, int viewSpacingBottom)</nobr>
+        
+        <div class="jd-descrdiv">Sets a custom view to be the contents of the Dialog, specifying the
+ spacing to appear around that view.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#setView(android.view.View)">setView</a></span>(<a href="http://developer.android.com/reference/android/view/View.html">View</a> view)</nobr>
+        
+        <div class="jd-descrdiv">Sets a custom view to be the contents of the Dialog.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="HtcAlertDialog.html">HtcAlertDialog</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="HtcAlertDialog.Builder.html#show()">show</a></span>()</nobr>
+        
+        <div class="jd-descrdiv">Creates a <code><a href="HtcAlertDialog.html">HtcAlertDialog</a></code> with the arguments supplied to this builder and
+ <code><a href="http://developer.android.com/reference/android/app/Dialog.html#show()">show()</a></code>'s the dialog.</div>
+  
+  </td></tr>
+
+
+
+</table>
+
+
+
+
+
+
+
+<!-- ========== METHOD SUMMARY =========== -->
+<table id="inhmethods" class="jd-sumtable"><tr><th>
+  <a href="HtcAlertDialog.Builder.html#" class="toggle-all" onclick="return toggleAllInherited(this, null)">[Expand]</a>
+  <div style="clear:left;">Inherited Methods</div></th></tr>
+
+
+<tr class="api apilevel-" >
+<td colspan="12">
+  <a href="HtcAlertDialog.Builder.html#" onclick="return toggleInherited(this, null)" id="inherited-methods-java.lang.Object" class="jd-expando-trigger closed"
+          ><img id="inherited-methods-java.lang.Object-trigger"
+          src="../../../../assets/images/triangle-closed.png"
+          class="jd-expando-trigger-img" /></a>
+From class
+
+  <a href="http://developer.android.com/reference/java/lang/Object.html">java.lang.Object</a>
+
+<div id="inherited-methods-java.lang.Object">
+  <div id="inherited-methods-java.lang.Object-list"
+        class="jd-inheritedlinks">
+  </div>
+  <div id="inherited-methods-java.lang.Object-summary" style="display: none;">
+    <table class="jd-sumtable-expando">
+    
+
+
+	 
+    <tr class="alt-color api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="http://developer.android.com/reference/java/lang/Object.html">Object</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">clone</span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            boolean</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">equals</span>(<a href="http://developer.android.com/reference/java/lang/Object.html">Object</a> arg0)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">finalize</span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            final
+            
+            
+            <a href="http://developer.android.com/reference/java/lang/Class.html">Class</a>&lt;?&gt;</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">getClass</span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            int</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">hashCode</span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            final
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">notify</span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            final
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">notifyAll</span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="http://developer.android.com/reference/java/lang/String.html">String</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">toString</span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            final
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">wait</span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            final
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">wait</span>(long arg0, int arg1)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            final
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">wait</span>(long arg0)</nobr>
+        
+  </td></tr>
+
+
+</table>
+  </div>
+</div>
+</td></tr>
+
+
+</table>
+
+
+</div><!-- jd-descr (summary) -->
+
+<!-- Details -->
+
+
+
+
+
+
+
+
+<!-- XML Attributes -->
+
+
+<!-- Enum Values -->
+
+
+<!-- Constants -->
+
+
+<!-- Fields -->
+
+
+<!-- ========= FIELD DETAIL ======== -->
+<h2>Fields</h2>
+
+
+
+
+<A NAME="P"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        protected 
+         
+        final 
+        <a href="../app/HtcAlertController.AlertParams.html">HtcAlertController.AlertParams</a>
+      </span>
+        P
+    </h4>
+      <div class="api-level">
+        
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    
+    </div>
+</div>
+
+
+
+
+<!-- Public ctors -->
+
+
+<!-- ========= CONSTRUCTOR DETAIL ======== -->
+<h2>Public Constructors</h2>
+
+
+
+<A NAME="HtcAlertDialog.Builder(android.content.Context)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        
+      </span>
+      <span class="sympad">HtcAlertDialog.Builder</span>
+      <span class="normal">(<a href="http://developer.android.com/reference/android/content/Context.html">Context</a> context)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Constructor using a context for this builder and the <code><a href="HtcAlertDialog.html">HtcAlertDialog</a></code> it creates.
+</p></div>
+
+    </div>
+</div>
+
+
+
+
+
+<!-- ========= CONSTRUCTOR DETAIL ======== -->
+<!-- Protected ctors -->
+
+
+
+<!-- ========= METHOD DETAIL ======== -->
+<!-- Public methdos -->
+
+<h2>Public Methods</h2>
+
+
+
+<A NAME="create()"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.html">HtcAlertDialog</a>
+      </span>
+      <span class="sympad">create</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Creates a <code><a href="HtcAlertDialog.html">HtcAlertDialog</a></code> with the arguments supplied to this builder. It does not
+ <code><a href="http://developer.android.com/reference/android/app/Dialog.html#show()">show()</a></code> the dialog. This allows the user to do any extra processing
+ before displaying the dialog. Use <code><a href="HtcAlertDialog.Builder.html#show()">show()</a></code> if you don't have any other processing
+ to do and want this to be created and displayed.
+</p></div>
+
+    </div>
+</div>
+
+
+<A NAME="setAdapter(android.widget.ListAdapter, android.content.DialogInterface.OnClickListener)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setAdapter</span>
+      <span class="normal">(<a href="http://developer.android.com/reference/android/widget/ListAdapter.html">ListAdapter</a> adapter, <a href="http://developer.android.com/reference/android/content/DialogInterface.OnClickListener.html">DialogInterface.OnClickListener</a> listener)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Sets a list of items, which are supplied by the given <code><a href="http://developer.android.com/reference/android/widget/ListAdapter.html">ListAdapter</a></code>, to be
+ displayed in the dialog as the content, you will be notified of the
+ selected item via the supplied listener.</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>adapter</td>
+          <td>The <code><a href="http://developer.android.com/reference/android/widget/ListAdapter.html">ListAdapter</a></code> to supply the list of items</td>
+        </tr>
+        <tr>
+          <th>listener</td>
+          <td>The listener that will be called when an item is clicked.</td>
+        </tr>
+      </table>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set methods
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setCancelable(boolean)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setCancelable</span>
+      <span class="normal">(boolean cancelable)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Sets whether the dialog is cancelable or not default is true.</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set methods
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setCursor(android.database.Cursor, android.content.DialogInterface.OnClickListener, java.lang.String)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setCursor</span>
+      <span class="normal">(<a href="http://developer.android.com/reference/android/database/Cursor.html">Cursor</a> cursor, <a href="http://developer.android.com/reference/android/content/DialogInterface.OnClickListener.html">DialogInterface.OnClickListener</a> listener, <a href="http://developer.android.com/reference/java/lang/String.html">String</a> labelColumn)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Sets a list of items, which are supplied by the given <code><a href="http://developer.android.com/reference/android/database/Cursor.html">Cursor</a></code>, to be
+ displayed in the dialog as the content, you will be notified of the
+ selected item via the supplied listener.</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>cursor</td>
+          <td>The <code><a href="http://developer.android.com/reference/android/database/Cursor.html">Cursor</a></code> to supply the list of items</td>
+        </tr>
+        <tr>
+          <th>listener</td>
+          <td>The listener that will be called when an item is clicked.</td>
+        </tr>
+        <tr>
+          <th>labelColumn</td>
+          <td>The column name on the cursor containing the string to display
+          in the label.</td>
+        </tr>
+      </table>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set methods
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setCustomTitle(android.view.View)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setCustomTitle</span>
+      <span class="normal">(<a href="http://developer.android.com/reference/android/view/View.html">View</a> customTitleView)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Sets the title using the custom view <code>customTitleView</code>. The
+ methods <code><a href="HtcAlertDialog.Builder.html#setTitle(int)">setTitle(int)</a></code> and <code><a href="HtcAlertDialog.Builder.html#setIcon(int)">setIcon(int)</a></code> should be
+ sufficient for most titles, but this is provided if the title needs
+ more customization. Using this will replace the title and icon set
+ via the other methods.</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>customTitleView</td>
+          <td>The custom view to use as the title.</td>
+        </tr>
+      </table>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set methods
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setIcon(android.graphics.drawable.Drawable)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setIcon</span>
+      <span class="normal">(<a href="http://developer.android.com/reference/android/graphics/drawable/Drawable.html">Drawable</a> icon)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Sets the <code><a href="http://developer.android.com/reference/android/graphics/drawable/Drawable.html">Drawable</a></code> to be used in the title.</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set methods
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setIcon(int)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setIcon</span>
+      <span class="normal">(int iconId)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Sets the resource id of the <code><a href="http://developer.android.com/reference/android/graphics/drawable/Drawable.html">Drawable</a></code> to be used in the title.</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set methods
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setInverseBackgroundForced(boolean)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setInverseBackgroundForced</span>
+      <span class="normal">(boolean useInverseBackground)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Sets the Dialog to use the inverse background, regardless of what the
+ contents is.</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>useInverseBackground</td>
+          <td>Whether to use the inverse background</td>
+        </tr>
+      </table>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set methods
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setIsAutoMotive(boolean)"></A>
+
+<div class="jd-details api apilevel-4.8"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setIsAutoMotive</span>
+      <span class="normal">(boolean b)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level4.8">API Level 4.8</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>This api is for enable AutoMotive mode
+ When you call this api, your activity must lock at landscape mode always.
+ otherwise will have exception.
+ And you also can not call this at landscape and rotate your activity to portrait mode.
+ This will cause HtcAlertDialog truncate.
+</p></div>
+
+    </div>
+</div>
+
+
+<A NAME="setItems(int, android.content.DialogInterface.OnClickListener)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setItems</span>
+      <span class="normal">(int itemsId, <a href="http://developer.android.com/reference/android/content/DialogInterface.OnClickListener.html">DialogInterface.OnClickListener</a> listener)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Sets a list of items to be displayed in the dialog as the content, you will be notified of the
+ selected item via the supplied listener. This should be an array type i.e. R.array.foo</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set methods
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setItems(java.lang.CharSequence[], android.content.DialogInterface.OnClickListener)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setItems</span>
+      <span class="normal">(<a href="http://developer.android.com/reference/java/lang/CharSequence.html">CharSequence[]</a> items, <a href="http://developer.android.com/reference/android/content/DialogInterface.OnClickListener.html">DialogInterface.OnClickListener</a> listener)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Sets a list of items to be displayed in the dialog as the content, you will be notified of the
+ selected item via the supplied listener.</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set methods
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setMessage(java.lang.CharSequence, int)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setMessage</span>
+      <span class="normal">(<a href="http://developer.android.com/reference/java/lang/CharSequence.html">CharSequence</a> message, int nAutoLinkMask)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p></p></div>
+
+    </div>
+</div>
+
+
+<A NAME="setMessage(java.lang.CharSequence)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setMessage</span>
+      <span class="normal">(<a href="http://developer.android.com/reference/java/lang/CharSequence.html">CharSequence</a> message)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Sets the message to display.</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set methods
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setMessage(int)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setMessage</span>
+      <span class="normal">(int messageId)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Sets the message to display using the given resource id.</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set methods
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setMultiChoiceItems(java.lang.CharSequence[], boolean[], android.content.DialogInterface.OnMultiChoiceClickListener)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setMultiChoiceItems</span>
+      <span class="normal">(<a href="http://developer.android.com/reference/java/lang/CharSequence.html">CharSequence[]</a> items, boolean[] checkedItems, <a href="http://developer.android.com/reference/android/content/DialogInterface.OnMultiChoiceClickListener.html">DialogInterface.OnMultiChoiceClickListener</a> listener)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Sets a list of items to be displayed in the dialog as the content,
+ you will be notified of the selected item via the supplied listener.
+ The list will have a check mark displayed to the right of the text
+ for each checked item. Clicking on an item in the list will not
+ dismiss the dialog. Clicking on a button will dismiss the dialog.</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>items</td>
+          <td>The text of the items to be displayed in the list.</td>
+        </tr>
+        <tr>
+          <th>checkedItems</td>
+          <td>Specifies which items are checked. It should be null in which case no
+        items are checked. If non null it must be exactly the same length as the array of
+        items.</td>
+        </tr>
+        <tr>
+          <th>listener</td>
+          <td>Listener notified when an item on the list is clicked. The dialog will not be
+        dismissed when an item is clicked. It will only be dismissed if clicked on a
+        button, if no buttons are supplied it's up to the user to dismiss the dialog.</td>
+        </tr>
+      </table>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set methods
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setMultiChoiceItems(android.database.Cursor, java.lang.String, java.lang.String, android.content.DialogInterface.OnMultiChoiceClickListener)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setMultiChoiceItems</span>
+      <span class="normal">(<a href="http://developer.android.com/reference/android/database/Cursor.html">Cursor</a> cursor, <a href="http://developer.android.com/reference/java/lang/String.html">String</a> isCheckedColumn, <a href="http://developer.android.com/reference/java/lang/String.html">String</a> labelColumn, <a href="http://developer.android.com/reference/android/content/DialogInterface.OnMultiChoiceClickListener.html">DialogInterface.OnMultiChoiceClickListener</a> listener)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Sets a list of items to be displayed in the dialog as the content,
+ you will be notified of the selected item via the supplied listener.
+ The list will have a check mark displayed to the right of the text
+ for each checked item. Clicking on an item in the list will not
+ dismiss the dialog. Clicking on a button will dismiss the dialog.</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>cursor</td>
+          <td>The cursor used to provide the items.</td>
+        </tr>
+        <tr>
+          <th>isCheckedColumn</td>
+          <td>Specifies the column name on the cursor to use to determine
+        whether a checkbox is checked or not. It must return an integer value where 1
+        means checked and 0 means unchecked.</td>
+        </tr>
+        <tr>
+          <th>labelColumn</td>
+          <td>The column name on the cursor containing the string to display in the
+        label.</td>
+        </tr>
+        <tr>
+          <th>listener</td>
+          <td>Listener notified when an item on the list is clicked. The dialog will not be
+        dismissed when an item is clicked. It will only be dismissed if clicked on a
+        button, if no buttons are supplied it's up to the user to dismiss the dialog.</td>
+        </tr>
+      </table>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set methods
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setMultiChoiceItems(int, boolean[], android.content.DialogInterface.OnMultiChoiceClickListener)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setMultiChoiceItems</span>
+      <span class="normal">(int itemsId, boolean[] checkedItems, <a href="http://developer.android.com/reference/android/content/DialogInterface.OnMultiChoiceClickListener.html">DialogInterface.OnMultiChoiceClickListener</a> listener)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Sets a list of items to be displayed in the dialog as the content,
+ you will be notified of the selected item via the supplied listener.
+ This should be an array type, e.g. R.array.foo. The list will have
+ a check mark displayed to the right of the text for each checked
+ item. Clicking on an item in the list will not dismiss the dialog.
+ Clicking on a button will dismiss the dialog.</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>itemsId</td>
+          <td>The resource id of an array i.e. R.array.foo</td>
+        </tr>
+        <tr>
+          <th>checkedItems</td>
+          <td>Specifies which items are checked. It should be null in which case no
+        items are checked. If non null it must be exactly the same length as the array of
+        items.</td>
+        </tr>
+        <tr>
+          <th>listener</td>
+          <td>Listener notified when an item on the list is clicked. The dialog will not be
+        dismissed when an item is clicked. It will only be dismissed if clicked on a
+        button, if no buttons are supplied it's up to the user to dismiss the dialog.</td>
+        </tr>
+      </table>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set methods
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setNegativeButton(java.lang.CharSequence, android.content.DialogInterface.OnClickListener)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setNegativeButton</span>
+      <span class="normal">(<a href="http://developer.android.com/reference/java/lang/CharSequence.html">CharSequence</a> text, <a href="http://developer.android.com/reference/android/content/DialogInterface.OnClickListener.html">DialogInterface.OnClickListener</a> listener)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Sets a listener to be invoked when the negative button of the dialog is pressed.</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>text</td>
+          <td>The text to display in the negative button</td>
+        </tr>
+        <tr>
+          <th>listener</td>
+          <td>The <code><a href="http://developer.android.com/reference/android/content/DialogInterface.OnClickListener.html">DialogInterface.OnClickListener</a></code> to use.</td>
+        </tr>
+      </table>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set methods
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setNegativeButton(int, android.content.DialogInterface.OnClickListener)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setNegativeButton</span>
+      <span class="normal">(int textId, <a href="http://developer.android.com/reference/android/content/DialogInterface.OnClickListener.html">DialogInterface.OnClickListener</a> listener)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Sets a listener to be invoked when the negative button of the dialog is pressed.</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>textId</td>
+          <td>The resource id of the text to display in the negative button</td>
+        </tr>
+        <tr>
+          <th>listener</td>
+          <td>The <code><a href="http://developer.android.com/reference/android/content/DialogInterface.OnClickListener.html">DialogInterface.OnClickListener</a></code> to use.</td>
+        </tr>
+      </table>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set methods
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setNegativeButtonDisabled(boolean)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setNegativeButtonDisabled</span>
+      <span class="normal">(boolean disabled)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Disables the Dialog negative button</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>disabled</td>
+          <td>Whether to disabled negative button</td>
+        </tr>
+      </table>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set methods
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setNeutralButton(int, android.content.DialogInterface.OnClickListener)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setNeutralButton</span>
+      <span class="normal">(int textId, <a href="http://developer.android.com/reference/android/content/DialogInterface.OnClickListener.html">DialogInterface.OnClickListener</a> listener)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Sets a listener to be invoked when the neutral button of the dialog is pressed.</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>textId</td>
+          <td>The resource id of the text to display in the neutral button</td>
+        </tr>
+        <tr>
+          <th>listener</td>
+          <td>The <code><a href="http://developer.android.com/reference/android/content/DialogInterface.OnClickListener.html">DialogInterface.OnClickListener</a></code> to use.</td>
+        </tr>
+      </table>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set methods
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setNeutralButton(java.lang.CharSequence, android.content.DialogInterface.OnClickListener)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setNeutralButton</span>
+      <span class="normal">(<a href="http://developer.android.com/reference/java/lang/CharSequence.html">CharSequence</a> text, <a href="http://developer.android.com/reference/android/content/DialogInterface.OnClickListener.html">DialogInterface.OnClickListener</a> listener)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Sets a listener to be invoked when the neutral button of the dialog is pressed.</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>text</td>
+          <td>The text to display in the neutral button</td>
+        </tr>
+        <tr>
+          <th>listener</td>
+          <td>The <code><a href="http://developer.android.com/reference/android/content/DialogInterface.OnClickListener.html">DialogInterface.OnClickListener</a></code> to use.</td>
+        </tr>
+      </table>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set methods
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setNeutralButtonDisabled(boolean)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setNeutralButtonDisabled</span>
+      <span class="normal">(boolean disabled)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Disables the Dialog neutral button</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>disabled</td>
+          <td>Whether to disabled neutral button</td>
+        </tr>
+      </table>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set methods
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setOnCancelListener(android.content.DialogInterface.OnCancelListener)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setOnCancelListener</span>
+      <span class="normal">(<a href="http://developer.android.com/reference/android/content/DialogInterface.OnCancelListener.html">DialogInterface.OnCancelListener</a> onCancelListener)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Sets the callback that will be called if the dialog is canceled.</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set methods
+</li></ul>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">See Also</h5>
+      <ul class="nolist"><li><code><a href="HtcAlertDialog.Builder.html#setCancelable(boolean)">setCancelable(boolean)</a></code></li>
+      </ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setOnItemSelectedListener(android.widget.AdapterView.OnItemSelectedListener)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setOnItemSelectedListener</span>
+      <span class="normal">(<a href="http://developer.android.com/reference/android/widget/AdapterView.OnItemSelectedListener.html">AdapterView.OnItemSelectedListener</a> listener)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Sets a listener to be invoked when an item in the list is selected.</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>listener</td>
+          <td>The listener to be invoked.</td>
+        </tr>
+      </table>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set methods
+</li></ul>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">See Also</h5>
+      <ul class="nolist"><li><code><a href="https://www.htcdev.com/api/addon-docs/reference/http://developer.android.com/reference/android/widget/AdapterView.html#setOnItemSelectedListener(android.widget.AdapterView.OnItemSelectedListener)">setOnItemSelectedListener(android.widget.AdapterView.OnItemSelectedListener)</a></code></li>
+      </ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setOnKeyListener(android.content.DialogInterface.OnKeyListener)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setOnKeyListener</span>
+      <span class="normal">(<a href="http://developer.android.com/reference/android/content/DialogInterface.OnKeyListener.html">DialogInterface.OnKeyListener</a> onKeyListener)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Sets the callback that will be called if a key is dispatched to the dialog.</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set methods
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setPositiveButton(int, android.content.DialogInterface.OnClickListener)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setPositiveButton</span>
+      <span class="normal">(int textId, <a href="http://developer.android.com/reference/android/content/DialogInterface.OnClickListener.html">DialogInterface.OnClickListener</a> listener)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Sets a listener to be invoked when the positive button of the dialog is pressed.</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>textId</td>
+          <td>The resource id of the text to display in the positive button</td>
+        </tr>
+        <tr>
+          <th>listener</td>
+          <td>The <code><a href="http://developer.android.com/reference/android/content/DialogInterface.OnClickListener.html">DialogInterface.OnClickListener</a></code> to use.</td>
+        </tr>
+      </table>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set methods
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setPositiveButton(java.lang.CharSequence, android.content.DialogInterface.OnClickListener)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setPositiveButton</span>
+      <span class="normal">(<a href="http://developer.android.com/reference/java/lang/CharSequence.html">CharSequence</a> text, <a href="http://developer.android.com/reference/android/content/DialogInterface.OnClickListener.html">DialogInterface.OnClickListener</a> listener)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Sets a listener to be invoked when the positive button of the dialog is pressed.</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>text</td>
+          <td>The text to display in the positive button</td>
+        </tr>
+        <tr>
+          <th>listener</td>
+          <td>The <code><a href="http://developer.android.com/reference/android/content/DialogInterface.OnClickListener.html">DialogInterface.OnClickListener</a></code> to use.</td>
+        </tr>
+      </table>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set methods
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setPositiveButtonDisabled(boolean)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setPositiveButtonDisabled</span>
+      <span class="normal">(boolean disabled)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Disables the Dialog positive button</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>disabled</td>
+          <td>Whether to disabled positive button</td>
+        </tr>
+      </table>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set methods
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setSingleChoiceItems(java.lang.CharSequence[], int, android.content.DialogInterface.OnClickListener)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setSingleChoiceItems</span>
+      <span class="normal">(<a href="http://developer.android.com/reference/java/lang/CharSequence.html">CharSequence[]</a> items, int checkedItem, <a href="http://developer.android.com/reference/android/content/DialogInterface.OnClickListener.html">DialogInterface.OnClickListener</a> listener)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Sets a list of items to be displayed in the dialog as the content, you will be notified of
+ the selected item via the supplied listener. The list will have a check mark displayed to
+ the right of the text for the checked item. Clicking on an item in the list will not
+ dismiss the dialog. Clicking on a button will dismiss the dialog.</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>items</td>
+          <td>The items to be displayed.</td>
+        </tr>
+        <tr>
+          <th>checkedItem</td>
+          <td>Specifies which item is checked. If -1 no items are checked.</td>
+        </tr>
+        <tr>
+          <th>listener</td>
+          <td>Listener notified when an item on the list is clicked. The dialog will not be
+        dismissed when an item is clicked. It will only be dismissed if clicked on a
+        button, if no buttons are supplied it's up to the user to dismiss the dialog.</td>
+        </tr>
+      </table>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set methods
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setSingleChoiceItems(android.widget.ListAdapter, int, android.content.DialogInterface.OnClickListener)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setSingleChoiceItems</span>
+      <span class="normal">(<a href="http://developer.android.com/reference/android/widget/ListAdapter.html">ListAdapter</a> adapter, int checkedItem, <a href="http://developer.android.com/reference/android/content/DialogInterface.OnClickListener.html">DialogInterface.OnClickListener</a> listener)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Sets a list of items to be displayed in the dialog as the content, you will be notified of
+ the selected item via the supplied listener. The list will have a check mark displayed to
+ the right of the text for the checked item. Clicking on an item in the list will not
+ dismiss the dialog. Clicking on a button will dismiss the dialog.</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>adapter</td>
+          <td>The <code><a href="http://developer.android.com/reference/android/widget/ListAdapter.html">ListAdapter</a></code> to supply the list of items</td>
+        </tr>
+        <tr>
+          <th>checkedItem</td>
+          <td>Specifies which item is checked. If -1 no items are checked.</td>
+        </tr>
+        <tr>
+          <th>listener</td>
+          <td>Listener notified when an item on the list is clicked. The dialog will not be
+        dismissed when an item is clicked. It will only be dismissed if clicked on a
+        button, if no buttons are supplied it's up to the user to dismiss the dialog.</td>
+        </tr>
+      </table>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set methods
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setSingleChoiceItems(int, int, android.content.DialogInterface.OnClickListener)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setSingleChoiceItems</span>
+      <span class="normal">(int itemsId, int checkedItem, <a href="http://developer.android.com/reference/android/content/DialogInterface.OnClickListener.html">DialogInterface.OnClickListener</a> listener)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Sets a list of items to be displayed in the dialog as the content, you will be notified of
+ the selected item via the supplied listener. This should be an array type i.e.
+ R.array.foo The list will have a check mark displayed to the right of the text for the
+ checked item. Clicking on an item in the list will not dismiss the dialog. Clicking on a
+ button will dismiss the dialog.</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>itemsId</td>
+          <td>The resource id of an array i.e. R.array.foo</td>
+        </tr>
+        <tr>
+          <th>checkedItem</td>
+          <td>Specifies which item is checked. If -1 no items are checked.</td>
+        </tr>
+        <tr>
+          <th>listener</td>
+          <td>Listener notified when an item on the list is clicked. The dialog will not be
+        dismissed when an item is clicked. It will only be dismissed if clicked on a
+        button, if no buttons are supplied it's up to the user to dismiss the dialog.</td>
+        </tr>
+      </table>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set methods
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setSingleChoiceItems(android.database.Cursor, int, java.lang.String, android.content.DialogInterface.OnClickListener)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setSingleChoiceItems</span>
+      <span class="normal">(<a href="http://developer.android.com/reference/android/database/Cursor.html">Cursor</a> cursor, int checkedItem, <a href="http://developer.android.com/reference/java/lang/String.html">String</a> labelColumn, <a href="http://developer.android.com/reference/android/content/DialogInterface.OnClickListener.html">DialogInterface.OnClickListener</a> listener)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Sets a list of items to be displayed in the dialog as the content, you will be notified of
+ the selected item via the supplied listener. The list will have a check mark displayed to
+ the right of the text for the checked item. Clicking on an item in the list will not
+ dismiss the dialog. Clicking on a button will dismiss the dialog.</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>cursor</td>
+          <td>The cursor to retrieve the items from.</td>
+        </tr>
+        <tr>
+          <th>checkedItem</td>
+          <td>Specifies which item is checked. If -1 no items are checked.</td>
+        </tr>
+        <tr>
+          <th>labelColumn</td>
+          <td>The column name on the cursor containing the string to display in the
+        label.</td>
+        </tr>
+        <tr>
+          <th>listener</td>
+          <td>Listener notified when an item on the list is clicked. The dialog will not be
+        dismissed when an item is clicked. It will only be dismissed if clicked on a
+        button, if no buttons are supplied it's up to the user to dismiss the dialog.</td>
+        </tr>
+      </table>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set methods
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setTitle(java.lang.CharSequence)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setTitle</span>
+      <span class="normal">(<a href="http://developer.android.com/reference/java/lang/CharSequence.html">CharSequence</a> title)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Sets the title displayed in the <code><a href="http://developer.android.com/reference/android/app/Dialog.html">Dialog</a></code>.</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set methods
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setTitle(int)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setTitle</span>
+      <span class="normal">(int titleId)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Sets the title using the given resource id.</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set methods
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setTitleCenterEnabled(boolean)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setTitleCenterEnabled</span>
+      <span class="normal">(boolean enable)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Sets the Dialog to enable title center</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>enable</td>
+          <td>Whether to enable title center</td>
+        </tr>
+      </table>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set methods
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setTitleDividerVisible(boolean)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setTitleDividerVisible</span>
+      <span class="normal">(boolean visible)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Sets the Dialog title divider visibility</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>visible</td>
+          <td>The visiblity of title divider</td>
+        </tr>
+      </table>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set methods
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setView(android.view.View, int, int, int, int)"></A>
+
+<div class="jd-details api apilevel-4.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setView</span>
+      <span class="normal">(<a href="http://developer.android.com/reference/android/view/View.html">View</a> view, int viewSpacingLeft, int viewSpacingTop, int viewSpacingRight, int viewSpacingBottom)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level4.0">API Level 4.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Sets a custom view to be the contents of the Dialog, specifying the
+ spacing to appear around that view. If the supplied view is an
+ instance of a <code><a href="http://developer.android.com/reference/android/widget/ListView.html">ListView</a></code> the light background will be used.</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>view</td>
+          <td>The view to use as the contents of the Dialog.</td>
+        </tr>
+        <tr>
+          <th>viewSpacingLeft</td>
+          <td>Spacing between the left edge of the view and
+        the dialog frame</td>
+        </tr>
+        <tr>
+          <th>viewSpacingTop</td>
+          <td>Spacing between the top edge of the view and
+        the dialog frame</td>
+        </tr>
+        <tr>
+          <th>viewSpacingRight</td>
+          <td>Spacing between the right edge of the view
+        and the dialog frame</td>
+        </tr>
+        <tr>
+          <th>viewSpacingBottom</td>
+          <td>Spacing between the bottom edge of the view
+        and the dialog frame</td>
+        </tr>
+      </table>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set
+         methods
+         
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="setView(android.view.View)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.Builder.html">HtcAlertDialog.Builder</a>
+      </span>
+      <span class="sympad">setView</span>
+      <span class="normal">(<a href="http://developer.android.com/reference/android/view/View.html">View</a> view)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Sets a custom view to be the contents of the Dialog. If the supplied view is an instance
+ of a <code><a href="http://developer.android.com/reference/android/widget/ListView.html">ListView</a></code> the light background will be used.</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>view</td>
+          <td>The view to use as the contents of the Dialog.</td>
+        </tr>
+      </table>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Returns</h5>
+      <ul class="nolist"><li>This Builder object to allow for chaining of calls to set methods
+</li></ul>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="show()"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        <a href="HtcAlertDialog.html">HtcAlertDialog</a>
+      </span>
+      <span class="sympad">show</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Creates a <code><a href="HtcAlertDialog.html">HtcAlertDialog</a></code> with the arguments supplied to this builder and
+ <code><a href="http://developer.android.com/reference/android/app/Dialog.html#show()">show()</a></code>'s the dialog.
+</p></div>
+
+    </div>
+</div>
+
+
+
+
+
+<!-- ========= METHOD DETAIL ======== -->
+
+
+
+<!-- ========= END OF CLASS DATA ========= -->
+<A NAME="navbar_top"></A>
+
+<div id="footer">
+Generated by <a href="http://code.google.com/p/doclava/">Doclava</a>.
+</div> <!-- end footer -->
+
+</div> <!-- jd-content -->
+
+</div><!-- end doc-content -->
+
+</div> <!-- end body-content --> 
+
+<script type="text/javascript">
+init(); /* initialize doclava-developer-docs.js */
+</script>
+
+</body>
+</html>

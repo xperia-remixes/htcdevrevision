@@ -1,0 +1,479 @@
+
+
+
+<!DOCTYPE html> 
+<html lang="en">
+
+<head>
+<style id="antiClickjack">body{display:none !important;}</style>
+
+<script type="text/javascript">
+   if (self === top) {
+       var antiClickjack = document.getElementById("antiClickjack");
+       antiClickjack.parentNode.removeChild(antiClickjack);
+   } else {
+       top.location = self.location;
+   }
+</script>
+
+	<title>
+
+	HTCdev - Unlock Bootloader
+
+		</title>
+
+	<meta charset="UTF-8">
+<meta name="referrer" content="always">
+<link rel="shortcut icon" href="../favicon.ico" type="image/x-icon" />
+	
+
+
+<link rel="stylesheet" href="../assets/css/global/reset.css">
+<link rel="stylesheet" href="../assets/css/global/htc.gui.css">
+<link rel="stylesheet" href="../assets/css/htc.developer.style.css">
+<link rel="stylesheet" href="../assets/css/htc.developer.gbc.style.css">
+<link rel="stylesheet" href="../assets/css/htc.developer.gui-en.css">
+<link rel="stylesheet" href="../assets/js/fancybox/jquery.fancybox-1.3.4.css">
+<!--[if IE 7]> <link rel="stylesheet" type="text/css" href="../assets/css/global/ie7.css" /> <![endif]-->
+<!--[if IE 8]> <link rel="stylesheet" type="text/css" href="../assets/css/global/ie8.css" /> <![endif]--> 
+
+<script type="text/javascript" src="../assets/js/libs/jquery-1.6.2.min.js"></script>
+<script type="text/javascript" src="../assets/js/htc.global.js"></script>
+<script type="text/javascript" src="../assets/js/plugins/jquery.fi.ui.button.js"></script>
+<script type="text/javascript" src="../assets/js/plugins/jquery.fi.checkbox.js"></script>
+<script type="text/javascript" src="../assets/js/plugins/jquery.fi.paginate-dropdown.js"></script>
+<script type="text/javascript" src="../assets/js/plugins/jquery.fi.validate.js"></script>
+<script type="text/javascript" src="../assets/js/plugins/jquery.fi.placeholder.js"></script>
+<script type="text/javascript" src="../assets/js/plugins/jquery.cycle.lite.mod.js"></script>
+<script type="text/javascript" src="../assets/js/fancybox/jquery.fancybox-1.3.4.js"></script>
+<script type="text/javascript" src="../assets/js/jquery.form.js"></script>
+
+<script type="text/javascript">
+
+/**
+ * HTC Developer Center
+ * 
+ * 
+ * @author Andreas Zecher (Fantasy Interactive)
+ * @version 0.1
+ * 
+ * @uses js/jquery-1.5.js
+ * @uses js/plugins/jquery.fi.ui.button.js
+ * @uses js/plugins/jquery.fi.checkbox.js
+ * @uses js/plugins/jquery.cycle.lite.js
+ * 
+ * @method
+ * init()
+ * - Initializes the component 
+ * 
+ */
+
+
+$(function() {
+  
+    // Style checkboxes  
+
+    $('input[type="checkbox"]:not(.nostyle)').checkbox();
+    
+    // Style buttons
+    
+    $('#user_login').button({
+        buttonClass: "green-button-small"
+    });
+    
+    $('.large_form input[type="submit"]').button({
+        buttonClass: "green-button-big"
+    });
+    
+    $('#bootloader_accept_terms_submit').button({
+        buttonClass: "green-button"
+    });
+	
+    // Handle default values and focus state for input fields and textareas
+
+	$('.large_form input, #feedback_form textarea, #bootloader_form textarea, .small_form input, #nav form input, .compact_form input' ).placeholder();
+
+      $('#registration_form').validate(); 
+$('#legal-terms').validate();
+   
+/*    // Show success popup in large forms
+        
+    $('#feedback_form, #login_form, #user_tool_bar, #bootloader_form, #bootloader_accept_terms').validate(  );    
+	
+	$('.trigger-modal').live('click', function(e) {
+		e.preventDefault();
+		$(this).modal();
+	});
+	
+    $('#feedback_form, #registration_form, #bootloader_form').submit( function(e) {
+      e.preventDefault();
+      $('#feedback_form, #registration_form').confirmationPopup();            
+    });
+*/
+              
+// Handle thumbnail navigation in homepage marquee
+    $('#homepage_marquee_nav li').click(function(e) {
+      e.preventDefault();
+ if(!$(this).hasClass('active')) {
+      $('.homepage_marquee').fadeOut(200);
+     var classname = $(this).attr('class');
+     $('.homepage_marquee.' + classname).delay(200).fadeIn(200); 
+     $(this).siblings().removeClass('active');    
+     $(this).addClass('active');
+}
+    });   
+
+ 
+    // Handle cycling of events panel
+    
+    $('.events').cycle({ 
+        fx:    'fade', 
+        timeout: 6000,
+        speed:  900,
+        sync:   0,
+        pause:  0
+     });
+    
+     // Style country select dropdown in user registration form
+
+     $('#registration_country').paginateDropDown();
+
+     $('#registration_email').bind('change', function(e) {
+       var disposable_email_error_div = $('#disposable-email-error');
+       var email_field = $('#registration_email');
+       var current_email_value = $.trim(email_field.val());
+       if(current_email_value) {
+         $.ajax({
+           url: '/_register_email_check.php',
+           type: 'POST',
+           data: 'email=' + current_email_value,
+           dataType: 'json',
+           success: function(data, statusCode, xhr) {
+             if(data.success) {
+               email_field.addClass('valid');
+               email_field.removeClass('invalid');
+               disposable_email_error_div.text('');
+             } else {
+               email_field.addClass('invalid');
+               email_field.removeClass('valid');
+               disposable_email_error_div.text('Sorry, email addresses from that domain are not allowed.');
+             }
+           },
+           error: function() {
+             disposable_email_error_div.text('An error occured. Please try again.');
+           }
+         });
+       }
+     });
+});
+
+</script>
+
+<script type="text/javascript">
+ 
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-8738086-4']);
+  _gaq.push(['_setDomainName', 'none']);
+  _gaq.push(['_setAllowLinker', true]);
+  _gaq.push(['_trackPageview']);
+ 
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+ 
+</script>
+
+<script type="text/javascript">
+	jQuery(document).ready(function() {
+		$("a#continue-window").fancybox(
+			{
+			'width'		: 350,
+			'height'	: 455,
+			'padding'	: 0,
+			'type'		:'iframe',
+			'scrolling'	:'no'
+			}
+		);
+	});
+
+
+	jQuery(document).ready(function() {
+		$("a#login-window").fancybox(
+			{'width'	: 400,
+			'height'	: 450,
+			'padding'	: 0
+			}
+		);
+	});
+
+
+$('#close-button').click(function(){$.fancybox.close();});
+</script>
+
+</head>
+
+<body class="en
+
+
+bootloader
+
+
+">
+
+  <div id="container">
+    <div id="nav">
+      <h1><a href="../index.html"><span>HTCdev</span></a></h1>
+      <ul>
+        <li><a href="../devcenter.html" id="nav_dev_center"><span>Developer Center</span></a></li>
+        <li><a href="../resources.html" id="nav_quick_start"><span>Resources</span></a></li>
+      </ul>
+      <form id="user_tool_bar" method="post" action="../index.html"  >
+<div class='hiddenFields'>
+<input type="hidden" name="XID" value="ac1c9bc94b93637e3bef8bc40c676dcf39349c40" />
+<input type="hidden" name="ACT" value="9" />
+<input type="hidden" name="RET" value="rom_flashing_guide.html" />
+<input type="hidden" name="site_id" value="1" />
+</div>
+
+
+       <a href="../register/index.html" id="user_register" name="user_register">Register</a>
+	<input type="text" id="user_email" name="username" placeholder="Username" ><input type="password" id="user_password" name="password" placeholder="Password" class="login-password">
+	<input type="submit" id="user_login" value="Login">
+      </form>
+    </div>
+
+    <div id="main">
+
+      <div id="content_header">
+
+
+        <h2>ROM Flashing Guide</h2>
+
+
+      </div>
+      
+      <div id="content_divider"></div>      
+      <div id="content_container">
+
+        <div id="side_navigation_container">
+          <div id="side_navigation_border_top"></div>
+            <div id="side_navigation">
+
+              <h2><a href="../bootloader.1.html">Unlock Bootloader</a></h2>
+              <ul>
+
+                <li><a href="faq.html">Frequently Asked Questions</a></li>
+
+
+                <li><a href="preview_unlock_process.html">Preview Unlock Process</a></li>
+
+
+                <li><a href="about_unlock_process.html">About Unlock and S-ON</a></li>
+
+
+                <li><a href="rom_flashing_guide.html">ROM Flashing Guide</a></li>
+
+
+
+                <li><a href="building_kernels.html">Building Kernels</a></li>
+
+              </ul>
+<!-- Vive --> 
+
+
+            </div>
+          <div id="side_navigation_border_bottom"></div>
+        </div>
+
+        <div id="content_article" class="wider">
+
+
+<h2>ROM Flashing Guide: Best Practices</h2>
+<p><a href="rom_flashing_guide.html#what_is_this_document">What is This Document?</a><br />
+<a href="rom_flashing_guide.html#disclaimer">Disclaimers</a><br />
+<a href="rom_flashing_guide.html#definitions">Definitions</a><br />
+<a href="rom_flashing_guide.html#process">Process</a><br />
+<a href="rom_flashing_guide.html#flashing_from_computer">Flashing: From a Computer</a><br />
+<a href="rom_flashing_guide.html#flashing_from_device">Flashing: From the Device</a></p>
+
+<h3><a name="what_is_this_document" style="color:black">What is This Document?</a></h3>
+<p>This document outlines best practices for changing the software that operates HTC Android devices. It is only useful to people who wish to run software not provided by HTC or wireless carriers in order to change the functionality of the device. </p>
+
+<h3><a name="disclaimer" style="color:black">Disclaimers</a></h3>
+<p>Software provided by HTC or wireless carriers is always provided as 1) a program that runs on a computer connected to an HTC device and that updates the software on that device, or 2) an update downloaded and installed by the device itself. This guide is not intended for users who are installing approved software provided by HTC or wireless carriers. </p>
+
+<p>Our devices have been designed with our hardware and software specifications in mind and unlocking the bootloader will change the software and may cause unexpected side effects. If you unlock the bootloader and attempt to flash a custom unsigned ROM to your device, this ROM will not have gone through our internal testing process. It is impossible for HTC to ensure the proper functioning of your device after this. In the worst case scenario, it is possible that your device may be physically damaged due to overheating or the behavior of your device might be altered and certain functions may cease to work.<br />
+ <br />
+<b><i>It is our responsibility to caution you that not all claims resulting or caused by or from the unlocking of the bootloader may be covered under warranty.</i></b> Please understand that you will not be able to return your device to the original state and going forward your device may not be held covered under the warranty for all claims resulting from the unlocking of the bootloader. HTC bears no responsibility if your device is no longer usable afterwards. We strongly suggest that you do not unlock the bootloader unless you are confident that you understand the risks involved and the potential consequences both to your device and to your warranty.</p>
+
+<h3><a name="definitions" style="color:black">Definitions</a></h3>
+<p>This document attempts to use informal language that will make it as easy as possible to understand for anyone interested in the topic, even if they have not been technically trained. Here are the informal definitions of the technical terms used in the document:<br />
+ <br />
+hardware - the physical components of an electronic device</p>
+<p>
+software - information contained in the device that determines how it behaves; it can include instructions the device can follow, or data that it acts on<p>
+
+operating software - software that controls how the device works, as opposed to software like apps that provide specific functions and that are run by the operating software<p>
+
+ROM - a set of operating software for a device, derived from the term &#8220;Read Only Memory&#8221; due to the fact that operating software used to be stored in a way that could only be read, not written to<p>
+ 
+flash - to change part or all of the operating software on a device, derived from the fact that operating software is often stored in a device in a way that can only be updated in large pieces or by special software or hardware<p>
+ 
+RUU - Rom Update Utility, a program provided by HTC that runs on a computer connected to an HTC device and that updates the operating software<p>
+ 
+unlock - removing restrictions on a device, often placed there to ensure the device behaves in a reliable and known manner with easier and higher quality support and to ensure the device behaves as required by the owner of the cellular network it is designed for<p>
+ 
+SIM - a card in some devices that identifies the account on the cellular network and stores some contacts<p>
+
+SIM unlock - unlocking a device so that it can use SIM cards from a different cellular network<p>
+
+bootloader - operating software that runs when a device is first turned on and decides what other software to run<p>
+ 
+bootloader unlock - unlocking a device bootloader so that different software may be run; enables the user to put custom ROMs on the device<p>
+ 
+unlocked/relocked/locked/tampered - a message displayed by the bootloader to help support staff understand the device may no longer behave as they were trained to support<p>
+ 
+signing - putting an identifier on software that indicates who created it and that becomes invalid if the software is changed<p>
+ 
+partition - a separately named area of the device for storing software; different partitions are used for different purposes and the amount of access allowed by the bootloader differs<p>
+ 
+S-OFF- a term used by HTC to indicate no partitions are secured. HTC does not ship devices S-OFF due to regulations and dangers related to radio software being changed and other issues. HTC devices ship with S-ON status <p>
+
+<h3><a name="process" style="color:black">Process</a></h3>
+<p>To flash software not signed by HTC, you first need to unlock the bootloader on your device. You can unlock the bootloader on supported HTC devices here: <a href="index.html">http://www.htcdev.com/bootloader/</a></p>
+
+<p>HTC is committed to assisting customers in unlocking bootloaders for HTC devices. In some cases, however, carrier restrictions prevent certain devices from participating in our bootloader unlocking program. Rest assured, HTC is committed to assisting developers in unlocking bootloaders for HTC devices and we&#8217;ll continue to assist in unlocking additional devices in the future. Please refer to the list of supported devices to see if your device is eligible for unlocking the bootloader. Unlocking the bootloader does not unlock all partitions on the device, such as the one that holds radio software or the one that determines if the device is S-ON/S-OFF. Please reference the Unlock process overview <a href="about_unlock_process.html">here</a> for additional details.</p>
+
+<h3><a name="flashing_from_computer" style="color:black">Flashing: From a Computer</a></h3>
+
+<p>Flashing from a computer connected to a device can be done in two ways. One way is to run an HTC RUU program provided to update devices to a certain software ROM version. RUU programs include the ROM in the RUU program itself. The RUU program presents a graphical user interface when run that guides you through the process with buttons for things like continuing and canceling.</p>
+
+<p><img src="../images/uploads/ruu_running.jpg" /><br />
+<b>Running an RUU on a computer to replace the software on the connected phone.</b></p>
+
+<p>The second way is to use the command line textual computer program called fastboot. This runs on the computer connected to the device and allow flashing separate ROM ZIPs and separte partition data images. Copies of the fastboot program are available on the <a href="unlock-instructions/page-2.html">second page of the unlock instructions</a>.<br />
+ <br />
+To flash a ROMs or partition data using fastboot on a new device like the HTC One, you would follow these steps:<br />
+ <br />
+1) Turn the device off: Start your phone&#8217;s Settings. Enter the Power section. Make sure the &#8220;Fast boot&#8221; option is not checked. This option prevents the device from fully restarting. Unplug the device and hold down the power button approximately 15 seconds until the button lights flash. This completely powers down the device.</p>
+
+<p>2) Start the phone in bootloader mode: If your device started booting automatically, hold down the volume down button while it boots. If it stayed off, hold down the volume down button and press the power button to boot the phone. The phone should boot into a text menu with the FASTBOOT option highlighted. Press the power button to select this option.</p>
+
+<p><img src="../images/uploads/hboot.jpg" /><br />
+<b>A phone started in bootloader mode with the FASTBOOT option selected.</b></p>
+
+<p>3) Connect the device to the computer. Ensure the device drivers are installed. The FASTBOOT indicator on the phone should change to &#8220;FASTBOOT USB&#8221; when plugged in.<br />
+&nbsp; <br />
+<img src="../images/uploads/fastboot_unlocked_not_connected.jpg" /><br />
+<b>A phone after selecting the FASTBOOT option, but before connecting it the PC with working drivers.</b></p>
+
+<p><img src="../images/uploads/fastboot_locked_connected.jpg" /><br />
+<b>A phone in FASTBOOT mode with a connection to the PC with working drivers.</b></p>
+
+<p>4) Use the &#8220;fastboot oem rebootRUU&#8221; command to prepare the device to receive an update. Run the &#8220;fastboot erase cache&#8221; command to clear the temporary file area.</p>
+
+<p>5) If you are flashing a ROM provided by HTC and your device is unlocked, run the &#8220;fastboot oem lock&#8221; command.<br />
+ <br />
+6a) To flash a ZIP called rom.zip with multiple partition data files inside it, use the command &#8220;fastboot flash zip rom.zip&#8221; to send the update to the device. Not that most HTC and HTC derived ROMs are distributed in this format. Other custom ROMs are delivered as a different kind of ZIP file called an update ZIP. An update ZIP contains a list of commands that perform the actual flashing and need to be run as per the <a href="rom_flashing_guide.html#flashing_from_device">Flashing: From the Device</a> section of this document. You cannot flash an update ZIP by this process.</p>
+
+<p><img src="../images/uploads/terminal_flashing.png" /><br />
+<b>Flashing an entire ROM.</b></p>
+
+<p>6b) To flash a single partition data image for the boot partition in a file called boot.img to the boot partition, use the command &#8220;fastboot flash boot boot.img&#8221;. Some custom ROMs require performing this and then installing an update ZIP afterwards to flash the rest of the partitions on the device.</p>
+
+<p>6c) To flash recovery data from a file called recovery.img, use &#8220;fastboot flash recovery recovery.img&#8221;. </p>
+
+<p>6d) To boot the phone only once using a boot partition data file called boot.img, run &#8220;fastboot boot boot.img&#8221;.</p>
+
+<p>7) If you are prompted to &#8220;flush again immediately&#8221;, repeat steps 5 and 6 again to update the remaining partitions. Run &#8220;fastboot erase cache&#8221; when finished. If you do not clear the temporary file storage partition, the phone may not boot completely and you may see the startup sequence repeat over and over. Restart from step 1 if this happens.<br />
+ <br />
+8) Use the &#8220;fastboot reboot&#8221; command to have the device reboot and run the updated software.</p>
+
+<h3><a name="flashing_from_device" style="color:black">Flashing: From the Device</a></h3>
+<p>Some devices support reading an HTC ROM zip from external storage attached to the device. For example, to flash an HTC Sensation with an SD card from the device itself, connect it to a computer, put the Sensation in USB storage mode, copy the ROM to the SD card as &#8220;PG58IMG.zip&#8221;, then use steps 1-2 above. The name of the file changes depending on the device. This process works with devices that include an SD card slot, such as the Sprint Evo 4G LTE. Devices like the HTC One do not have an SD card slot, but can read an update ZIP from external storage via a USB dongle.</p>
+
+<p>Another way to flash from the device is to use custom recovery partition software. To do this you would copy what you want to flash on to the device ahead of time while fully booted into Android. Next follow the steps for flashing from a computer to flash the custom recovery file. If the recovery file is named recovery.img, you would run &#8220;fastboot flash recovery recovery.img&#8221; for step 6. To then use the custom recovery:</p>
+
+<p>1) Turn the device off: Unplug the device and hold down the power button approximately 15seconds until the button lights flash. This powers down the device. If you power down by the power button menu in Anroid instead, ensure you have turned off the Fast Boot setting in the phone settings. This setting prevents the phone from fully powering off when turned off by the menu.</p>
+
+<p>2) Start the phone in bootloader mode: Hold down the volume down button and press the power button if needed to boot the phone. The phone should boot into a text menu with the FASTBOOT option highlighted. Press the volume down button to select the RECOVERY option. Press the power button to choose this option. The phone should now reboot into the custom recovery software. </p>
+
+<p>3a) The custom recovery software may support installing a ROM update ZIP file. It may also contains a command called &#8220;fix permissions&#8221; that will enable installing update ZIPs like that require extra access to the system partiton. Many recoveries also support making a backup of your device&#8217;s current state. It is good practice to make a backup before flashing any further partitions.</p>
+
+<p>3b) Custom recovery software may support running the ADB tool from the desktop to run as root on the device and flash partitions manually. To flash the HTC One boot partition from recovery you would run the &#8220;adb shell&#8221; command, then this to confirm where to write to and write:</p>
+
+<p>/dev/block # cd /proc/<br />
+/proc # cat emmc<br />
+dev:&nbsp;  &nbsp;  &nbsp; size &nbsp;   erasesize name<br />
+mmcblk0p19: 000ffa00 00000200 &#8220;misc&#8221;<br />
+mmcblk0p34: 00fffe00 00000200 &#8220;recovery&#8221;<br />
+mmcblk0p33: 01000000 00000200 &#8220;boot&#8221;<br />
+mmcblk0p35: 73fffc00 00000200 &#8220;system&#8221;<br />
+mmcblk0p26: 00140200 00000200 &#8220;local&#8221;<br />
+mmcblk0p36: 27fffe00 00000200 &#8220;cache&#8221;<br />
+mmcblk0p37: 680000000 00000200 &#8220;userdata&#8221;<br />
+mmcblk0p22: 01400000 00000200 &#8220;devlog&#8221;<br />
+mmcblk0p24: 00040000 00000200 &#8220;pdata&#8221;<br />
+mmcblk0p27: 00010000 00000200 &#8220;extra&#8221;<br />
+mmcblk0p31: 04b00200 00000200 &#8220;radio&#8221;<br />
+mmcblk0p16: 03c00400 00000200 &#8220;adsp&#8221;<br />
+mmcblk0p15: 00100000 00000200 &#8220;dsps&#8221;<br />
+mmcblk0p17: 007ffa00 00000200 &#8220;radio_config&#8221;<br />
+mmcblk0p20: 00400000 00000200 &#8220;modem_st1&#8221;<br />
+mmcblk0p21: 00400000 00000200 &#8220;modem_st2&#8221;<br />
+mmcblk0p28: 00100000 00000200 &#8220;cdma_record&#8221;<br />
+mmcblk0p18: 02000000 00000200 &#8220;reserve_1&#8221;<br />
+mmcblk0p30: 034ffa00 00000200 &#8220;reserve_2&#8221;<br />
+mmcblk0p32: 05fffc00 00000200 &#8220;reserve_3&#8221;<br />
+mmcblk0p29: 06069e00 00000200 &#8220;reserve&#8221;<br />
+/proc # dd if=/sdcard/boot.img of=/dev/block/mmcblk0p33<br />
+11500+0 records in<br />
+11500+0 records out<br />
+5888000 bytes (5.6MB) copied, 1.515062 seconds, 3.7MB/s<br />
+/proc #</p>
+
+<p>4) Be sure to use the erase cache option in the recovery before rebooting.</p>
+
+
+        </div>
+      </div>
+
+
+
+    	<div class="clear"></div>
+    </div>
+  </div>
+
+  <div id="footer_container">
+    <div id="footer">
+    	<a href="http://www.htc.com/" id="footer_logo" style="background: none"><img src="../assets/img/htc-logo-footer.svg" style="width:67px; height:37px"/></a>
+	    <div class="left">
+		    Copyright &copy; 2026 HTC Corporation. All rights reserved.
+		    <ul>
+		      <li><a href="../terms.html">Terms of Use</a></li>
+		      
+		      <li><a href="https://www.htc.com/us/terms/privacy/">Privacy Policy</a></li>
+		      <li><a href="../about.html">About HTCdev</a></li>
+		      
+		    </ul>
+	    </div>
+    	<div class="right" id="footer_twitter">
+	      <a href="http://www.twitter.com/htcdev">Follow Us</a>
+	</div>  
+
+    	<div class="clear"></div>
+     </div>
+   </div>
+
+
+<div id="eol-notice" style="position:fixed;top:0;left:0;right:0;z-index:99999;background:#c8102e;color:#fff;text-align:center;font-size:15px;line-height:1.5;padding:10px 16px;box-shadow:0 2px 6px rgba(0,0,0,.3);">
+  <strong>Service Termination Notice:</strong> HTCdev will cease operations on December 31, 2026. Thank you for your continued support! If you have any questions, please contact <a href="https://www.htc.com/us/support/" target="_blank" style="color:#fff;text-decoration:underline;">Customer Support</a>.
+</div>
+<script>(function(){var h=document.getElementById('eol-notice').offsetHeight;document.body.style.paddingTop=h+'px';var c=document.getElementById('container');if(c&&getComputedStyle(c).position==='static'){c.style.position='relative';}})();</script>
+
+   
+
+</body>
+</html>

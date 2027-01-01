@@ -1,0 +1,618 @@
+
+
+
+<!DOCTYPE html> 
+<html lang="en">
+
+<head>
+<style id="antiClickjack">body{display:none !important;}</style>
+
+<script type="text/javascript">
+   if (self === top) {
+       var antiClickjack = document.getElementById("antiClickjack");
+       antiClickjack.parentNode.removeChild(antiClickjack);
+   } else {
+       top.location = self.location;
+   }
+</script>
+
+	<title>
+
+	HTCdev - OpenSense SDK |
+
+
+Legacy APIs
+
+
+		</title>
+
+	<meta charset="UTF-8">
+<meta name="referrer" content="always">
+<link rel="shortcut icon" href="../../../../favicon.ico" type="image/x-icon" />
+	
+
+
+<link rel="stylesheet" href="../../../../assets/css/global/reset.css">
+<link rel="stylesheet" href="../../../../assets/css/global/htc.gui.css">
+<link rel="stylesheet" href="../../../../assets/css/htc.developer.style.css">
+<link rel="stylesheet" href="../../../../assets/css/htc.developer.gbc.style.css">
+<link rel="stylesheet" href="../../../../assets/css/htc.developer.gui-en.css">
+<link rel="stylesheet" href="../../../../assets/js/fancybox/jquery.fancybox-1.3.4.css">
+<!--[if IE 7]> <link rel="stylesheet" type="text/css" href="../../../../assets/css/global/ie7.css" /> <![endif]-->
+<!--[if IE 8]> <link rel="stylesheet" type="text/css" href="../../../../assets/css/global/ie8.css" /> <![endif]--> 
+
+</head>
+
+<body class="en
+
+
+">
+
+  <div id="container">
+    <div id="nav">
+      <h1><a href="../../../../index.html"><span>HTCdev</span></a></h1>
+      <ul>
+        <li><a href="../../../../devcenter.html" id="nav_dev_center"><span>Developer Center</span></a></li>
+        <li><a href="../../../../resources.html" id="nav_quick_start"><span>Resources</span></a></li>
+      </ul>
+      <form id="user_tool_bar" method="post" action="../../../../index.html"  >
+<div class='hiddenFields'>
+<input type="hidden" name="XID" value="65eb4edd54bbaacf59665ffbb978147f8a83a4f3" />
+<input type="hidden" name="ACT" value="9" />
+<input type="hidden" name="RET" value="index.html" />
+<input type="hidden" name="site_id" value="1" />
+</div>
+
+
+       <a href="../../../../register/index.html" id="user_register" name="user_register">Register</a>
+	<input type="text" id="user_email" name="username" placeholder="Username" ><input type="password" id="user_password" name="password" placeholder="Password" class="login-password">
+	<input type="submit" id="user_login" value="Login">
+      </form>
+    </div>
+
+    <div id="main">
+
+
+  
+      <div id="content_header">
+
+        <h2>Legacy APIs</h2>
+
+
+
+	
+
+      </div>
+  
+      
+      <div id="content_divider"></div>      
+      <div id="content_container">
+
+
+
+	
+        <div id="side_navigation_container">
+          <div id="side_navigation_border_top"></div>
+            <div id="side_navigation">
+
+<ul class="topnav">
+<!-- <li id="no-children"><a href="https://www.htcdev.com/devcenter/opensense-sdk">OpenSense SDK</a></li> -->
+
+<li class="current"
+ id="no-children">
+<a href="../../../opensense-sdk.1.html"
+
+
+>HTC OpenSense Overview</a>
+</li>
+
+
+<li class="current"
+>
+<a href="../../htc-dual-lens-api.html"
+
+
+>HTC Dual Lens SDK</a>
+
+
+<ul class="subnav">
+
+<li>
+<a href="../../htc-dual-lens-api/sdk-overview-sample-code/index.html"
+
+
+>Overview + Sample Code</a>
+
+</li>
+</ul><!-- End of level2 closing tags -->
+</li>
+
+
+<li class="current"
+>
+<a href="../../bluetooth-smart.html"
+
+
+>Bluetooth Low Energy</a>
+
+
+<ul class="subnav">
+
+<li>
+<a href="../../bluetooth-smart/htc-fetch/index.html"
+
+ class="updated"
+>HTC Fetch</a>
+
+</li>
+
+
+
+<li>
+<a href="../../bluetooth-smart/htc-ble-api-and-4.3/index.html"
+
+
+>HTC BLE API and 4.3</a>
+
+</li>
+
+
+
+<li>
+<a href="../../bluetooth-smart/ble-additional-samples/index.html"
+
+
+>HTC BLE API Samples</a>
+
+</li>
+
+
+
+<li>
+<a href="../../bluetooth-smart/ble-faq/index.html"
+
+
+>BLE FAQ</a>
+
+</li>
+</ul><!-- End of level2 closing tags -->
+</li>
+
+
+<li class="current"
+>
+<a href="../../legacy-apis.html"
+
+
+>Legacy APIs</a>
+
+
+<ul class="subnav">
+
+<li>
+<a href="../htc-ir-api/index.html"
+
+
+>HTC IR API</a>
+
+</li>
+
+
+
+<li>
+<a href="../stereoscopic-3d/index.html"
+
+
+>Stereoscopic 3D</a>
+
+</li>
+
+
+
+<li>
+<a href="../tablet-pen/index.html"
+
+
+>HTC Scribe</a>
+
+</li>
+
+
+
+<li>
+<a href="../lock-screen/index.html"
+
+
+>Lock Screen</a>
+
+</li>
+
+
+
+<li class="subcurrent">
+<a href="index.html"
+
+
+>Common Controls</a>
+
+</li>
+
+
+
+<li>
+<a href="../sound-enhancer/index.html"
+
+
+>Sound Enhancer</a>
+
+</li>
+
+
+
+<li>
+<a href="../media-link-hd/index.html"
+
+
+>Media Link HD</a>
+
+</li>
+
+
+
+<li>
+<a href="../video-call/index.html"
+
+
+>Video Call</a>
+
+</li>
+
+
+
+<li>
+<a href="../api-reference/index.html"
+
+
+>API Reference</a>
+
+</li>
+
+
+
+<li>
+<a href="../release-notes/index.html"
+
+
+>Release Notes</a>
+
+</li>
+</ul><!-- End of level2 closing tags -->
+</li>
+
+
+</ul>
+
+
+
+            </div>
+          <div id="side_navigation_border_bottom"></div>
+        </div>
+
+
+
+
+        <div id="content_article" class="wider">
+
+
+      
+        <img src="../../../../images/uploads/devcenter/common_cnt_icon.png" alt="" height="135" width="250" style="border: 0; margin: 0 0 20px 0;" alt="image" />
+
+<h2>HTC Common Controls Overview</h2>
+
+<p>HTC has developed a suite of customized controls which are part of the HTC OpenSense UI framework. These controls are general purpose controls that extend the existing set of Android widgets and are called common controls. The HTC common controls can be reused by application and widget developers to provide a HTC look and feel in their applications.</p>
+
+<p>The common controls are part of the HTC OpenSense UI framework and projects using these controls should target the latest HTC devices. In addition to the controls there are additional support classes provided that are used by the common controls.  With this first release of the HTC OpenSense SDK, we will initially preview a specific control that currently runs on several versions of HTC Sense on various phones and tablets and will release a more comprehensive list of controls at a future date.</p>
+
+<p><strong><em>The following common controls are demonstrated with the included sample code:</em></strong></p>
+
+<p><strong>DatePicker</strong> and <strong>TimePicker</strong> - These pickers are controls which are configurable dial selectors so
+that it can be tailored to custom requirements. It can be easily
+configured for time and date representations.</p>
+
+<p>
+Here are the screenshots of the sample applications:</p>
+<table style="text-align: center" border="0" cellpadding="3" cellspacing="3">
+<tbody>
+<tr>
+<td><br>DatePicker Screen</br>
+<img style="width: 330px; height: 587px;" alt="" src="../../../../images/uploads/devcenter/DatePicker.png"></td> 
+<td>&nbsp; &nbsp; &nbsp;</td>
+<td><br>TimePicker Screen</br>
+<img
+style="width: 330px; height: 587px;" alt="" src="../../../../images/uploads/devcenter/TimePicker.png">
+</td>
+</tr>
+</tbody>
+</table>
+<p>
+
+<p><strong>HtcListView</strong> - HtcListView control shows items in a vertically scrolling list similar to a common ListView. It includes bouncing and fast scrolling which provides an added user experience. The HTC list view can be used in a similar way as an Android list view with an adapter.</p>
+
+<img style="width: 330px; height: 587px;" alt="" src="../../../../images/uploads/devcenter/HtcListViewSimple.png">
+
+<p><strong>TabPlus</strong> - HTC has developed the TabPlus control which functions like a tabbed pane control but with additional features and the HTC Sense look and feel. The TabPlus control is used to group items (views or activities) under different customizable "tabs". The TabPlus provides the following additional features.</p>
+
+<ul>
+<li>Add, remove or re-order the tabs by using a tab-pool</li>
+<li>Store the state of the tabs in the application side database automatically</li>
+<li>Support for nested tab</li>
+</ul>
+
+<p>The TabPlus control display is designed to:</p>
+
+<ul>
+<li>Integrate several views in an application where each view is associated (controlled) with a tab.
+<li>Allow editing (add/remove/shift) the tabs (and their content) from the carousel widget (tab selection bar) by providing a separate edit mode view.</li>
+</ul>
+
+<p>The TabPlus control is comprised primarily of the Java classes, CarouselActivuty, CarouselHost and CarouselWidget. The TabPlus control is referenced in the documentation and code by "Carousel".</p>
+
+<p>The tabs portion of the TabPlus control is shown at the bottom of this screenshot which is displaying a selected tab's pane containing an activity that simply displays an image.</p>
+
+<table style="text-align: center" border="0" cellpadding="3" cellspacing="3">
+<tbody>
+<tr>
+<td><br>TabPlus Screen</br>
+<img src="../../../../images/uploads/devcenter/Carousel.png" alt="" style="border: 0; width: 330px; height: 587px" alt="image" />
+<td>&nbsp; &nbsp; &nbsp;</td>
+<td><br>TabPlus for Sense 4.0</br>
+<img src="../../../../images/uploads/devcenter/TabPlus4.png" alt="" style="border: 0; width: 330px; height: 587px;" alt="image" />
+</td>
+</tr>
+</tbody>
+</table>
+
+<p>You'll see that for this example, we are using similar icons for the tabs found in the HTC Sense native Music application.  In fact, the TabPlus control is used in that and many other HTC Sense applicattions.  Developers can now include this control in their own applications so that their users can have a seamless UI experience with the common applications they use regularly.</p>
+
+<p><i><b>Note:</b> In future articles and tutorials we will also describe how applications can target both devices with HTC Sense and those without it. The sample provided will only run on devices running recent versions of HTC Sense.</i></p>
+        
+  
+
+
+        </div>
+
+
+      </div>
+
+
+
+    	<div class="clear"></div>
+    </div>
+  </div>
+
+  <div id="footer_container">
+    <div id="footer">
+    	<a href="http://www.htc.com/" id="footer_logo" style="background: none"><img src="../../../../assets/img/htc-logo-footer.svg" style="width:67px; height:37px"/></a>
+	    <div class="left">
+		    Copyright &copy; 2026 HTC Corporation. All rights reserved.
+		    <ul>
+		      <li><a href="../../../../terms.html">Terms of Use</a></li>
+		      
+		      <li><a href="https://www.htc.com/us/terms/privacy/">Privacy Policy</a></li>
+		      <li><a href="../../../../about.html">About HTCdev</a></li>
+		      
+		    </ul>
+	    </div>
+    	<div class="right" id="footer_twitter">
+	      <a href="http://www.twitter.com/htcdev">Follow Us</a>
+	</div>  
+
+    	<div class="clear"></div>
+     </div>
+   </div>
+
+
+<div id="eol-notice" style="position:fixed;top:0;left:0;right:0;z-index:99999;background:#c8102e;color:#fff;text-align:center;font-size:15px;line-height:1.5;padding:10px 16px;box-shadow:0 2px 6px rgba(0,0,0,.3);">
+  <strong>Service Termination Notice:</strong> HTCdev will cease operations on December 31, 2026. Thank you for your continued support! If you have any questions, please contact <a href="https://www.htc.com/us/support/" target="_blank" style="color:#fff;text-decoration:underline;">Customer Support</a>.
+</div>
+<script>(function(){var h=document.getElementById('eol-notice').offsetHeight;document.body.style.paddingTop=h+'px';var c=document.getElementById('container');if(c&&getComputedStyle(c).position==='static'){c.style.position='relative';}})();</script>
+
+    
+<script type="text/javascript" src="../../../../assets/js/libs/jquery-1.5.2.min.js"></script>
+<script type="text/javascript" src="../../../../assets/js/htc.global.js"></script>
+<script type="text/javascript" src="../../../../assets/js/plugins/jquery.fi.ui.button.js"></script>
+<script type="text/javascript" src="../../../../assets/js/plugins/jquery.fi.checkbox.js"></script>
+<script type="text/javascript" src="../../../../assets/js/plugins/jquery.fi.paginate-dropdown.js"></script>
+<script type="text/javascript" src="../../../../assets/js/plugins/jquery.fi.validate.js"></script>
+<script type="text/javascript" src="../../../../assets/js/plugins/jquery.fi.placeholder.js"></script>
+<script type="text/javascript" src="../../../../assets/js/plugins/jquery.cycle.lite.mod.js"></script>
+<script type="text/javascript" src="../../../../assets/js/fancybox/jquery.fancybox-1.3.4.pack.js"></script>
+
+<script type="text/javascript">
+
+/**
+ * HTC Developer Center
+ * 
+ * 
+ * @author Andreas Zecher (Fantasy Interactive)
+ * @version 0.1
+ * 
+ * @uses js/jquery-1.5.js
+ * @uses js/plugins/jquery.fi.ui.button.js
+ * @uses js/plugins/jquery.fi.checkbox.js
+ * @uses js/plugins/jquery.cycle.lite.js
+ * 
+ * @method
+ * init()
+ * - Initializes the component 
+ * 
+ */
+
+
+$(function() {
+  
+    // Style checkboxes  
+
+    $('input[type="checkbox"]:not(.nostyle)').checkbox();
+    
+    // Style buttons
+    
+    $('#user_login').button({
+        buttonClass: "green-button-small"
+    });
+    
+    $('.large_form input[type="submit"]').button({
+        buttonClass: "green-button-big"
+    });
+    
+    $('#bootloader_accept_terms_submit').button({
+        buttonClass: "green-button"
+    });
+	
+    // Handle default values and focus state for input fields and textareas
+
+	$('.large_form input, #feedback_form textarea, #bootloader_form textarea, .small_form input, #nav form input, .compact_form input' ).placeholder();
+
+      $('#registration_form').validate(); 
+$('#legal-terms').validate();
+   
+/*    // Show success popup in large forms
+        
+    $('#feedback_form, #login_form, #user_tool_bar, #bootloader_form, #bootloader_accept_terms').validate(  );    
+	
+	$('.trigger-modal').live('click', function(e) {
+		e.preventDefault();
+		$(this).modal();
+	});
+	
+    $('#feedback_form, #registration_form, #bootloader_form').submit( function(e) {
+      e.preventDefault();
+      $('#feedback_form, #registration_form').confirmationPopup();            
+    });
+*/
+              
+// Handle thumbnail navigation in homepage marquee
+    $('#homepage_marquee_nav li').click(function(e) {
+      e.preventDefault();
+ if(!$(this).hasClass('active')) {
+      $('.homepage_marquee').fadeOut(200);
+     var classname = $(this).attr('class');
+     $('.homepage_marquee.' + classname).delay(200).fadeIn(200); 
+     $(this).siblings().removeClass('active');    
+     $(this).addClass('active');
+}
+    });   
+
+ 
+    // Handle cycling of events panel
+    
+    $('.events').cycle({ 
+        fx:    'fade', 
+        timeout: 6000,
+        speed:  900,
+        sync:   0,
+        pause:  0
+     });
+    
+     // Style country select dropdown in user registration form
+
+     $('#registration_country').paginateDropDown();
+
+     $('#registration_email').bind('change', function(e) {
+       var disposable_email_error_div = $('#disposable-email-error');
+       var email_field = $('#registration_email');
+       var current_email_value = $.trim(email_field.val());
+       if(current_email_value) {
+         $.ajax({
+           url: '/_register_email_check.php',
+           type: 'POST',
+           data: 'email=' + current_email_value,
+           dataType: 'json',
+           success: function(data, statusCode, xhr) {
+             if(data.success) {
+               email_field.addClass('valid');
+               email_field.removeClass('invalid');
+               disposable_email_error_div.text('');
+             } else {
+               email_field.addClass('invalid');
+               email_field.removeClass('valid');
+               disposable_email_error_div.text('Sorry, email addresses from that domain are not allowed.');
+             }
+           },
+           error: function() {
+             disposable_email_error_div.text('An error occured. Please try again.');
+           }
+         });
+       }
+     });
+});
+
+</script>
+
+<script type="text/javascript">
+ 
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-8738086-4']);
+  _gaq.push(['_setDomainName', 'none']);
+  _gaq.push(['_setAllowLinker', true]);
+  _gaq.push(['_trackPageview']);
+ 
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+ 
+</script>
+
+<script>
+    $(document).ready(function(){  
+
+		$("a[href^='http://www.htcdev.com']")
+   .each(function()
+   { 
+      this.href = this.href.replace(/^http:\/\/www\.htcdev\.com\/devcenter\/opensense-sdk\/\?/, 
+         "http://www.htcdev.com/devcenter/opensense-sdk");
+   });
+
+$(".topnav > li > .subnav").each(function(){ if($(this).children().length > 0) { $('<span class="none"></span>').insertBefore($(this)); } else { $(this).parent().attr('id', 'no-children'); }});        
+//$('<span class="none"></span>').insertBefore('ul.subnav');
+
+		$("ul.topnav li.current span.none").removeClass('none').addClass('subhover');
+
+		$("ul.topnav li span").click(function() {
+			var $this = $(this);
+			if ($this.hasClass("none")) {
+				// already been clicked once, hide it
+				$this.parent().find("ul.subnav").slideDown('fast').show();
+				$this.removeClass("none").addClass("subhover");
+			}
+			else {
+				// first time this is clicked, mark it
+				$this.parent().find("ul.subnav").slideUp('fast');
+				$this.removeClass("subhover").addClass("none");
+			}
+		});
+
+    });
+</script>
+
+<script>
+function getParameterByName(name) {
+    var match = RegExp('[?&]' + name + '=([^&]*)').exec(window.location.search);
+    return match && decodeURIComponent(match[1].replace(/\+/g, ' '));
+}
+
+var packageUrl = getParameterByName('package');
+if(packageUrl && $("#api")){
+  $("#api").attr("src", packageUrl);
+}
+
+</script>
+
+<script type="text/javascript" src="../../../../assets/js/menu.js"></script>
+
+</body>
+</html>
+
+	

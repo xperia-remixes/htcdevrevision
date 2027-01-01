@@ -1,0 +1,2335 @@
+<!DOCTYPE html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+
+  <meta name="description" content="Javadoc API documentation." />
+
+<link rel="shortcut icon" type="image/x-icon" href="https://www.htcdev.com/api/addon-docs/reference/favicon.ico" />
+<title>
+
+  ReadOnlyPenProps - HTC SDK Addon APIs.
+
+
+</title>
+<link href="../../../../../../assets/doclava-developer-docs.css" rel="stylesheet" type="text/css" />
+<link href="../../../../../../assets/customizations.css" rel="stylesheet" type="text/css" />
+<script src="../../../../../../assets/search_autocomplete.js" type="text/javascript"></script>
+<script src="../../../../../../assets/jquery-resizable.min.js" type="text/javascript"></script>
+<script src="../../../../../../assets/doclava-developer-docs.js" type="text/javascript"></script>
+<script src="../../../../../../assets/prettify.js" type="text/javascript"></script>
+<script type="text/javascript">
+  setToRoot("../../../../../", "../../../../../../assets/");
+</script>
+<script src="../../../../../../assets/doclava-developer-reference.js" type="text/javascript"></script>
+<script src="../../../../../../assets/navtree_data.js" type="text/javascript"></script>
+<script src="../../../../../../assets/customizations.js" type="text/javascript"></script>
+<noscript>
+  <style type="text/css">
+    html,body{overflow:auto;}
+    #body-content{position:relative; top:0;}
+    #doc-content{overflow:visible;border-left:3px solid #666;}
+    #side-nav{padding:0;}
+    #side-nav .toggle-list ul {display:block;}
+    #resize-packages-nav{border-bottom:3px solid #666;}
+  </style>
+</noscript>
+</head>
+
+<body class="2.0">
+
+<div id="header">
+    <div id="headerLeft">
+    
+    </div>
+    <div id="headerRight">
+      
+  <div id="search" >
+      <div id="searchForm">
+          <form accept-charset="utf-8" class="gsc-search-box" 
+                onsubmit="return submit_search()">
+            <table class="gsc-search-box" cellpadding="0" cellspacing="0"><tbody>
+                <tr>
+                  <td class="gsc-input">
+                    <input id="search_autocomplete" class="gsc-input" type="text" size="33" autocomplete="off"
+                      title="search developer docs" name="q"
+                      value="search developer docs"
+                      onFocus="search_focus_changed(this, true)"
+                      onBlur="search_focus_changed(this, false)"
+                      onkeydown="return search_changed(event, true, '../../../../../')"
+                      onkeyup="return search_changed(event, false, '../../../../../')" />
+                  <div id="search_filtered_div" class="no-display">
+                      <table id="search_filtered" cellspacing=0>
+                      </table>
+                  </div>
+                  </td>
+                  <td class="gsc-search-button">
+                    <input type="submit" value="Search" title="search" id="search-button" class="gsc-search-button" />
+                  </td>
+                  <td class="gsc-clear-button">
+                    <div title="clear results" class="gsc-clear-button">&nbsp;</div>
+                  </td>
+                </tr></tbody>
+              </table>
+          </form>
+      </div><!-- searchForm -->
+  </div><!-- search -->
+      
+        
+  <div id="api-level-toggle">
+    <input type="checkbox" id="apiLevelCheckbox" onclick="toggleApiLevelSelector(this)" />
+    <label for="apiLevelCheckbox" class="disabled">Filter by API Level: </label>
+    <select id="apiLevelSelector">
+      <!-- option elements added by buildApiLevelSelector() -->
+    </select>
+  </div>
+  <script>
+   var SINCE_DATA = [ '2.0', '2.1', '2.2', '4.0', '4.1', '4.2', '4.3', '4.4', '4.5', '4.6', '4.7', '4.8', '4.9', '4.10', '4.11', '4.12', '4.20' ];
+    
+    var SINCE_LABELS = [ '2.0', '2.1', '2.2', '4.0', '4.1', '4.2', '4.3', '4.4', '4.5', '4.6', '4.7', '4.8', '4.9', '4.10', '4.11', '4.12', '4.20' ];
+    buildApiLevelSelector();
+    addLoadEvent(changeApiLevel);
+  </script>
+
+
+      
+    </div>
+</div><!-- header -->
+
+
+  <div class="g-section g-tpl-240" id="body-content">
+    <div class="g-unit g-first side-nav-resizable" id="side-nav">
+      <div id="swapper">
+        <div id="nav-panels">
+          <div id="resize-packages-nav">
+            <div id="packages-nav">
+              <div id="index-links"><nobr>
+                <a href="../../../../../packages.html"  >Package Index</a> | 
+                <a href="../../../../../classes.html" >Class Index</a></nobr>
+              </div>
+              <ul>
+                
+    <li class="api apilevel-2.0">
+  <a href="../../../../../android/package-summary.html">android</a></li>
+
+    <li class="api apilevel-2.0">
+  <a href="../../../app/package-summary.html">com.htc.app</a></li>
+
+    <li class="api apilevel-2.0">
+  <a href="../../../content/package-summary.html">com.htc.content</a></li>
+    <li class="api apilevel-4.0">
+  <a href="../../../fragment/content/package-summary.html">com.htc.fragment.content</a></li>
+    <li class="api apilevel-4.0">
+  <a href="../../../fragment/widget/package-summary.html">com.htc.fragment.widget</a></li>
+
+    <li class="api apilevel-">
+  <a href="../../../lockscreen/fusion/open/package-summary.html">com.htc.lockscreen.fusion.open</a></li>
+    <li class="api apilevel-">
+  <a href="../../../lockscreen/open/phone/package-summary.html">com.htc.lockscreen.open.phone</a></li>
+
+    <li class="api apilevel-2.0">
+  <a href="../../engine/package-summary.html">com.htc.painting.engine</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../engine/render/package-summary.html">com.htc.painting.engine.render</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../engine/stroke/package-summary.html">com.htc.painting.engine.stroke</a></li>
+    <li class="api apilevel-4.2">
+  <a href="../../pal/package-summary.html">com.htc.painting.pal</a></li>
+    <li class="api apilevel-4.0">
+  <a href="../../penmenu/package-summary.html">com.htc.painting.penmenu</a></li>
+    <li class="api apilevel-4.0">
+  <a href="../../penmenu/highlight/package-summary.html">com.htc.painting.penmenu.highlight</a></li>
+    <li class="api apilevel-4.0">
+  <a href="../../penmenu15/package-summary.html">com.htc.painting.penmenu15</a></li>
+    <li class="api apilevel-4.8">
+  <a href="../../penmenu15/view/package-summary.html">com.htc.painting.penmenu15.view</a></li>
+    <li class="selected api apilevel-2.0">
+  <a href="package-summary.html">com.htc.painting.tool.pen</a></li>
+    <li class="api apilevel-4.1">
+  <a href="../../../pen/package-summary.html">com.htc.pen</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../../provider/package-summary.html">com.htc.provider</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../../res/package-summary.html">com.htc.res</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../../util/skin/package-summary.html">com.htc.util.skin</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../../view/package-summary.html">com.htc.view</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../../view/table/package-summary.html">com.htc.view.table</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../../view/util/package-summary.html">com.htc.view.util</a></li>
+    <li class="api apilevel-2.0">
+  <a href="../../../widget/package-summary.html">com.htc.widget</a></li>
+              </ul><br/>
+            </div> <!-- end packages -->
+          </div> <!-- end resize-packages -->
+          <div id="classes-nav">
+            <ul>
+              
+              
+    <li><h2>Classes</h2>
+      <ul>
+          <li class="api apilevel-2.0"><a href="BasePen.html">BasePen</a></li>
+          <li class="api apilevel-2.0"><a href="Pen.html">Pen</a></li>
+          <li class="api apilevel-2.0"><a href="PenConfigAdapter.html">PenConfigAdapter</a></li>
+          <li class="api apilevel-2.0"><a href="PenProps.html">PenProps</a></li>
+          <li class="api apilevel-2.0"><a href="PenPropsDatabase.html">PenPropsDatabase</a></li>
+          <li class="api apilevel-2.0"><a href="PenUtils.html">PenUtils</a></li>
+          <li class="selected api apilevel-2.0"><a href="ReadOnlyPenProps.html">ReadOnlyPenProps</a></li>
+      </ul>
+    </li>
+              
+              
+              
+    <li><h2>Exceptions</h2>
+      <ul>
+          <li class="api apilevel-2.0"><a href="PenException.html">PenException</a></li>
+      </ul>
+    </li>
+              
+            </ul><br/>
+          </div><!-- end classes -->
+        </div><!-- end nav-panels -->
+        <div id="nav-tree" style="display:none">
+          <div id="index-links"><nobr>
+            <a href="../../../../../packages.html"  >Package Index</a> | 
+            <a href="../../../../../classes.html" >Class Index</a></nobr>
+          </div>
+        </div><!-- end nav-tree -->
+      </div><!-- end swapper -->
+    </div> <!-- end side-nav -->
+    <script>
+      if (!isMobile) {
+        $("<a href='ReadOnlyPenProps.html#' id='nav-swap' onclick='swapNav();return false;' style='font-size:10px;line-height:9px;margin-left:1em;text-decoration:none;'><span id='tree-link'>Use Tree Navigation</span><span id='panel-link' style='display:none'>Use Panel Navigation</span></a>").appendTo("#side-nav");
+        chooseDefaultNav();
+        if ($("#nav-tree").is(':visible')) {
+          init_default_navtree("../../../../../");
+        } else {
+          addLoadEvent(function() {
+            scrollIntoView("packages-nav");
+            scrollIntoView("classes-nav");
+          });
+        }
+        $("#swapper").css({borderBottom:"2px solid #aaa"});
+      } else {
+        swapNav(); // tree view should be used on mobile
+      }
+    </script>
+
+
+
+<div class="g-unit" id="doc-content">
+
+<div id="api-info-block">
+
+
+
+  
+   
+  
+  
+   
+  
+  
+   
+  
+  
+
+  
+   
+  
+  
+  
+  
+
+
+<div class="sum-details-links">
+
+
+Summary:
+
+
+
+
+
+
+  <a href="ReadOnlyPenProps.html#inhconstants">Inherited Constants</a>
+  
+
+
+
+  &#124; <a href="ReadOnlyPenProps.html#inhfields">Inherited Fields</a>
+  
+
+
+  &#124; <a href="ReadOnlyPenProps.html#pubctors">Ctors</a>
+  
+
+
+
+
+  &#124; <a href="ReadOnlyPenProps.html#promethods">Protected Methods</a>
+  
+
+
+  &#124; <a href="ReadOnlyPenProps.html#inhmethods">Inherited Methods</a>
+
+&#124; <a href="ReadOnlyPenProps.html#" onclick="return toggleAllClassInherited()" id="toggleAllClassInherited">[Expand All]</a>
+
+</div><!-- end sum-details-links -->
+<div class="api-level">
+  
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+
+  
+  
+
+</div>
+</div><!-- end api-info-block -->
+
+
+<!-- ======== START OF CLASS DATA ======== -->
+
+<div id="jd-header">
+    public
+     
+    final 
+    
+    class
+<h1>ReadOnlyPenProps</h1>
+
+
+
+  
+  
+  
+
+  
+    extends <a href="PenProps.html">PenProps</a><br/>
+  
+  
+  
+
+  
+  
+  
+
+
+</div><!-- end header -->
+
+<div id="naMessage"></div>
+
+<div id="jd-content" class="api apilevel-2.0">
+<table class="jd-inheritance-table">
+
+
+    <tr>
+         	
+        <td colspan="3" class="jd-inheritance-class-cell"><a href="http://developer.android.com/reference/java/lang/Object.html">java.lang.Object</a></td>
+    </tr>
+    
+
+    <tr>
+        
+            <td class="jd-inheritance-space">&nbsp;&nbsp;&nbsp;&#x21b3;</td>
+         	
+        <td colspan="2" class="jd-inheritance-class-cell"><a href="PenProps.html">com.htc.painting.tool.pen.PenProps</a></td>
+    </tr>
+    
+
+    <tr>
+        
+            <td class="jd-inheritance-space">&nbsp;</td>
+        
+            <td class="jd-inheritance-space">&nbsp;&nbsp;&nbsp;&#x21b3;</td>
+         	
+        <td colspan="1" class="jd-inheritance-class-cell">com.htc.painting.tool.pen.ReadOnlyPenProps</td>
+    </tr>
+    
+
+</table>
+
+
+
+
+
+
+
+<div class="jd-descr">
+
+
+<h2>Class Overview</h2>
+<p>Read-only pen properties. Can't be modified.
+</p>
+
+
+
+
+
+</div><!-- jd-descr -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="jd-descr">
+
+
+<h2>Summary</h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- =========== ENUM CONSTANT SUMMARY =========== -->
+<table id="inhconstants" class="jd-sumtable"><tr><th>
+  <a href="ReadOnlyPenProps.html#" class="toggle-all" onclick="return toggleAllInherited(this, null)">[Expand]</a>
+  <div style="clear:left;">Inherited Constants</div></th></tr>
+
+
+<tr class="api apilevel-" >
+<td colspan="12">
+
+  <a href="ReadOnlyPenProps.html#" onclick="return toggleInherited(this, null)" id="inherited-constants-com.htc.painting.tool.pen.PenProps" class="jd-expando-trigger closed"
+          ><img id="inherited-constants-com.htc.painting.tool.pen.PenProps-trigger"
+          src="../../../../../../assets/images/triangle-closed.png"
+          class="jd-expando-trigger-img" /></a>From class
+<a href="PenProps.html">com.htc.painting.tool.pen.PenProps</a>
+<div id="inherited-constants-com.htc.painting.tool.pen.PenProps">
+  <div id="inherited-constants-com.htc.painting.tool.pen.PenProps-list"
+        class="jd-inheritedlinks">
+  </div>
+  <div id="inherited-constants-com.htc.painting.tool.pen.PenProps-summary" style="display: none;">
+    <table class="jd-sumtable-expando">
+    
+
+    
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol">int</td>
+        <td class="jd-linkcol"><a href="PenProps.html#FLAG_IS_DEFAULT_PEN">FLAG_IS_DEFAULT_PEN</a></td>
+        <td class="jd-descrcol" width="100%">Flag which is used at KEY_FLAGS
+ <P>Set it to KEY_FLAGS if this pen is the default pen</P>
+</td>
+    </tr>
+    
+    
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol">int</td>
+        <td class="jd-linkcol"><a href="PenProps.html#FLAG_IS_ERASER">FLAG_IS_ERASER</a></td>
+        <td class="jd-descrcol" width="100%">Flag which is used at KEY_FLAGS
+ <P>Set it to KEY_FLAGS if this pen is an eraser</P>
+</td>
+    </tr>
+    
+    
+    <tr class="alt-color api apilevel-4.0" >
+        <td class="jd-typecol">int</td>
+        <td class="jd-linkcol"><a href="PenProps.html#FLAG_IS_HIGHLIGHTER">FLAG_IS_HIGHLIGHTER</a></td>
+        <td class="jd-descrcol" width="100%">Flag which is used at KEY_FLAGS
+ <P>Set it to KEY_FLAGS if this pen is the default pen</P>
+</td>
+    </tr>
+    
+    
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol">int</td>
+        <td class="jd-linkcol"><a href="PenProps.html#FLAG_IS_RENDER_SUPPLIER">FLAG_IS_RENDER_SUPPLIER</a></td>
+        <td class="jd-descrcol" width="100%">Flag which is used at KEY_FLAGS
+ <P>Set it to KEY_FLAGS if this pen is also an interface of IRenderSupplier</P>
+</td>
+    </tr>
+    
+    
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol">int</td>
+        <td class="jd-linkcol"><a href="PenProps.html#FLAG_IS_SKIA_SIMPLE_PEN">FLAG_IS_SKIA_SIMPLE_PEN</a></td>
+        <td class="jd-descrcol" width="100%">Flag which is used at KEY_FLAGS
+ <P>Set it to KEY_FLAGS if this pen is a simple pen</P>
+</td>
+    </tr>
+    
+    
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><a href="http://developer.android.com/reference/java/lang/String.html">String</a></td>
+        <td class="jd-linkcol"><a href="PenProps.html#KEY_APP_PACKAGENAME">KEY_APP_PACKAGENAME</a></td>
+        <td class="jd-descrcol" width="100%">The application package name which is written at AndroidManifest.xml
+ <P>Type: String</P>
+ <P>Require Field: true</P>
+</td>
+    </tr>
+    
+    
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><a href="http://developer.android.com/reference/java/lang/String.html">String</a></td>
+        <td class="jd-linkcol"><a href="PenProps.html#KEY_BACKGROUND_RESID">KEY_BACKGROUND_RESID</a></td>
+        <td class="jd-descrcol" width="100%">The pen background image resource id
+ <P>Type: int</P>
+ <P>Require Field: false</P>
+</td>
+    </tr>
+    
+    
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><a href="http://developer.android.com/reference/java/lang/String.html">String</a></td>
+        <td class="jd-linkcol"><a href="PenProps.html#KEY_COLOR_ADJUSTABLE">KEY_COLOR_ADJUSTABLE</a></td>
+        <td class="jd-descrcol" width="100%">The user can change pen width or not
+ <P>Type: boolean</P>
+ <P>Require Field: true</P>
+ <P>Default Value: true</P>
+</td>
+    </tr>
+    
+    
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><a href="http://developer.android.com/reference/java/lang/String.html">String</a></td>
+        <td class="jd-linkcol"><a href="PenProps.html#KEY_COLOR_DEFAULT">KEY_COLOR_DEFAULT</a></td>
+        <td class="jd-descrcol" width="100%">The default pen color
+ <P>Type: int</P>
+ <P>Require Field: true</P>
+ <P>Default Value: Color.BLACK</P>
+</td>
+    </tr>
+    
+    
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><a href="http://developer.android.com/reference/java/lang/String.html">String</a></td>
+        <td class="jd-linkcol"><a href="PenProps.html#KEY_DISPLAY_NAME_RESID">KEY_DISPLAY_NAME_RESID</a></td>
+        <td class="jd-descrcol" width="100%">The pen display name resource id
+ <P>Type: long</P>
+ <P>Require Field: true</P>
+</td>
+    </tr>
+    
+    
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><a href="http://developer.android.com/reference/java/lang/String.html">String</a></td>
+        <td class="jd-linkcol"><a href="PenProps.html#KEY_FIXED_WIDTH_ARRAY">KEY_FIXED_WIDTH_ARRAY</a></td>
+        <td class="jd-descrcol" width="100%">Current pen tool box only support 5 width, if this value is set, 
+ PIM will use these width values
+    
+ <P>Type: float[]</P>
+ <P>Require Field: false</P>
+</td>
+    </tr>
+    
+    
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><a href="http://developer.android.com/reference/java/lang/String.html">String</a></td>
+        <td class="jd-linkcol"><a href="PenProps.html#KEY_FLAGS">KEY_FLAGS</a></td>
+        <td class="jd-descrcol" width="100%">Some basic flags
+ <P>Type: int</P>
+ <P>Require Field: true</P>
+ <P>Default Value: 0x0000</P>
+</td>
+    </tr>
+    
+    
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><a href="http://developer.android.com/reference/java/lang/String.html">String</a></td>
+        <td class="jd-linkcol"><a href="PenProps.html#KEY_PEN_CLASSNAME">KEY_PEN_CLASSNAME</a></td>
+        <td class="jd-descrcol" width="100%">The classname which inherits com.htc.painting.tool.pen.Pen
+ <P>Type: String</P>
+ <P>Require Field: true</P>
+</td>
+    </tr>
+    
+    
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><a href="http://developer.android.com/reference/java/lang/String.html">String</a></td>
+        <td class="jd-linkcol"><a href="PenProps.html#KEY_PEN_DISABLE_IMAGE_RESID">KEY_PEN_DISABLE_IMAGE_RESID</a></td>
+        <td class="jd-descrcol" width="100%">The pen disable image resource id
+ <P>Type: int</P>
+ <P>Require Field: false</P>
+</td>
+    </tr>
+    
+    
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><a href="http://developer.android.com/reference/java/lang/String.html">String</a></td>
+        <td class="jd-linkcol"><a href="PenProps.html#KEY_PEN_NAME">KEY_PEN_NAME</a></td>
+        <td class="jd-descrcol" width="100%">The pen unique name
+ <P>Type: String</P>
+ <P>Require Field: true</P>
+</td>
+    </tr>
+    
+    
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><a href="http://developer.android.com/reference/java/lang/String.html">String</a></td>
+        <td class="jd-linkcol"><a href="PenProps.html#KEY_SUPPORTED_COLOR_ARRAY">KEY_SUPPORTED_COLOR_ARRAY</a></td>
+        <td class="jd-descrcol" width="100%">if this value is set, PIM will use these color values only
+    
+ <P>Type: int[]</P>
+ <P>Require Field: false</P>
+</td>
+    </tr>
+    
+    
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><a href="http://developer.android.com/reference/java/lang/String.html">String</a></td>
+        <td class="jd-linkcol"><a href="PenProps.html#KEY_THUMBNAIL_RESID">KEY_THUMBNAIL_RESID</a></td>
+        <td class="jd-descrcol" width="100%">The pen thumbnail resource id
+ <P>Type: int</P>
+ <P>Require Field: false</P>
+</td>
+    </tr>
+    
+    
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><a href="http://developer.android.com/reference/java/lang/String.html">String</a></td>
+        <td class="jd-linkcol"><a href="PenProps.html#KEY_TRANSPARENCY_ADJUSTABLE">KEY_TRANSPARENCY_ADJUSTABLE</a></td>
+        <td class="jd-descrcol" width="100%">The user can adjust pen transparency or not
+ <P>Type: boolean</P>
+ <P>Require Field: true</P>
+ <P>Default Value: false</P>
+</td>
+    </tr>
+    
+    
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><a href="http://developer.android.com/reference/java/lang/String.html">String</a></td>
+        <td class="jd-linkcol"><a href="PenProps.html#KEY_TRANSPARENCY_ALPHA_DEFAULT">KEY_TRANSPARENCY_ALPHA_DEFAULT</a></td>
+        <td class="jd-descrcol" width="100%">The transparency alpha value
+ <P>Type: int</P>
+ <P>Require Field: true</P>
+ <P>Default Value: 0</P>
+ <P>Value: 0-255 (follow skia design)</P>
+</td>
+    </tr>
+    
+    
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><a href="http://developer.android.com/reference/java/lang/String.html">String</a></td>
+        <td class="jd-linkcol"><a href="PenProps.html#KEY_VERSION">KEY_VERSION</a></td>
+        <td class="jd-descrcol" width="100%">This pen version, we can use this version info to know that
+ we shall use new pen to replace old pen or not.</td>
+    </tr>
+    
+    
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><a href="http://developer.android.com/reference/java/lang/String.html">String</a></td>
+        <td class="jd-linkcol"><a href="PenProps.html#KEY_WIDTH_ADJUSTABLE">KEY_WIDTH_ADJUSTABLE</a></td>
+        <td class="jd-descrcol" width="100%">The user can change pen width or not
+ <P>Type: boolean</P>
+ <P>Require Field: true</P>
+ <P>Default Value: true</P>
+</td>
+    </tr>
+    
+    
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><a href="http://developer.android.com/reference/java/lang/String.html">String</a></td>
+        <td class="jd-linkcol"><a href="PenProps.html#KEY_WIDTH_DEFAULT">KEY_WIDTH_DEFAULT</a></td>
+        <td class="jd-descrcol" width="100%">The default pen width
+ <P>Type: float</P>
+ <P>Require Field: true</P>
+ <P>Default Value: 25</P>
+</td>
+    </tr>
+    
+    
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><a href="http://developer.android.com/reference/java/lang/String.html">String</a></td>
+        <td class="jd-linkcol"><a href="PenProps.html#KEY_WIDTH_MAX">KEY_WIDTH_MAX</a></td>
+        <td class="jd-descrcol" width="100%">The maximum available pen width
+ <P>Type: float</P>
+ <P>Require Field: true</P>
+ <P>Default Value: 20</P>
+</td>
+    </tr>
+    
+    
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><a href="http://developer.android.com/reference/java/lang/String.html">String</a></td>
+        <td class="jd-linkcol"><a href="PenProps.html#KEY_WIDTH_MIN">KEY_WIDTH_MIN</a></td>
+        <td class="jd-descrcol" width="100%">The minimum available pen width
+ <P>Type: float</P>
+ <P>Require Field: true</P>
+ <P>Default Value: 1</P>
+</td>
+    </tr>
+    
+    
+</table>
+  </div>
+</div>
+</td></tr>
+
+
+
+
+</table>
+
+
+
+
+
+
+
+<!-- =========== FIELD SUMMARY =========== -->
+<table id="inhfields" class="jd-sumtable"><tr><th>
+  <a href="ReadOnlyPenProps.html#" class="toggle-all" onclick="return toggleAllInherited(this, null)">[Expand]</a>
+  <div style="clear:left;">Inherited Fields</div></th></tr>
+
+
+<tr class="api apilevel-" >
+<td colspan="12">
+
+  <a href="ReadOnlyPenProps.html#" onclick="return toggleInherited(this, null)" id="inherited-fields-com.htc.painting.tool.pen.PenProps" class="jd-expando-trigger closed"
+          ><img id="inherited-fields-com.htc.painting.tool.pen.PenProps-trigger"
+          src="../../../../../../assets/images/triangle-closed.png"
+          class="jd-expando-trigger-img" /></a>From class
+<a href="PenProps.html">com.htc.painting.tool.pen.PenProps</a>
+<div id="inherited-fields-com.htc.painting.tool.pen.PenProps">
+  <div id="inherited-fields-com.htc.painting.tool.pen.PenProps-list"
+        class="jd-inheritedlinks">
+  </div>
+  <div id="inherited-fields-com.htc.painting.tool.pen.PenProps-summary" style="display: none;">
+    <table class="jd-sumtable-expando">
+    
+
+    
+      <tr class="alt-color api apilevel-2.0" >
+          <td class="jd-typecol"><nobr>
+          protected
+          
+          
+          <a href="http://developer.android.com/reference/java/util/Map.html">Map</a>&lt;<a href="http://developer.android.com/reference/java/lang/String.html">String</a>,&nbsp;<a href="http://developer.android.com/reference/java/io/Serializable.html">Serializable</a>&gt;</nobr></td>
+          <td class="jd-linkcol"><a href="PenProps.html#mMap">mMap</a></td>
+          <td class="jd-descrcol" width="100%"></td>
+      </tr>
+      
+    
+</table>
+  </div>
+</div>
+</td></tr>
+
+
+
+
+</table>
+
+
+
+
+<!-- ======== CONSTRUCTOR SUMMARY ======== -->
+<table id="pubctors" class="jd-sumtable"><tr><th colspan="12">Public Constructors</th></tr>
+
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            </nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="ReadOnlyPenProps.html#ReadOnlyPenProps()">ReadOnlyPenProps</a></span>()</nobr>
+        
+        <div class="jd-descrdiv">Default constructor
+</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            </nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="ReadOnlyPenProps.html#ReadOnlyPenProps(byte[])">ReadOnlyPenProps</a></span>(byte[] bProperties)</nobr>
+        
+        <div class="jd-descrdiv">Constructor with binary property map</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            </nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="ReadOnlyPenProps.html#ReadOnlyPenProps(com.htc.painting.tool.pen.PenProps)">ReadOnlyPenProps</a></span>(<a href="PenProps.html">PenProps</a> ppb)</nobr>
+        
+        <div class="jd-descrdiv">Constructor with PenProps</div>
+  
+  </td></tr>
+
+
+
+</table>
+
+
+
+
+
+
+
+
+<!-- ========== METHOD SUMMARY =========== -->
+<table id="promethods" class="jd-sumtable"><tr><th colspan="12">Protected Methods</th></tr>
+
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            final
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="ReadOnlyPenProps.html#put(java.lang.String, java.io.Serializable)">put</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key, <a href="http://developer.android.com/reference/java/io/Serializable.html">Serializable</a> value)</nobr>
+        
+        <div class="jd-descrdiv">Inserts a value into the mapping of this Bundle, replacing any 
+ existing value for the given key.</div>
+  
+  </td></tr>
+
+
+
+</table>
+
+
+
+
+
+<!-- ========== METHOD SUMMARY =========== -->
+<table id="inhmethods" class="jd-sumtable"><tr><th>
+  <a href="ReadOnlyPenProps.html#" class="toggle-all" onclick="return toggleAllInherited(this, null)">[Expand]</a>
+  <div style="clear:left;">Inherited Methods</div></th></tr>
+
+
+<tr class="api apilevel-" >
+<td colspan="12">
+  <a href="ReadOnlyPenProps.html#" onclick="return toggleInherited(this, null)" id="inherited-methods-com.htc.painting.tool.pen.PenProps" class="jd-expando-trigger closed"
+          ><img id="inherited-methods-com.htc.painting.tool.pen.PenProps-trigger"
+          src="../../../../../../assets/images/triangle-closed.png"
+          class="jd-expando-trigger-img" /></a>
+From class
+
+  <a href="PenProps.html">com.htc.painting.tool.pen.PenProps</a>
+
+<div id="inherited-methods-com.htc.painting.tool.pen.PenProps">
+  <div id="inherited-methods-com.htc.painting.tool.pen.PenProps-list"
+        class="jd-inheritedlinks">
+  </div>
+  <div id="inherited-methods-com.htc.painting.tool.pen.PenProps-summary" style="display: none;">
+    <table class="jd-sumtable-expando">
+    
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#checkMissingKeyAndTypes()">checkMissingKeyAndTypes</a></span>()</nobr>
+        
+        <div class="jd-descrdiv">Make sure that all key which is declared at this class has been set.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            boolean</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#containsKey(java.lang.String)">containsKey</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key)</nobr>
+        
+        <div class="jd-descrdiv">This key has been set or not</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            boolean</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#equals(java.lang.Object)">equals</a></span>(<a href="http://developer.android.com/reference/java/lang/Object.html">Object</a> object)</nobr>
+        
+        <div class="jd-descrdiv">Compares the specified object to this instance, and returns <code>true</code>
+ if the specified object is a PenProps and both PenProps contain the same
+ PenProps.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            boolean</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#getBoolean(java.lang.String)">getBoolean</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key)</nobr>
+        
+        <div class="jd-descrdiv">Returns the value associated with the given key, or false if
+ no mapping of the desired type exists for the given key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            boolean</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#getBoolean(java.lang.String, boolean)">getBoolean</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key, boolean defaultValue)</nobr>
+        
+        <div class="jd-descrdiv">Returns the value associated with the given key, or defaultValue if
+ no mapping of the desired type exists for the given key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            boolean[]</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#getBooleanArray(java.lang.String)">getBooleanArray</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key)</nobr>
+        
+        <div class="jd-descrdiv">Returns the value associated with the given key, or null if
+ no mapping of the desired type exists for the given key or a null
+ value is explicitly associated with the key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            byte</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#getByte(java.lang.String)">getByte</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key)</nobr>
+        
+        <div class="jd-descrdiv">Returns the value associated with the given key, or (byte) 0 if
+ no mapping of the desired type exists for the given key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="http://developer.android.com/reference/java/lang/Byte.html">Byte</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#getByte(java.lang.String, byte)">getByte</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key, byte defaultValue)</nobr>
+        
+        <div class="jd-descrdiv">Returns the value associated with the given key, or defaultValue if
+ no mapping of the desired type exists for the given key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            byte[]</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#getByteArray(java.lang.String)">getByteArray</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key)</nobr>
+        
+        <div class="jd-descrdiv">Returns the value associated with the given key, or null if
+ no mapping of the desired type exists for the given key or a null
+ value is explicitly associated with the key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            char</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#getChar(java.lang.String)">getChar</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key)</nobr>
+        
+        <div class="jd-descrdiv">Returns the value associated with the given key, or false if
+ no mapping of the desired type exists for the given key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            char</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#getChar(java.lang.String, char)">getChar</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key, char defaultValue)</nobr>
+        
+        <div class="jd-descrdiv">Returns the value associated with the given key, or (char) 0 if
+ no mapping of the desired type exists for the given key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            char[]</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#getCharArray(java.lang.String)">getCharArray</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key)</nobr>
+        
+        <div class="jd-descrdiv">Returns the value associated with the given key, or null if
+ no mapping of the desired type exists for the given key or a null
+ value is explicitly associated with the key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            double</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#getDouble(java.lang.String)">getDouble</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key)</nobr>
+        
+        <div class="jd-descrdiv">Returns the value associated with the given key, or 0.0 if
+ no mapping of the desired type exists for the given key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            double</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#getDouble(java.lang.String, double)">getDouble</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key, double defaultValue)</nobr>
+        
+        <div class="jd-descrdiv">Returns the value associated with the given key, or defaultValue if
+ no mapping of the desired type exists for the given key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            double[]</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#getDoubleArray(java.lang.String)">getDoubleArray</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key)</nobr>
+        
+        <div class="jd-descrdiv">Returns the value associated with the given key, or null if
+ no mapping of the desired type exists for the given key or a null
+ value is explicitly associated with the key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            float</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#getFloat(java.lang.String)">getFloat</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key)</nobr>
+        
+        <div class="jd-descrdiv">Returns the value associated with the given key, or 0.0f if
+ no mapping of the desired type exists for the given key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            float</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#getFloat(java.lang.String, float)">getFloat</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key, float defaultValue)</nobr>
+        
+        <div class="jd-descrdiv">Returns the value associated with the given key, or defaultValue if
+ no mapping of the desired type exists for the given key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            float[]</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#getFloatArray(java.lang.String)">getFloatArray</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key)</nobr>
+        
+        <div class="jd-descrdiv">Returns the value associated with the given key, or null if
+ no mapping of the desired type exists for the given key or a null
+ value is explicitly associated with the key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            int</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#getInt(java.lang.String, int)">getInt</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key, int defaultValue)</nobr>
+        
+        <div class="jd-descrdiv">Returns the value associated with the given key, or defaultValue if
+ no mapping of the desired type exists for the given key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            int</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#getInt(java.lang.String)">getInt</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key)</nobr>
+        
+        <div class="jd-descrdiv">Returns the value associated with the given key, or 0 if
+ no mapping of the desired type exists for the given key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            int[]</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#getIntArray(java.lang.String)">getIntArray</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key)</nobr>
+        
+        <div class="jd-descrdiv">Returns the value associated with the given key, or null if
+ no mapping of the desired type exists for the given key or a null
+ value is explicitly associated with the key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            long</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#getLong(java.lang.String)">getLong</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key)</nobr>
+        
+        <div class="jd-descrdiv">Returns the value associated with the given key, or 0L if
+ no mapping of the desired type exists for the given key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            long</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#getLong(java.lang.String, long)">getLong</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key, long defaultValue)</nobr>
+        
+        <div class="jd-descrdiv">Returns the value associated with the given key, or defaultValue if
+ no mapping of the desired type exists for the given key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            long[]</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#getLongArray(java.lang.String)">getLongArray</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key)</nobr>
+        
+        <div class="jd-descrdiv">Returns the value associated with the given key, or null if
+ no mapping of the desired type exists for the given key or a null
+ value is explicitly associated with the key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            short</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#getShort(java.lang.String)">getShort</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key)</nobr>
+        
+        <div class="jd-descrdiv">Returns the value associated with the given key, or (short) 0 if
+ no mapping of the desired type exists for the given key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            short</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#getShort(java.lang.String, short)">getShort</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key, short defaultValue)</nobr>
+        
+        <div class="jd-descrdiv">Returns the value associated with the given key, or defaultValue if
+ no mapping of the desired type exists for the given key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            short[]</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#getShortArray(java.lang.String)">getShortArray</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key)</nobr>
+        
+        <div class="jd-descrdiv">Returns the value associated with the given key, or null if
+ no mapping of the desired type exists for the given key or a null
+ value is explicitly associated with the key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="http://developer.android.com/reference/java/lang/String.html">String</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#getString(java.lang.String)">getString</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key)</nobr>
+        
+        <div class="jd-descrdiv">Returns the value associated with the given key, or null if
+ no mapping of the desired type exists for the given key or a null
+ value is explicitly associated with the key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="http://developer.android.com/reference/java/lang/String.html">String[]</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#getStringArray(java.lang.String)">getStringArray</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key)</nobr>
+        
+        <div class="jd-descrdiv">Returns the value associated with the given key, or null if
+ no mapping of the desired type exists for the given key or a null
+ value is explicitly associated with the key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#put(java.lang.String, java.io.Serializable)">put</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key, <a href="http://developer.android.com/reference/java/io/Serializable.html">Serializable</a> value)</nobr>
+        
+        <div class="jd-descrdiv">Inserts a value into the mapping of this Bundle, replacing any 
+ existing value for the given key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#putBoolean(java.lang.String, boolean)">putBoolean</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key, boolean value)</nobr>
+        
+        <div class="jd-descrdiv">Inserts a Boolean value into the mapping of this Bundle, replacing
+ any existing value for the given key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#putBooleanArray(java.lang.String, boolean[])">putBooleanArray</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key, boolean[] value)</nobr>
+        
+        <div class="jd-descrdiv">Inserts a boolean array value into the mapping of this Bundle, replacing
+ any existing value for the given key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#putByte(java.lang.String, byte)">putByte</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key, byte value)</nobr>
+        
+        <div class="jd-descrdiv">Inserts a byte value into the mapping of this Bundle, replacing
+ any existing value for the given key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#putByteArray(java.lang.String, byte[])">putByteArray</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key, byte[] value)</nobr>
+        
+        <div class="jd-descrdiv">Inserts a byte array value into the mapping of this Bundle, replacing
+ any existing value for the given key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#putChar(java.lang.String, char)">putChar</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key, char value)</nobr>
+        
+        <div class="jd-descrdiv">Inserts a char value into the mapping of this Bundle, replacing
+ any existing value for the given key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#putCharArray(java.lang.String, char[])">putCharArray</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key, char[] value)</nobr>
+        
+        <div class="jd-descrdiv">Inserts a char array value into the mapping of this Bundle, replacing
+ any existing value for the given key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#putDouble(java.lang.String, double)">putDouble</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key, double value)</nobr>
+        
+        <div class="jd-descrdiv">Inserts a double value into the mapping of this Bundle, replacing
+ any existing value for the given key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#putDoubleArray(java.lang.String, double[])">putDoubleArray</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key, double[] value)</nobr>
+        
+        <div class="jd-descrdiv">Inserts a double array value into the mapping of this Bundle, replacing
+ any existing value for the given key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#putFloat(java.lang.String, float)">putFloat</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key, float value)</nobr>
+        
+        <div class="jd-descrdiv">Inserts a float value into the mapping of this Bundle, replacing
+ any existing value for the given key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#putFloatArray(java.lang.String, float[])">putFloatArray</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key, float[] value)</nobr>
+        
+        <div class="jd-descrdiv">Inserts a float array value into the mapping of this Bundle, replacing
+ any existing value for the given key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#putInt(java.lang.String, int)">putInt</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key, int value)</nobr>
+        
+        <div class="jd-descrdiv">Inserts an int value into the mapping of this Bundle, replacing
+ any existing value for the given key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#putIntArray(java.lang.String, int[])">putIntArray</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key, int[] value)</nobr>
+        
+        <div class="jd-descrdiv">Inserts an int array value into the mapping of this Bundle, replacing
+ any existing value for the given key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#putLong(java.lang.String, long)">putLong</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key, long value)</nobr>
+        
+        <div class="jd-descrdiv">Inserts a long value into the mapping of this Bundle, replacing
+ any existing value for the given key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#putLongArray(java.lang.String, long[])">putLongArray</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key, long[] value)</nobr>
+        
+        <div class="jd-descrdiv">Inserts a long array value into the mapping of this Bundle, replacing
+ any existing value for the given key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#putShort(java.lang.String, short)">putShort</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key, short value)</nobr>
+        
+        <div class="jd-descrdiv">Inserts a short value into the mapping of this Bundle, replacing
+ any existing value for the given key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#putShortArray(java.lang.String, short[])">putShortArray</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key, short[] value)</nobr>
+        
+        <div class="jd-descrdiv">Inserts a short array value into the mapping of this Bundle, replacing
+ any existing value for the given key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#putString(java.lang.String, java.lang.String)">putString</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key, <a href="http://developer.android.com/reference/java/lang/String.html">String</a> value)</nobr>
+        
+        <div class="jd-descrdiv">Inserts a String value into the mapping of this Bundle, replacing
+ any existing value for the given key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#putStringArray(java.lang.String, java.lang.String[])">putStringArray</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key, <a href="http://developer.android.com/reference/java/lang/String.html">String[]</a> value)</nobr>
+        
+        <div class="jd-descrdiv">Inserts a String array value into the mapping of this Bundle, replacing
+ any existing value for the given key.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#removeIfExist(java.lang.String)">removeIfExist</a></span>(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key)</nobr>
+        
+        <div class="jd-descrdiv">Remove specific key if exist</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            int</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#size()">size</a></span>()</nobr>
+        
+        <div class="jd-descrdiv">Returns the number of mappings.</div>
+  
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-2.0" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            byte[]</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad"><a href="PenProps.html#toByteArray()">toByteArray</a></span>()</nobr>
+        
+        <div class="jd-descrdiv">Transform key-value data into byte array</div>
+  
+  </td></tr>
+
+
+</table>
+  </div>
+</div>
+</td></tr>
+
+
+
+<tr class="api apilevel-" >
+<td colspan="12">
+  <a href="ReadOnlyPenProps.html#" onclick="return toggleInherited(this, null)" id="inherited-methods-java.lang.Object" class="jd-expando-trigger closed"
+          ><img id="inherited-methods-java.lang.Object-trigger"
+          src="../../../../../../assets/images/triangle-closed.png"
+          class="jd-expando-trigger-img" /></a>
+From class
+
+  <a href="http://developer.android.com/reference/java/lang/Object.html">java.lang.Object</a>
+
+<div id="inherited-methods-java.lang.Object">
+  <div id="inherited-methods-java.lang.Object-list"
+        class="jd-inheritedlinks">
+  </div>
+  <div id="inherited-methods-java.lang.Object-summary" style="display: none;">
+    <table class="jd-sumtable-expando">
+    
+
+
+	 
+    <tr class="alt-color api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="http://developer.android.com/reference/java/lang/Object.html">Object</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">clone</span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            boolean</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">equals</span>(<a href="http://developer.android.com/reference/java/lang/Object.html">Object</a> arg0)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">finalize</span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            final
+            
+            
+            <a href="http://developer.android.com/reference/java/lang/Class.html">Class</a>&lt;?&gt;</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">getClass</span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            int</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">hashCode</span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            final
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">notify</span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            final
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">notifyAll</span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            
+            
+            
+            <a href="http://developer.android.com/reference/java/lang/String.html">String</a></nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">toString</span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            final
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">wait</span>()</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class=" api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            final
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">wait</span>(long arg0, int arg1)</nobr>
+        
+  </td></tr>
+
+
+	 
+    <tr class="alt-color api apilevel-" >
+        <td class="jd-typecol"><nobr>
+            
+            
+            final
+            
+            
+            void</nobr>
+        </td>
+        <td class="jd-linkcol" width="100%"><nobr>
+        <span class="sympad">wait</span>(long arg0)</nobr>
+        
+  </td></tr>
+
+
+</table>
+  </div>
+</div>
+</td></tr>
+
+
+</table>
+
+
+</div><!-- jd-descr (summary) -->
+
+<!-- Details -->
+
+
+
+
+
+
+
+
+<!-- XML Attributes -->
+
+
+<!-- Enum Values -->
+
+
+<!-- Constants -->
+
+
+<!-- Fields -->
+
+
+<!-- Public ctors -->
+
+
+<!-- ========= CONSTRUCTOR DETAIL ======== -->
+<h2>Public Constructors</h2>
+
+
+
+<A NAME="ReadOnlyPenProps()"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        
+      </span>
+      <span class="sympad">ReadOnlyPenProps</span>
+      <span class="normal">()</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Default constructor
+</p></div>
+
+    </div>
+</div>
+
+
+<A NAME="ReadOnlyPenProps(byte[])"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        
+      </span>
+      <span class="sympad">ReadOnlyPenProps</span>
+      <span class="normal">(byte[] bProperties)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Constructor with binary property map</p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>bProperties</td>
+          <td>a byte[], or null
+</td>
+        </tr>
+      </table>
+  </div>
+
+    </div>
+</div>
+
+
+<A NAME="ReadOnlyPenProps(com.htc.painting.tool.pen.PenProps)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        public 
+         
+         
+         
+         
+        
+      </span>
+      <span class="sympad">ReadOnlyPenProps</span>
+      <span class="normal">(<a href="PenProps.html">PenProps</a> ppb)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Constructor with PenProps</p></div>
+
+    </div>
+</div>
+
+
+
+
+
+<!-- ========= CONSTRUCTOR DETAIL ======== -->
+<!-- Protected ctors -->
+
+
+
+<!-- ========= METHOD DETAIL ======== -->
+<!-- Public methdos -->
+
+
+
+<!-- ========= METHOD DETAIL ======== -->
+
+<h2>Protected Methods</h2>
+
+
+
+<A NAME="put(java.lang.String, java.io.Serializable)"></A>
+
+<div class="jd-details api apilevel-2.0"> 
+    <h4 class="jd-details-title">
+      <span class="normal">
+        protected 
+         
+        final 
+         
+         
+        void
+      </span>
+      <span class="sympad">put</span>
+      <span class="normal">(<a href="http://developer.android.com/reference/java/lang/String.html">String</a> key, <a href="http://developer.android.com/reference/java/io/Serializable.html">Serializable</a> value)</span>
+    </h4>
+      <div class="api-level">
+        <div>
+
+  Since: <a href="https://www.htcdev.com/api/addon-docs/reference/guide/appendix/api-levels.html#level2.0">API Level 2.0</a>
+
+</div>
+        
+  
+
+      </div>
+    <div class="jd-details-descr">
+      
+  <div class="jd-tagdata jd-tagdescr"><p>Inserts a value into the mapping of this Bundle, replacing any 
+ existing value for the given key.  Either key or value may be null. </p></div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Parameters</h5>
+      <table class="jd-tagtable">
+        <tr>
+          <th>key</td>
+          <td>a String, or null</td>
+        </tr>
+      </table>
+  </div>
+  <div class="jd-tagdata">
+      <h5 class="jd-tagtitle">Throws</h5>
+      <table class="jd-tagtable">  
+        <tr>
+            <th><a href="PenException.html">PenException</a></td>
+            <td></td>
+        </tr>
+      </table>
+  </div>
+
+    </div>
+</div>
+
+
+
+
+
+<!-- ========= END OF CLASS DATA ========= -->
+<A NAME="navbar_top"></A>
+
+<div id="footer">
+Generated by <a href="http://code.google.com/p/doclava/">Doclava</a>.
+</div> <!-- end footer -->
+
+</div> <!-- jd-content -->
+
+</div><!-- end doc-content -->
+
+</div> <!-- end body-content --> 
+
+<script type="text/javascript">
+init(); /* initialize doclava-developer-docs.js */
+</script>
+
+</body>
+</html>

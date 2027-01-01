@@ -1,0 +1,684 @@
+
+
+
+<!DOCTYPE html> 
+<html lang="en">
+
+<head>
+<style id="antiClickjack">body{display:none !important;}</style>
+
+<script type="text/javascript">
+   if (self === top) {
+       var antiClickjack = document.getElementById("antiClickjack");
+       antiClickjack.parentNode.removeChild(antiClickjack);
+   } else {
+       top.location = self.location;
+   }
+</script>
+
+	<title>
+
+	HTCdev - OpenSense SDK |
+
+
+Legacy APIs
+
+
+		</title>
+
+	<meta charset="UTF-8">
+<meta name="referrer" content="always">
+<link rel="shortcut icon" href="../../../../favicon.ico" type="image/x-icon" />
+	
+
+
+<link rel="stylesheet" href="../../../../assets/css/global/reset.css">
+<link rel="stylesheet" href="../../../../assets/css/global/htc.gui.css">
+<link rel="stylesheet" href="../../../../assets/css/htc.developer.style.css">
+<link rel="stylesheet" href="../../../../assets/css/htc.developer.gbc.style.css">
+<link rel="stylesheet" href="../../../../assets/css/htc.developer.gui-en.css">
+<link rel="stylesheet" href="../../../../assets/js/fancybox/jquery.fancybox-1.3.4.css">
+<!--[if IE 7]> <link rel="stylesheet" type="text/css" href="../../../../assets/css/global/ie7.css" /> <![endif]-->
+<!--[if IE 8]> <link rel="stylesheet" type="text/css" href="../../../../assets/css/global/ie8.css" /> <![endif]--> 
+
+</head>
+
+<body class="en
+
+
+">
+
+  <div id="container">
+    <div id="nav">
+      <h1><a href="../../../../index.html"><span>HTCdev</span></a></h1>
+      <ul>
+        <li><a href="../../../../devcenter.html" id="nav_dev_center"><span>Developer Center</span></a></li>
+        <li><a href="../../../../resources.html" id="nav_quick_start"><span>Resources</span></a></li>
+      </ul>
+      <form id="user_tool_bar" method="post" action="../../../../index.html"  >
+<div class='hiddenFields'>
+<input type="hidden" name="XID" value="caacd54d5bad2f3e849e535ecf7899e01c7208e9" />
+<input type="hidden" name="ACT" value="9" />
+<input type="hidden" name="RET" value="index.html" />
+<input type="hidden" name="site_id" value="1" />
+</div>
+
+
+       <a href="../../../../register/index.html" id="user_register" name="user_register">Register</a>
+	<input type="text" id="user_email" name="username" placeholder="Username" ><input type="password" id="user_password" name="password" placeholder="Password" class="login-password">
+	<input type="submit" id="user_login" value="Login">
+      </form>
+    </div>
+
+    <div id="main">
+
+
+  
+      <div id="content_header">
+
+        <h2>Legacy APIs</h2>
+
+
+
+	
+
+      </div>
+  
+      
+      <div id="content_divider"></div>      
+      <div id="content_container">
+
+
+
+	
+        <div id="side_navigation_container">
+          <div id="side_navigation_border_top"></div>
+            <div id="side_navigation">
+
+<ul class="topnav">
+<!-- <li id="no-children"><a href="https://www.htcdev.com/devcenter/opensense-sdk">OpenSense SDK</a></li> -->
+
+<li class="current"
+ id="no-children">
+<a href="../../../opensense-sdk.1.html"
+
+
+>HTC OpenSense Overview</a>
+</li>
+
+
+<li class="current"
+>
+<a href="../../htc-dual-lens-api.html"
+
+
+>HTC Dual Lens SDK</a>
+
+
+<ul class="subnav">
+
+<li>
+<a href="../../htc-dual-lens-api/sdk-overview-sample-code/index.html"
+
+
+>Overview + Sample Code</a>
+
+</li>
+</ul><!-- End of level2 closing tags -->
+</li>
+
+
+<li class="current"
+>
+<a href="../../bluetooth-smart.html"
+
+
+>Bluetooth Low Energy</a>
+
+
+<ul class="subnav">
+
+<li>
+<a href="../../bluetooth-smart/htc-fetch/index.html"
+
+ class="updated"
+>HTC Fetch</a>
+
+</li>
+
+
+
+<li>
+<a href="../../bluetooth-smart/htc-ble-api-and-4.3/index.html"
+
+
+>HTC BLE API and 4.3</a>
+
+</li>
+
+
+
+<li>
+<a href="../../bluetooth-smart/ble-additional-samples/index.html"
+
+
+>HTC BLE API Samples</a>
+
+</li>
+
+
+
+<li>
+<a href="../../bluetooth-smart/ble-faq/index.html"
+
+
+>BLE FAQ</a>
+
+</li>
+</ul><!-- End of level2 closing tags -->
+</li>
+
+
+<li class="current"
+>
+<a href="../../legacy-apis.html"
+
+
+>Legacy APIs</a>
+
+
+<ul class="subnav">
+
+<li>
+<a href="../htc-ir-api/index.html"
+
+
+>HTC IR API</a>
+
+</li>
+
+
+
+<li class="subcurrent">
+<a href="index.html"
+
+
+>Stereoscopic 3D</a>
+
+</li>
+
+
+
+<li>
+<a href="../tablet-pen/index.html"
+
+
+>HTC Scribe</a>
+
+</li>
+
+
+
+<li>
+<a href="../lock-screen/index.html"
+
+
+>Lock Screen</a>
+
+</li>
+
+
+
+<li>
+<a href="../common-controls/index.html"
+
+
+>Common Controls</a>
+
+</li>
+
+
+
+<li>
+<a href="../sound-enhancer/index.html"
+
+
+>Sound Enhancer</a>
+
+</li>
+
+
+
+<li>
+<a href="../media-link-hd/index.html"
+
+
+>Media Link HD</a>
+
+</li>
+
+
+
+<li>
+<a href="../video-call/index.html"
+
+
+>Video Call</a>
+
+</li>
+
+
+
+<li>
+<a href="../api-reference/index.html"
+
+
+>API Reference</a>
+
+</li>
+
+
+
+<li>
+<a href="../release-notes/index.html"
+
+
+>Release Notes</a>
+
+</li>
+</ul><!-- End of level2 closing tags -->
+</li>
+
+
+</ul>
+
+
+
+            </div>
+          <div id="side_navigation_border_bottom"></div>
+        </div>
+
+
+
+
+        <div id="content_article" class="wider">
+
+
+      
+        <img src="../../../../images/uploads/devcenter/s3d_icon.png" alt="" height="166" width="250" style="border: 0; margin: 0 0 20px 0;" alt="image" />
+
+<h2>Stereoscopic 3D API Overview</h2>
+
+<p>Stereoscopic 3D or "<a href="http://en.wikipedia.org/wiki/Stereoscopy" target="_new">stereoscopy</a>" is implemented on the EVO 3D using a <a href="http://en.wikipedia.org/wiki/Parallax_barrier" target="_new">parallax barrier</a> in front of a liquid crystal display.  This technology creates the glasses free 3D imagery by blocking each of the stereo pair of images from the opposite eye's field of vision, effectively halving the screen resolution to accommodate both the left and right images within the same display.</p>
+
+<img src="../../../../images/uploads/devcenter/Parrallax_Barrier.png" alt="" height="228" width="611" style="border: 0;" alt="image" />
+
+<p>There are several image arrangements for images and video that define the left and right pairs of the stereo images. Both images can be arranged by left and right or top and bottom as a single image or frame each compressed horizontally to half the size so as to not to occupy a larger image size or the images can be interleaved.</p>
+
+<p>The stereoscopy display is managed by hardware and can be turned on and off both programmatically or by applications that can detect if an image or video has 3D content, such as the default Gallery application. When recording there is a physical switch to indicate recording in 2D or 3D.</p>
+
+<p>Optimal viewing distance and angles:</p>
+
+<img src="../../../../images/uploads/devcenter/S3D-03b.png" alt="" height="312" width="600" style="border: 0;" alt="image" />
+
+<h3>The EVO 3D specifications:
+
+<img src="../../../../images/uploads/devcenter/evo3d_rev.png" alt="" width="600" style="border: 0;" alt="image" />
+
+<ul>
+<li><strong>Processor:</strong> MSM8660 (1.2 GHz Dual Core processor) + SQN1210 (WiMAX)</li>
+<li><strong>Operating System:</strong> AndroidTM 2.3 with HTC SenseTM Internal Memory: 4GB eMMC / RAM 1GB</li>
+<li><strong>Display:</strong> 4.3" inch Super LCD 540x960 QHD resolution 3D display</li>
+<li>3D Capture and playback for photos and videos, display downloaded content formatted in 3D, stream 3D content wirelessly to 3D TV via DLNA or HDMI via microusb MHL port</li>
+<li>supported 3D file formats: .jps, .mpo, .mp4, .3gp</li>
+</ul>
+
+<h3>How the Gallery application detects 3D content:</h3>
+
+<p>With still images, <strong><em>jps and .mpo</em></strong> are the extensions used to indicate a stereoscopic image.  A jps file is simple a jpeg file with the L and R images side by side (SBS) in one jpg file. There is no header info to indicate the format and the format is just based on the extension.  A mpo (multi part object) image format holds one or more jpg images sequentially in the file format, for stereoscopic L and R images they are the first 2 sequential images in the container.</p>
+
+<p>The <strong>mpo</strong> format contains the same header as a <strong>jpg</strong>, therefore if an <strong>mpo</strong> file is simple renamed to use the <strong>jpg</strong> extension, the result will be a standard <strong>jpg</strong> image that displays only the first image with standard jpg image viewers. This allows to easily share the same file as a 2D or 3D image. Also unlike the jps format where L and R images are compressed horizontally to obtain same size ratio, the mpo format store each of the L an R stereoscopic images in the full horizontal resolution.</p>
+
+<h3>Preparing 3D Video with S3D metadata:</h3>
+
+<p>For preparing 3D video content, the standard <a href="http://en.wikipedia.org/wiki/H.264/MPEG-4_AVC" target="_new">H.264/MPEG-4 AVC</a> Supplemental Enhancement Information (<strong>SEI</strong>) is used. This is metadata included in the video file itself.  Specifically the frame packing arrangement (<strong>FPA</strong>) field. Using the side by side (also referred to as SBS)  LR format would correspond to the frame packing value of 3.  This is the recommended format for left-right video frame arrangement as not only is it the default format used when recording a video on a EVO 3D device, but it is also currently a common format found on many of the new 3D capable devices.
+
+<p>SEI FPA (Frame Packing Arrangement) message that contains the 3D arrangement:</p>
+
+<ul>
+<li>0: checkerboard - pixels are alternatively from L and R</li>
+<li>1: column alternation - L and R are interlaced by column</li>
+<li>2: row alternation - L and R are interlaced by row</li>
+<li>3: side by side - L is on the left, R on the right</li>
+<li>4: top bottom - L is on top, R on bottom 5: frame alternation - one view per frame</li>
+</ul>
+
+<p>so for SBS LR arrangement use:
+
+<ul>
+<li>3: side by side - L is on the left, R on the right</li>
+</ul>
+
+<p>If you are encoding a 3D video, and your video encoding software does not support setting the SEI FPA field, you can re-encode the video using software that can set that appropriate field. One such example is the open source encoder called x264 which is part of <a href="http://www.videolan.org/developers/x264.html" target="_new">VideoLan</a> organization. Several commercial encoding software solutions are also adding the ability to set this field.
+
+<p>example command line usage:  x264 --frame-packing 3 -o output.mp4 input.mp4  (note: this encoder has many additional parameters so default options are applied)</p>
+
+<p>Useful resources:</p>
+
+<ul>
+<li><a href="http://en.wikipedia.org/wiki/Video_Coding_Experts_Group" target="_new">ITU-T Video Coding Experts Group (VCEG)</a></li>
+<li><a href="http://en.wikipedia.org/wiki/Moving_Picture_Experts_Group" target="_new">ISO/IEC Moving Picture Experts Group (MPEG)</a></li>
+<li><a href="http://www.videolan.org/developers/x264.html" target="_new">http://www.videolan.org/developers/x264.html</a></li>
+</ul>
+
+<h3>Programmatically enabling and disabling S3D display setting in applications:<h3>
+
+<p>As a part of the HTC Open Sense SDK, The <strong><em>DisplaySettings</em></strong> class is provided to allow applications to enable or disable S3D on a particular surface.</p>
+
+<p>It can support several stereoscopic formats:</p>
+
+<ul>
+<li>STEREOSCOPIC_3D_FORMAT_OFF</li>
+<li>STEREOSCOPIC_3D_FORMAT_SIDE_BY_SIDE</li>
+<li>STEREOSCOPIC_3D_FORMAT_TOP_BOTTOM</li>
+<li>STEREOSCOPIC_3D_FORMAT_INTERLEAVED</li>
+</ul>
+
+<p>The following static method is used to set the S3D mode:</p>
+
+<p><span class="code"><em>DisplaySetting.setStereoscopic3DFormat(Surface surface, int format);</em></span></p>
+
+<p>Where <strong><em>format</em></strong> is one of the formats listed above (for SBS, LR ia assumed) and <strong><em>surface</em></strong> is the current SurfaceView's surface, as used when drawing on a Canvas or a GLSurfaceView when programming with OpenGLES.
+
+<p>It is important to note that in either case, what you will be providing to the displayable surface that has S3D enabled is either existing images or video frames recorded in 3D or two LR programmatically generated images taking into account the mathematics involved with providing two camera angles with a certain distance between them.</p>
+
+<p>So when painting on a canvas for example, you will need to paint twice, one for each eye's point of view.  With OpenGL games,  two view ports will be required with the world drawn twice, once for each view port.</p>
+
+<p>In the provided sample code, a stereoscopic 3D image is provided as a resource.  This viewed stereoscopic 3D image which measures 960x540 and could have been created by two LR side by side images, where each image's width is half of its respective original 960x540 size.  So when viewed without the S3D display setting enabled, each LR image actually measures 480x540.</p>
+
+<p>Additionally, sample code for S3D OpenGL consisting of a touchable spinning cube (with pinch to zoom) is also provided.</p>
+
+<p>Note: currently <span class="code"><em>DisplaySetting.setStereoscopic3DFormat(Surface surface, int format);</em></span> does not affect video and camera surfaces as they are overridden by the video content and camera selection. The video surface is driven by the presence of the SEI FPA flag described above.  The camera selection affects S3D display as follows:</p>
+
+<p>Camera selection:</p>
+
+<ul>
+<li>Camera 0 = Camera.CameraInfo.CAMERA_FACING_BACK  (as of Android 2.3)</li>
+<li>Camera 1 = Camera.CameraInfo.CAMERA_FACING_FRONT (as of Android 2.3)</li>
+<li>Camera 2 =  undefined in Android platform, HTC specific value for stereoscopic camera mode (both rear facing cameras)</li>
+</ul>
+
+<p>so the equivalent to the hardware 3D-2D switch for the camera mode would be to switch between camera selections 0 (also the default) and 2:</p>
+
+<p><strong><em>Camera.getCamera()</em></strong> and <strong><em>Camera.getCamera(CAMERA_STEREOSCOPIC)</em></strong> where CAMERA_STEREOSCOPIC = 2</p>
+
+<p>Note: for more info on the four S3D examples see the Sample Code section.</p>
+
+<h3>3D content recommendations:</h3>
+
+<p>For best results with 960x540 or larger with same ratio (e.g. 720dp)</p>
+
+<p>A few 3D content best practices:</p>
+
+<ul>
+<li>keep object in the frame (avoid the edges)</li>
+<li>avoid fast motion across screen</li>
+<li>avoid eye fatigue (refrain from popping out of screen)</li>
+</ul>
+
+<h3>S3D Formats:</h3>
+
+<p>Video Formats:</p>
+
+<ul>
+<li>EVO 3D records into a .mp4 file container. Example stream info:</li>
+<li>Video Track: 1280x720, ~30.013 fps, 5.18 Mbps (LR side by side in each frame)</li>
+<li>Audio Track: MPEG-4 Audio stereo, 44.1 kHz, 64 kbps</li>
+</ul>
+
+<p>Image format:</p>
+
+<p>1920x1080 MPO container (L and R sequential jpeg images)  Renaming the ,mpo to .jpg will provide L image readable by any jpeg image viewer.</p>
+
+<p>The way that the EVO 3D (and YouTube) can detect that it is a mp4 with 3D content is by using the standard Supplemental Enhancement Information (SEI) metadata information embedded in the mp4 file.</p>
+        
+  
+
+
+        </div>
+
+
+      </div>
+
+
+
+    	<div class="clear"></div>
+    </div>
+  </div>
+
+  <div id="footer_container">
+    <div id="footer">
+    	<a href="http://www.htc.com/" id="footer_logo" style="background: none"><img src="../../../../assets/img/htc-logo-footer.svg" style="width:67px; height:37px"/></a>
+	    <div class="left">
+		    Copyright &copy; 2026 HTC Corporation. All rights reserved.
+		    <ul>
+		      <li><a href="../../../../terms.html">Terms of Use</a></li>
+		      
+		      <li><a href="https://www.htc.com/us/terms/privacy/">Privacy Policy</a></li>
+		      <li><a href="../../../../about.html">About HTCdev</a></li>
+		      
+		    </ul>
+	    </div>
+    	<div class="right" id="footer_twitter">
+	      <a href="http://www.twitter.com/htcdev">Follow Us</a>
+	</div>  
+
+    	<div class="clear"></div>
+     </div>
+   </div>
+
+
+<div id="eol-notice" style="position:fixed;top:0;left:0;right:0;z-index:99999;background:#c8102e;color:#fff;text-align:center;font-size:15px;line-height:1.5;padding:10px 16px;box-shadow:0 2px 6px rgba(0,0,0,.3);">
+  <strong>Service Termination Notice:</strong> HTCdev will cease operations on December 31, 2026. Thank you for your continued support! If you have any questions, please contact <a href="https://www.htc.com/us/support/" target="_blank" style="color:#fff;text-decoration:underline;">Customer Support</a>.
+</div>
+<script>(function(){var h=document.getElementById('eol-notice').offsetHeight;document.body.style.paddingTop=h+'px';var c=document.getElementById('container');if(c&&getComputedStyle(c).position==='static'){c.style.position='relative';}})();</script>
+
+    
+<script type="text/javascript" src="../../../../assets/js/libs/jquery-1.5.2.min.js"></script>
+<script type="text/javascript" src="../../../../assets/js/htc.global.js"></script>
+<script type="text/javascript" src="../../../../assets/js/plugins/jquery.fi.ui.button.js"></script>
+<script type="text/javascript" src="../../../../assets/js/plugins/jquery.fi.checkbox.js"></script>
+<script type="text/javascript" src="../../../../assets/js/plugins/jquery.fi.paginate-dropdown.js"></script>
+<script type="text/javascript" src="../../../../assets/js/plugins/jquery.fi.validate.js"></script>
+<script type="text/javascript" src="../../../../assets/js/plugins/jquery.fi.placeholder.js"></script>
+<script type="text/javascript" src="../../../../assets/js/plugins/jquery.cycle.lite.mod.js"></script>
+<script type="text/javascript" src="../../../../assets/js/fancybox/jquery.fancybox-1.3.4.pack.js"></script>
+
+<script type="text/javascript">
+
+/**
+ * HTC Developer Center
+ * 
+ * 
+ * @author Andreas Zecher (Fantasy Interactive)
+ * @version 0.1
+ * 
+ * @uses js/jquery-1.5.js
+ * @uses js/plugins/jquery.fi.ui.button.js
+ * @uses js/plugins/jquery.fi.checkbox.js
+ * @uses js/plugins/jquery.cycle.lite.js
+ * 
+ * @method
+ * init()
+ * - Initializes the component 
+ * 
+ */
+
+
+$(function() {
+  
+    // Style checkboxes  
+
+    $('input[type="checkbox"]:not(.nostyle)').checkbox();
+    
+    // Style buttons
+    
+    $('#user_login').button({
+        buttonClass: "green-button-small"
+    });
+    
+    $('.large_form input[type="submit"]').button({
+        buttonClass: "green-button-big"
+    });
+    
+    $('#bootloader_accept_terms_submit').button({
+        buttonClass: "green-button"
+    });
+	
+    // Handle default values and focus state for input fields and textareas
+
+	$('.large_form input, #feedback_form textarea, #bootloader_form textarea, .small_form input, #nav form input, .compact_form input' ).placeholder();
+
+      $('#registration_form').validate(); 
+$('#legal-terms').validate();
+   
+/*    // Show success popup in large forms
+        
+    $('#feedback_form, #login_form, #user_tool_bar, #bootloader_form, #bootloader_accept_terms').validate(  );    
+	
+	$('.trigger-modal').live('click', function(e) {
+		e.preventDefault();
+		$(this).modal();
+	});
+	
+    $('#feedback_form, #registration_form, #bootloader_form').submit( function(e) {
+      e.preventDefault();
+      $('#feedback_form, #registration_form').confirmationPopup();            
+    });
+*/
+              
+// Handle thumbnail navigation in homepage marquee
+    $('#homepage_marquee_nav li').click(function(e) {
+      e.preventDefault();
+ if(!$(this).hasClass('active')) {
+      $('.homepage_marquee').fadeOut(200);
+     var classname = $(this).attr('class');
+     $('.homepage_marquee.' + classname).delay(200).fadeIn(200); 
+     $(this).siblings().removeClass('active');    
+     $(this).addClass('active');
+}
+    });   
+
+ 
+    // Handle cycling of events panel
+    
+    $('.events').cycle({ 
+        fx:    'fade', 
+        timeout: 6000,
+        speed:  900,
+        sync:   0,
+        pause:  0
+     });
+    
+     // Style country select dropdown in user registration form
+
+     $('#registration_country').paginateDropDown();
+
+     $('#registration_email').bind('change', function(e) {
+       var disposable_email_error_div = $('#disposable-email-error');
+       var email_field = $('#registration_email');
+       var current_email_value = $.trim(email_field.val());
+       if(current_email_value) {
+         $.ajax({
+           url: '/_register_email_check.php',
+           type: 'POST',
+           data: 'email=' + current_email_value,
+           dataType: 'json',
+           success: function(data, statusCode, xhr) {
+             if(data.success) {
+               email_field.addClass('valid');
+               email_field.removeClass('invalid');
+               disposable_email_error_div.text('');
+             } else {
+               email_field.addClass('invalid');
+               email_field.removeClass('valid');
+               disposable_email_error_div.text('Sorry, email addresses from that domain are not allowed.');
+             }
+           },
+           error: function() {
+             disposable_email_error_div.text('An error occured. Please try again.');
+           }
+         });
+       }
+     });
+});
+
+</script>
+
+<script type="text/javascript">
+ 
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-8738086-4']);
+  _gaq.push(['_setDomainName', 'none']);
+  _gaq.push(['_setAllowLinker', true]);
+  _gaq.push(['_trackPageview']);
+ 
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+ 
+</script>
+
+<script>
+    $(document).ready(function(){  
+
+		$("a[href^='http://www.htcdev.com']")
+   .each(function()
+   { 
+      this.href = this.href.replace(/^http:\/\/www\.htcdev\.com\/devcenter\/opensense-sdk\/\?/, 
+         "http://www.htcdev.com/devcenter/opensense-sdk");
+   });
+
+$(".topnav > li > .subnav").each(function(){ if($(this).children().length > 0) { $('<span class="none"></span>').insertBefore($(this)); } else { $(this).parent().attr('id', 'no-children'); }});        
+//$('<span class="none"></span>').insertBefore('ul.subnav');
+
+		$("ul.topnav li.current span.none").removeClass('none').addClass('subhover');
+
+		$("ul.topnav li span").click(function() {
+			var $this = $(this);
+			if ($this.hasClass("none")) {
+				// already been clicked once, hide it
+				$this.parent().find("ul.subnav").slideDown('fast').show();
+				$this.removeClass("none").addClass("subhover");
+			}
+			else {
+				// first time this is clicked, mark it
+				$this.parent().find("ul.subnav").slideUp('fast');
+				$this.removeClass("subhover").addClass("none");
+			}
+		});
+
+    });
+</script>
+
+<script>
+function getParameterByName(name) {
+    var match = RegExp('[?&]' + name + '=([^&]*)').exec(window.location.search);
+    return match && decodeURIComponent(match[1].replace(/\+/g, ' '));
+}
+
+var packageUrl = getParameterByName('package');
+if(packageUrl && $("#api")){
+  $("#api").attr("src", packageUrl);
+}
+
+</script>
+
+<script type="text/javascript" src="../../../../assets/js/menu.js"></script>
+
+</body>
+</html>
+
+	

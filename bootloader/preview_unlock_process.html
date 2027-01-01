@@ -1,0 +1,338 @@
+
+
+
+<!DOCTYPE html> 
+<html lang="en">
+
+<head>
+<style id="antiClickjack">body{display:none !important;}</style>
+
+<script type="text/javascript">
+   if (self === top) {
+       var antiClickjack = document.getElementById("antiClickjack");
+       antiClickjack.parentNode.removeChild(antiClickjack);
+   } else {
+       top.location = self.location;
+   }
+</script>
+
+	<title>
+
+	HTCdev - Unlock Bootloader
+
+		</title>
+
+	<meta charset="UTF-8">
+<meta name="referrer" content="always">
+<link rel="shortcut icon" href="../favicon.ico" type="image/x-icon" />
+	
+
+
+<link rel="stylesheet" href="../assets/css/global/reset.css">
+<link rel="stylesheet" href="../assets/css/global/htc.gui.css">
+<link rel="stylesheet" href="../assets/css/htc.developer.style.css">
+<link rel="stylesheet" href="../assets/css/htc.developer.gbc.style.css">
+<link rel="stylesheet" href="../assets/css/htc.developer.gui-en.css">
+<link rel="stylesheet" href="../assets/js/fancybox/jquery.fancybox-1.3.4.css">
+<!--[if IE 7]> <link rel="stylesheet" type="text/css" href="../assets/css/global/ie7.css" /> <![endif]-->
+<!--[if IE 8]> <link rel="stylesheet" type="text/css" href="../assets/css/global/ie8.css" /> <![endif]--> 
+
+<script type="text/javascript" src="../assets/js/libs/jquery-1.6.2.min.js"></script>
+<script type="text/javascript" src="../assets/js/htc.global.js"></script>
+<script type="text/javascript" src="../assets/js/plugins/jquery.fi.ui.button.js"></script>
+<script type="text/javascript" src="../assets/js/plugins/jquery.fi.checkbox.js"></script>
+<script type="text/javascript" src="../assets/js/plugins/jquery.fi.paginate-dropdown.js"></script>
+<script type="text/javascript" src="../assets/js/plugins/jquery.fi.validate.js"></script>
+<script type="text/javascript" src="../assets/js/plugins/jquery.fi.placeholder.js"></script>
+<script type="text/javascript" src="../assets/js/plugins/jquery.cycle.lite.mod.js"></script>
+<script type="text/javascript" src="../assets/js/fancybox/jquery.fancybox-1.3.4.js"></script>
+<script type="text/javascript" src="../assets/js/jquery.form.js"></script>
+
+<script type="text/javascript">
+
+/**
+ * HTC Developer Center
+ * 
+ * 
+ * @author Andreas Zecher (Fantasy Interactive)
+ * @version 0.1
+ * 
+ * @uses js/jquery-1.5.js
+ * @uses js/plugins/jquery.fi.ui.button.js
+ * @uses js/plugins/jquery.fi.checkbox.js
+ * @uses js/plugins/jquery.cycle.lite.js
+ * 
+ * @method
+ * init()
+ * - Initializes the component 
+ * 
+ */
+
+
+$(function() {
+  
+    // Style checkboxes  
+
+    $('input[type="checkbox"]:not(.nostyle)').checkbox();
+    
+    // Style buttons
+    
+    $('#user_login').button({
+        buttonClass: "green-button-small"
+    });
+    
+    $('.large_form input[type="submit"]').button({
+        buttonClass: "green-button-big"
+    });
+    
+    $('#bootloader_accept_terms_submit').button({
+        buttonClass: "green-button"
+    });
+	
+    // Handle default values and focus state for input fields and textareas
+
+	$('.large_form input, #feedback_form textarea, #bootloader_form textarea, .small_form input, #nav form input, .compact_form input' ).placeholder();
+
+      $('#registration_form').validate(); 
+$('#legal-terms').validate();
+   
+/*    // Show success popup in large forms
+        
+    $('#feedback_form, #login_form, #user_tool_bar, #bootloader_form, #bootloader_accept_terms').validate(  );    
+	
+	$('.trigger-modal').live('click', function(e) {
+		e.preventDefault();
+		$(this).modal();
+	});
+	
+    $('#feedback_form, #registration_form, #bootloader_form').submit( function(e) {
+      e.preventDefault();
+      $('#feedback_form, #registration_form').confirmationPopup();            
+    });
+*/
+              
+// Handle thumbnail navigation in homepage marquee
+    $('#homepage_marquee_nav li').click(function(e) {
+      e.preventDefault();
+ if(!$(this).hasClass('active')) {
+      $('.homepage_marquee').fadeOut(200);
+     var classname = $(this).attr('class');
+     $('.homepage_marquee.' + classname).delay(200).fadeIn(200); 
+     $(this).siblings().removeClass('active');    
+     $(this).addClass('active');
+}
+    });   
+
+ 
+    // Handle cycling of events panel
+    
+    $('.events').cycle({ 
+        fx:    'fade', 
+        timeout: 6000,
+        speed:  900,
+        sync:   0,
+        pause:  0
+     });
+    
+     // Style country select dropdown in user registration form
+
+     $('#registration_country').paginateDropDown();
+
+     $('#registration_email').bind('change', function(e) {
+       var disposable_email_error_div = $('#disposable-email-error');
+       var email_field = $('#registration_email');
+       var current_email_value = $.trim(email_field.val());
+       if(current_email_value) {
+         $.ajax({
+           url: '/_register_email_check.php',
+           type: 'POST',
+           data: 'email=' + current_email_value,
+           dataType: 'json',
+           success: function(data, statusCode, xhr) {
+             if(data.success) {
+               email_field.addClass('valid');
+               email_field.removeClass('invalid');
+               disposable_email_error_div.text('');
+             } else {
+               email_field.addClass('invalid');
+               email_field.removeClass('valid');
+               disposable_email_error_div.text('Sorry, email addresses from that domain are not allowed.');
+             }
+           },
+           error: function() {
+             disposable_email_error_div.text('An error occured. Please try again.');
+           }
+         });
+       }
+     });
+});
+
+</script>
+
+<script type="text/javascript">
+ 
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-8738086-4']);
+  _gaq.push(['_setDomainName', 'none']);
+  _gaq.push(['_setAllowLinker', true]);
+  _gaq.push(['_trackPageview']);
+ 
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+ 
+</script>
+
+<script type="text/javascript">
+	jQuery(document).ready(function() {
+		$("a#continue-window").fancybox(
+			{
+			'width'		: 350,
+			'height'	: 455,
+			'padding'	: 0,
+			'type'		:'iframe',
+			'scrolling'	:'no'
+			}
+		);
+	});
+
+
+	jQuery(document).ready(function() {
+		$("a#login-window").fancybox(
+			{'width'	: 400,
+			'height'	: 500,
+			'padding'	: 0,
+			'scrolling'	:'no',
+			'type'		:'iframe'
+			}
+		);
+	});
+
+
+$('#close-button').click(function(){$.fancybox.close();});
+</script>
+
+</head>
+
+<body class="en
+
+
+bootloader
+
+
+">
+
+  <div id="container">
+    <div id="nav">
+      <h1><a href="../index.html"><span>HTCdev</span></a></h1>
+      <ul>
+        <li><a href="../devcenter.html" id="nav_dev_center"><span>Developer Center</span></a></li>
+        <li><a href="../resources.html" id="nav_quick_start"><span>Resources</span></a></li>
+      </ul>
+      <form id="user_tool_bar" method="post" action="../index.html"  >
+<div class='hiddenFields'>
+<input type="hidden" name="XID" value="0c6c1dfb5c7381b9b994535bea274dcd9a8bfee9" />
+<input type="hidden" name="ACT" value="9" />
+<input type="hidden" name="RET" value="preview_unlock_process.html" />
+<input type="hidden" name="site_id" value="1" />
+</div>
+
+
+       <a href="../register/index.html" id="user_register" name="user_register">Register</a>
+	<input type="text" id="user_email" name="username" placeholder="Username" ><input type="password" id="user_password" name="password" placeholder="Password" class="login-password">
+	<input type="submit" id="user_login" value="Login">
+      </form>
+    </div>
+
+    <div id="main">
+
+      <div id="content_header">
+
+
+        <h2>Preview Unlock Process</h2>
+
+
+      </div>
+      
+      <div id="content_divider"></div>      
+      <div id="content_container">
+
+        <div id="side_navigation_container">
+          <div id="side_navigation_border_top"></div>
+            <div id="side_navigation">
+
+              <h2><a href="../bootloader.1.html">Unlock Bootloader</a></h2>
+              <ul>
+
+                <li><a href="faq.html">Frequently Asked Questions</a></li>
+
+
+                <li><a href="preview_unlock_process.html">Preview Unlock Process</a></li>
+
+
+                <li><a href="about_unlock_process.html">About Unlock and S-ON</a></li>
+
+
+                <li><a href="rom_flashing_guide.html">ROM Flashing Guide</a></li>
+
+
+
+                <li><a href="building_kernels.html">Building Kernels</a></li>
+
+              </ul>
+<!-- Vive --> 
+
+
+            </div>
+          <div id="side_navigation_border_bottom"></div>
+        </div>
+
+        <div id="content_article" class="wider">
+
+
+<p><img src="../images/uploads/bootloader/Unlock_Process.png" alt="" height="355" width="665" style="border: 0;" alt="image" /></p>
+
+<p><a href="../images/uploads/bootloader/Unlock_Bootloader_Workflow.pdf" class="pdf">Download PDF</a></p>
+
+
+        </div>
+      </div>
+
+
+
+    	<div class="clear"></div>
+    </div>
+  </div>
+
+  <div id="footer_container">
+    <div id="footer">
+    	<a href="http://www.htc.com/" id="footer_logo" style="background: none"><img src="../assets/img/htc-logo-footer.svg" style="width:67px; height:37px"/></a>
+	    <div class="left">
+		    Copyright &copy; 2026 HTC Corporation. All rights reserved.
+		    <ul>
+		      <li><a href="../terms.html">Terms of Use</a></li>
+		      
+		      <li><a href="https://www.htc.com/us/terms/privacy/">Privacy Policy</a></li>
+		      <li><a href="../about.html">About HTCdev</a></li>
+		      
+		    </ul>
+	    </div>
+    	<div class="right" id="footer_twitter">
+	      <a href="http://www.twitter.com/htcdev">Follow Us</a>
+	</div>  
+
+    	<div class="clear"></div>
+     </div>
+   </div>
+
+
+<div id="eol-notice" style="position:fixed;top:0;left:0;right:0;z-index:99999;background:#c8102e;color:#fff;text-align:center;font-size:15px;line-height:1.5;padding:10px 16px;box-shadow:0 2px 6px rgba(0,0,0,.3);">
+  <strong>Service Termination Notice:</strong> HTCdev will cease operations on December 31, 2026. Thank you for your continued support! If you have any questions, please contact <a href="https://www.htc.com/us/support/" target="_blank" style="color:#fff;text-decoration:underline;">Customer Support</a>.
+</div>
+<script>(function(){var h=document.getElementById('eol-notice').offsetHeight;document.body.style.paddingTop=h+'px';var c=document.getElementById('container');if(c&&getComputedStyle(c).position==='static'){c.style.position='relative';}})();</script>
+
+
+</body>
+</html>

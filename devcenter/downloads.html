@@ -1,0 +1,1719 @@
+
+
+<!DOCTYPE html> 
+<html lang="en">
+
+<head>
+<style id="antiClickjack">body{display:none !important;}</style>
+
+<script type="text/javascript">
+   if (self === top) {
+       var antiClickjack = document.getElementById("antiClickjack");
+       antiClickjack.parentNode.removeChild(antiClickjack);
+   } else {
+       top.location = self.location;
+   }
+</script>
+
+	<title>
+
+	HTCdev - HTC Kernel Source Code and Binaries
+
+		</title>
+
+	<meta charset="UTF-8">
+<meta name="referrer" content="always">
+<link rel="shortcut icon" href="../favicon.ico" type="image/x-icon" />
+
+
+<link rel="stylesheet" href="../assets/css/global/reset.css">
+<link rel="stylesheet" href="../assets/css/global/htc.gui.css">
+<link rel="stylesheet" href="../assets/css/htc.developer.style.css">
+<link rel="stylesheet" href="../assets/css/htc.developer.gbc.style.css">
+<link rel="stylesheet" href="../assets/css/htc.developer.gui-en.css">
+<link rel="stylesheet" href="../assets/js/fancybox/jquery.fancybox-1.3.4.css">
+<!--[if IE 7]> <link rel="stylesheet" type="text/css" href="../assets/css/global/ie7.css" /> <![endif]-->
+<!--[if IE 8]> <link rel="stylesheet" type="text/css" href="../assets/css/global/ie8.css" /> <![endif]--> 
+<link rel="stylesheet" href="../assets/css/ksc/jquery.ui.all.css">
+<link rel="stylesheet" href="../assets/css/ksc/jquery.ui.selectmenu.css">
+<link rel="stylesheet" href="../assets/css/ksc/downloads.css">
+<link rel="stylesheet" href="../assets/css/ksc/customInput.css">
+
+</head>
+
+<body class="en
+
+
+rom
+
+
+">
+
+  <div id="container">
+    <div id="nav">
+      <h1><a href="../index.html"><span>HTCdev</span></a></h1>
+      <ul>
+        <li><a href="../devcenter.html" id="nav_dev_center"><span>Developer Center</span></a></li>
+        <li><a href="../resources.html" id="nav_quick_start"><span>Resources</span></a></li>
+      </ul>
+      <form id="user_tool_bar" method="post" action="../index.html"  >
+<div class='hiddenFields'>
+<input type="hidden" name="XID" value="4ecd98efb9c8c2ea130b80822d3e7f8139ba44ca" />
+<input type="hidden" name="ACT" value="9" />
+<input type="hidden" name="RET" value="downloads" />
+<input type="hidden" name="site_id" value="1" />
+</div>
+
+
+       <a href="../register/index.html" id="user_register" name="user_register">Register</a>
+	<input type="text" id="user_email" name="username" placeholder="Username" ><input type="password" id="user_password" name="password" placeholder="Password" class="login-password">
+	<input type="submit" id="user_login" value="Login">
+      </form>
+    </div>
+
+    <div id="main">
+
+
+    <div id="main">
+
+      <div id="content_header">
+        <h2>File Search</h2>
+        <h3>Kernel Source Code, Binaries and Updates for HTC Android Phones</h3>
+      </div>
+
+<div id="downloads-container">
+
+ <label>Filter By</label>
+    <form name="downloads_filter" id="downloads_filter" action="downloads.html" method="post">
+	<input type="hidden" name="searchtype" value="filter">
+	
+		<select class="element select medium" id="device" name="device"> 
+			<option value="" selected="selected">Device</option>
+			
+						<option value="Amaze">Amaze</option>
+						
+						<option value="Aria">Aria</option>
+						
+						<option value="Butterfly">Butterfly</option>
+						
+						<option value="Butterfly 2">Butterfly 2</option>
+						
+						<option value="Butterfly 3">Butterfly 3</option>
+						
+						<option value="Butterfly S">Butterfly S</option>
+						
+						<option value="ChaCha">ChaCha</option>
+						
+						<option value="Desire">Desire</option>
+						
+						<option value="Desire 10">Desire 10</option>
+						
+						<option value="Desire 10 pro">Desire 10 pro</option>
+						
+						<option value="Desire 20 pro">Desire 20 pro</option>
+						
+						<option value="Desire 20+">Desire 20+</option>
+						
+						<option value="Desire 200">Desire 200</option>
+						
+						<option value="Desire 21 pro 5G">Desire 21 pro 5G</option>
+						
+						<option value="Desire 210">Desire 210</option>
+						
+						<option value="Desire 22 pro">Desire 22 pro</option>
+						
+						<option value="Desire 300">Desire 300</option>
+						
+						<option value="Desire 310">Desire 310</option>
+						
+						<option value="Desire 310 dual sim">Desire 310 dual sim</option>
+						
+						<option value="Desire 316">Desire 316</option>
+						
+						<option value="Desire 326G dual sim">Desire 326G dual sim</option>
+						
+						<option value="Desire 4G LTE">Desire 4G LTE</option>
+						
+						<option value="Desire 500">Desire 500</option>
+						
+						<option value="Desire 510">Desire 510</option>
+						
+						<option value="Desire 516">Desire 516</option>
+						
+						<option value="Desire 516 dual sim">Desire 516 dual sim</option>
+						
+						<option value="Desire 516d">Desire 516d</option>
+						
+						<option value="Desire 516t">Desire 516t</option>
+						
+						<option value="Desire 516w">Desire 516w</option>
+						
+						<option value="Desire 526">Desire 526</option>
+						
+						<option value="Desire 526G+">Desire 526G+</option>
+						
+						<option value="Desire 530">Desire 530</option>
+						
+						<option value="Desire 600">Desire 600</option>
+						
+						<option value="Desire 601">Desire 601</option>
+						
+						<option value="Desire 610">Desire 610</option>
+						
+						<option value="Desire 616">Desire 616</option>
+						
+						<option value="Desire 620">Desire 620</option>
+						
+						<option value="Desire 626">Desire 626</option>
+						
+						<option value="Desire 626s">Desire 626s</option>
+						
+						<option value="Desire 628 dual sim">Desire 628 dual sim</option>
+						
+						<option value="Desire 630">Desire 630</option>
+						
+						<option value="Desire 700 Dual Sim">Desire 700 Dual Sim</option>
+						
+						<option value="Desire 816">Desire 816</option>
+						
+						<option value="Desire 816 dual sim">Desire 816 dual sim</option>
+						
+						<option value="Desire 820">Desire 820</option>
+						
+						<option value="Desire 820 dual sim">Desire 820 dual sim</option>
+						
+						<option value="Desire 820 mini dual sim">Desire 820 mini dual sim</option>
+						
+						<option value="Desire 825">Desire 825</option>
+						
+						<option value="Desire 826 Dual Sim">Desire 826 Dual Sim</option>
+						
+						<option value="Desire 830 dual sim">Desire 830 dual sim</option>
+						
+						<option value="Desire C">Desire C</option>
+						
+						<option value="Desire Eye">Desire Eye</option>
+						
+						<option value="Desire HD">Desire HD</option>
+						
+						<option value="Desire S">Desire S</option>
+						
+						<option value="Desire SV">Desire SV</option>
+						
+						<option value="Desire U">Desire U</option>
+						
+						<option value="Desire V">Desire V</option>
+						
+						<option value="Desire VC">Desire VC</option>
+						
+						<option value="Desire X">Desire X</option>
+						
+						<option value="Desire Z">Desire Z</option>
+						
+						<option value="Dream">Dream</option>
+						
+						<option value="Droid DNA">Droid DNA</option>
+						
+						<option value="Droid Eris">Droid Eris</option>
+						
+						<option value="Droid Incredible">Droid Incredible</option>
+						
+						<option value="Droid Incredible 2">Droid Incredible 2</option>
+						
+						<option value="DROID Incredible 4G LTE">DROID Incredible 4G LTE</option>
+						
+						<option value="E1">E1</option>
+						
+						<option value="E9+ dual sim">E9+ dual sim</option>
+						
+						<option value="EVO 3D">EVO 3D</option>
+						
+						<option value="EVO 4G">EVO 4G</option>
+						
+						<option value="EVO 4G LTE">EVO 4G LTE</option>
+						
+						<option value="EVO 4G+">EVO 4G+</option>
+						
+						<option value="EVO Design 4G">EVO Design 4G</option>
+						
+						<option value="EVO Shift 4G">EVO Shift 4G</option>
+						
+						<option value="EVO V 4G">EVO V 4G</option>
+						
+						<option value="EVO View 4G">EVO View 4G</option>
+						
+						<option value="EVO WiMAX">EVO WiMAX</option>
+						
+						<option value="Explorer">Explorer</option>
+						
+						<option value="First">First</option>
+						
+						<option value="Flyer">Flyer</option>
+						
+						<option value="Flyer 4G">Flyer 4G</option>
+						
+						<option value="G2">G2</option>
+						
+						<option value="Gratia">Gratia</option>
+						
+						<option value="Hero">Hero</option>
+						
+						<option value="Hero S">Hero S</option>
+						
+						<option value="HTC 10">HTC 10</option>
+						
+						<option value="HTC 10 Evo">HTC 10 Evo</option>
+						
+						<option value="HTC 5G Hub">HTC 5G Hub</option>
+						
+						<option value="HTC Exodus">HTC Exodus</option>
+						
+						<option value="HTC U Play">HTC U Play</option>
+						
+						<option value="HTC U Ultra">HTC U Ultra</option>
+						
+						<option value="HTC U11">HTC U11</option>
+						
+						<option value="HTC U11 EYEs">HTC U11 EYEs</option>
+						
+						<option value="HTC U11 life">HTC U11 life</option>
+						
+						<option value="HTC U11+">HTC U11+</option>
+						
+						<option value="HTC U12+">HTC U12+</option>
+						
+						<option value="HTC U20 5G">HTC U20 5G</option>
+						
+						<option value="HTC U23">HTC U23</option>
+						
+						<option value="HTC U23 pro">HTC U23 pro</option>
+						
+						<option value="HTC U24 pro">HTC U24 pro</option>
+						
+						<option value="Incredible S">Incredible S</option>
+						
+						<option value="INFOBAR A02">INFOBAR A02</option>
+						
+						<option value="Inspire 4G">Inspire 4G</option>
+						
+						<option value="J">J</option>
+						
+						<option value="J Butterfly">J Butterfly</option>
+						
+						<option value="J One">J One</option>
+						
+						<option value="Jetstream">Jetstream</option>
+						
+						<option value="Legend">Legend</option>
+						
+						<option value="Magic">Magic</option>
+						
+						<option value="Merge">Merge</option>
+						
+						<option value="myTouch 3G">myTouch 3G</option>
+						
+						<option value="myTouch 3G Slide">myTouch 3G Slide</option>
+						
+						<option value="myTouch 4G">myTouch 4G</option>
+						
+						<option value="myTouch 4G Slide">myTouch 4G Slide</option>
+						
+						
+						<option value="Nexus One">Nexus One</option>
+						
+						<option value="One A9">One A9</option>
+						
+						<option value="One E9">One E9</option>
+						
+						<option value="One Google Play edition">One Google Play edition</option>
+						
+						<option value="One M7">One M7</option>
+						
+						<option value="One M7 802W">One M7 802W</option>
+						
+						<option value="One M8">One M8</option>
+						
+						<option value="One M8 Ace">One M8 Ace</option>
+						
+						<option value="One M8 dual sim">One M8 dual sim</option>
+						
+						<option value="One M8 Eye">One M8 Eye</option>
+						
+						<option value="One M8 Google Play edition">One M8 Google Play edition</option>
+						
+						<option value="One M8s">One M8s</option>
+						
+						<option value="One M9">One M9</option>
+						
+						<option value="One M9+">One M9+</option>
+						
+						<option value="One max">One max</option>
+						
+						<option value="One mini">One mini</option>
+						
+						<option value="One mini 2">One mini 2</option>
+						
+						<option value="One remix">One remix</option>
+						
+						<option value="One S">One S</option>
+						
+						<option value="ONE SC">ONE SC</option>
+						
+						<option value="One SV">One SV</option>
+						
+						<option value="One V">One V</option>
+						
+						<option value="One VX">One VX</option>
+						
+						<option value="One X">One X</option>
+						
+						<option value="One X+">One X+</option>
+						
+						<option value="One XC">One XC</option>
+						
+						<option value="One XL">One XL</option>
+						
+						<option value="One XT">One XT</option>
+						
+						<option value="Raider">Raider</option>
+						
+						<option value="Rezound">Rezound</option>
+						
+						<option value="Rhyme">Rhyme</option>
+						
+						<option value="S710d">S710d</option>
+						
+						<option value="Salsa">Salsa</option>
+						
+						<option value="Sensation">Sensation</option>
+						
+						<option value="Sensation XE">Sensation XE</option>
+						
+						<option value="Sensation XL">Sensation XL</option>
+						
+						<option value="Status">Status</option>
+						
+						<option value="T327w">T327w</option>
+						
+						<option value="Tattoo">Tattoo</option>
+						
+						<option value="Thunderbolt">Thunderbolt</option>
+						
+						<option value="VIVE Focus">VIVE Focus</option>
+						
+						<option value="VIVE Focus Plus">VIVE Focus Plus</option>
+						
+						<option value="Vivid">Vivid</option>
+						
+						<option value="Wildfire">Wildfire</option>
+						
+						<option value="Wildfire S">Wildfire S</option>
+						
+						<option value="X2-HT">X2-HT</option>
+						
+						<option value="X920e (China)">X920e (China)</option>
+						
+		</select>
+
+		<select class="element select medium" id="carrier" name="carrier"> 
+			<option value="" selected="selected">Carrier</option>
+			
+						<option value="ACG">ACG</option>
+						
+						<option value="ACS">ACS</option>
+						
+						<option value="Aio Wireless">Aio Wireless</option>
+						
+						<option value="Alltel">Alltel</option>
+						
+						<option value="Appalachian Wireless">Appalachian Wireless</option>
+						
+						<option value="APTG">APTG</option>
+						
+						<option value="Associated Carrier Group (ACG)">Associated Carrier Group (ACG)</option>
+						
+						<option value="AT&amp;T">AT&amp;T</option>
+						
+						<option value="Bell Mobility">Bell Mobility</option>
+						
+						<option value="Bluegrass">Bluegrass</option>
+						
+						<option value="Bouygues">Bouygues</option>
+						
+						<option value="Brightpoint">Brightpoint</option>
+						
+						<option value="Brightstar">Brightstar</option>
+						
+						<option value="Brightstar AMX">Brightstar AMX</option>
+						
+						<option value="Brightstar Digitel Venezuela">Brightstar Digitel Venezuela</option>
+						
+						<option value="Brightstar Entel Chile">Brightstar Entel Chile</option>
+						
+						<option value="Brightstar Lusacell Mexico">Brightstar Lusacell Mexico</option>
+						
+						<option value="Brightstar Movistar Guatemala">Brightstar Movistar Guatemala</option>
+						
+						<option value="Brightstar Movistar Peru">Brightstar Movistar Peru</option>
+						
+						<option value="Brightstar Personal Argentina">Brightstar Personal Argentina</option>
+						
+						<option value="Brightstar Telcel">Brightstar Telcel</option>
+						
+						<option value="Brightstar Telefonica">Brightstar Telefonica</option>
+						
+						<option value="Brightstar Tigo Guatemala">Brightstar Tigo Guatemala</option>
+						
+						<option value="Brightstar Tigo Honduras">Brightstar Tigo Honduras</option>
+						
+						<option value="Brightstar US">Brightstar US</option>
+						
+						<option value="Carolina West Wireless">Carolina West Wireless</option>
+						
+						<option value="Cellcom">Cellcom</option>
+						
+						<option value="CellSouth">CellSouth</option>
+						
+						<option value="Cellular One of NEPA">Cellular One of NEPA</option>
+						
+						<option value="Chat Mobility 1 / 2">Chat Mobility 1 / 2</option>
+						
+						<option value="Chunghwa Telecom">Chunghwa Telecom</option>
+						
+						<option value="Cingular">Cingular</option>
+						
+						<option value="Commnet/Choice Wireless">Commnet/Choice Wireless</option>
+						
+						<option value="Commnet/Choice Wireless">Commnet/Choice Wireless</option>
+						
+						<option value="Copper Valley Wireless">Copper Valley Wireless</option>
+						
+						<option value="COX">COX</option>
+						
+						<option value="Cricket">Cricket</option>
+						
+						<option value="Cricket-RadioShack">Cricket-RadioShack</option>
+						
+						<option value="CS">CS</option>
+						
+						<option value="CT">CT</option>
+						
+						<option value="CU">CU</option>
+						
+						<option value="DAVE">DAVE</option>
+						
+						<option value="DCM">DCM</option>
+						
+						<option value="Dev Edition Unlocked">Dev Edition Unlocked</option>
+						
+						<option value="Dopod">Dopod</option>
+						
+						<option value="EE">EE</option>
+						
+						<option value="eMobile">eMobile</option>
+						
+						<option value="Entel SPA">Entel SPA</option>
+						
+						<option value="Enterprise CHT">Enterprise CHT</option>
+						
+						<option value="ESN Telcel">ESN Telcel</option>
+						
+						<option value="ETEX WIreless">ETEX WIreless</option>
+						
+						<option value="Fastweb">Fastweb</option>
+						
+						<option value="FET">FET</option>
+						
+						<option value="FHL">FHL</option>
+						
+						<option value="GCI">GCI</option>
+						
+						<option value="Generic">Generic</option>
+						
+						<option value="Globalive">Globalive</option>
+						
+						<option value="Golden State Cellular">Golden State Cellular</option>
+						
+						<option value="Google">Google</option>
+						
+						<option value="H3G">H3G</option>
+						
+						<option value="HKCLS">HKCLS</option>
+						
+						<option value="HTC">HTC</option>
+						
+						<option value="hTC Asia">hTC Asia</option>
+						
+						<option value="HTC China">HTC China</option>
+						
+						<option value="HTC LA">HTC LA</option>
+						
+						<option value="HTC LA AMX">HTC LA AMX</option>
+						
+						<option value="HTC LA Entel">HTC LA Entel</option>
+						
+						<option value="HTC LA ESN">HTC LA ESN</option>
+						
+						<option value="HTC RUS">HTC RUS</option>
+						
+						<option value="Hutch">Hutch</option>
+						
+						<option value="Illinois Valley Cellular">Illinois Valley Cellular</option>
+						
+						<option value="Inland Cellular">Inland Cellular</option>
+						
+						<option value="James Valley Wireless">James Valley Wireless</option>
+						
+						<option value="KDDI">KDDI</option>
+						
+						<option value="LEACO">LEACO</option>
+						
+						<option value="LRA">LRA</option>
+						
+						<option value="MetroPSC">MetroPSC</option>
+						
+						<option value="Mid-Rivers">Mid-Rivers</option>
+						
+						<option value="MMR">MMR</option>
+						
+						<option value="Mobi PCS">Mobi PCS</option>
+						
+						<option value="Mohave Wireless">Mohave Wireless</option>
+						
+						<option value="MTA">MTA</option>
+						
+						<option value="MTN">MTN</option>
+						
+						<option value="MTS">MTS</option>
+						
+						
+						<option value="Nemont Telephone">Nemont Telephone</option>
+						
+						<option value="Nex-Tech Wireless">Nex-Tech Wireless</option>
+						
+						<option value="Northwest Missouri Cellular">Northwest Missouri Cellular</option>
+						
+						<option value="NRJmobile">NRJmobile</option>
+						
+						<option value="NTELOS">NTELOS</option>
+						
+						<option value="O2">O2</option>
+						
+						<option value="Open Channel">Open Channel</option>
+						
+						<option value="Open Market">Open Market</option>
+						
+						<option value="Open Mobile">Open Mobile</option>
+						
+						<option value="Optus">Optus</option>
+						
+						<option value="Orange">Orange</option>
+						
+						<option value="Panhandle Telephone - (PTCI)">Panhandle Telephone - (PTCI)</option>
+						
+						<option value="Pioneer Cellular">Pioneer Cellular</option>
+						
+						<option value="RCC/Rural Cellular Corperation/Unicel">RCC/Rural Cellular Corperation/Unicel</option>
+						
+						<option value="Revol">Revol</option>
+						
+						<option value="Rogers">Rogers</option>
+						
+						<option value="Sasktel Canada">Sasktel Canada</option>
+						
+						<option value="Silver Star Wireless">Silver Star Wireless</option>
+						
+						<option value="SingTel">SingTel</option>
+						
+						<option value="SKT">SKT</option>
+						
+						<option value="SoftBank">SoftBank</option>
+						
+						<option value="Solavei">Solavei</option>
+						
+						<option value="South Central Communications">South Central Communications</option>
+						
+						<option value="Sprint">Sprint</option>
+						
+						<option value="SRT Communications">SRT Communications</option>
+						
+						<option value="Strata Networks">Strata Networks</option>
+						
+						<option value="Syringa Wireless">Syringa Wireless</option>
+						
+						<option value="T-Mobile">T-Mobile</option>
+						
+						<option value="Telecom Italian">Telecom Italian</option>
+						
+						<option value="Telecom NZ">Telecom NZ</option>
+						
+						<option value="Telefonica">Telefonica</option>
+						
+						<option value="Telstra">Telstra</option>
+						
+						<option value="TELUS">TELUS</option>
+						
+						<option value="Thumb Cellular">Thumb Cellular</option>
+						
+						<option value="TIM">TIM</option>
+						
+						<option value="TMI">TMI</option>
+						
+						<option value="TWM">TWM</option>
+						
+						<option value="United Wireless">United Wireless</option>
+						
+						<option value="US Brightpoint">US Brightpoint</option>
+						
+						<option value="US Brightpoint Generic">US Brightpoint Generic</option>
+						
+						<option value="US Cellular">US Cellular</option>
+						
+						<option value="USCC">USCC</option>
+						
+						<option value="UTSTARCOM">UTSTARCOM</option>
+						
+						<option value="Verizon">Verizon</option>
+						
+						<option value="VHA">VHA</option>
+						
+						<option value="Videotron">Videotron</option>
+						
+						<option value="Virgin Mobile">Virgin Mobile</option>
+						
+						<option value="VIVE">VIVE</option>
+						
+						<option value="Voda-Hutch">Voda-Hutch</option>
+						
+						<option value="Vodafone">Vodafone</option>
+						
+						<option value="Vodafone MTS">Vodafone MTS</option>
+						
+						<option value="WiFi">WiFi</option>
+						
+						<option value="Yoigo">Yoigo</option>
+						
+		</select>
+
+		<select class="element select medium" id="region" name="region"> 
+			<option value="" selected="selected">Region</option>
+			
+						<option value="Arabic">Arabic</option>
+						
+						<option value="Asia">Asia</option>
+						
+						<option value="Asia AUS">Asia AUS</option>
+						
+						<option value="Asia HK CHT">Asia HK CHT</option>
+						
+						<option value="Asia India">Asia India</option>
+						
+						<option value="Asia SEA WWE">Asia SEA WWE</option>
+						
+						<option value="Asia WWE">Asia WWE</option>
+						
+						<option value="AT">AT</option>
+						
+						<option value="AT TeleRing">AT TeleRing</option>
+						
+						<option value="AU">AU</option>
+						
+						<option value="AUS">AUS</option>
+						
+						<option value="Balkan">Balkan</option>
+						
+						<option value="BE">BE</option>
+						
+						<option value="CA">CA</option>
+						
+						<option value="CENAM SPA">CENAM SPA</option>
+						
+						<option value="CH FRA">CH FRA</option>
+						
+						<option value="CH Generic">CH Generic</option>
+						
+						<option value="CH GER">CH GER</option>
+						
+						<option value="China">China</option>
+						
+						<option value="CHS">CHS</option>
+						
+						<option value="CHS 2">CHS 2</option>
+						
+						<option value="CHS CMCC">CHS CMCC</option>
+						
+						<option value="CHS CT">CHS CT</option>
+						
+						<option value="CHS CU">CHS CU</option>
+						
+						<option value="CHS CU ENT">CHS CU ENT</option>
+						
+						<option value="CHT">CHT</option>
+						
+						<option value="CN CHS">CN CHS</option>
+						
+						<option value="CZ">CZ</option>
+						
+						<option value="DAN">DAN</option>
+						
+						<option value="DE">DE</option>
+						
+						<option value="DE Wifi">DE Wifi</option>
+						
+						<option value="Dutch">Dutch</option>
+						
+						<option value="EastEurope">EastEurope</option>
+						
+						<option value="Egypt">Egypt</option>
+						
+						<option value="ELL Wifi">ELL Wifi</option>
+						
+						<option value="EMEA">EMEA</option>
+						
+						<option value="ES">ES</option>
+						
+						<option value="ESN Telcel">ESN Telcel</option>
+						
+						<option value="EU">EU</option>
+						
+						<option value="EU NFC">EU NFC</option>
+						
+						<option value="EU RUS/UK">EU RUS/UK</option>
+						
+						<option value="EU Wifi">EU Wifi</option>
+						
+						<option value="Europe">Europe</option>
+						
+						<option value="FR LPM">FR LPM</option>
+						
+						<option value="FRA">FRA</option>
+						
+						<option value="FRA Bouygues">FRA Bouygues</option>
+						
+						<option value="FRA Wifi">FRA Wifi</option>
+						
+						<option value="Gen Unlock">Gen Unlock</option>
+						
+						<option value="GER">GER</option>
+						
+						<option value="GER (DE)">GER (DE)</option>
+						
+						<option value="GER Wifi">GER Wifi</option>
+						
+						<option value="Global">Global</option>
+						
+						<option value="Google WWE">Google WWE</option>
+						
+						<option value="GR">GR</option>
+						
+						<option value="HK">HK</option>
+						
+						<option value="HK CHT">HK CHT</option>
+						
+						<option value="HTC LA">HTC LA</option>
+						
+						<option value="HU">HU</option>
+						
+						<option value="India">India</option>
+						
+						<option value="India SEA">India SEA</option>
+						
+						<option value="India SEA : 6016">India SEA : 6016</option>
+						
+						<option value="Indonesia">Indonesia</option>
+						
+						<option value="Ireland">Ireland</option>
+						
+						<option value="ISR">ISR</option>
+						
+						<option value="IT">IT</option>
+						
+						<option value="ITA">ITA</option>
+						
+						<option value="JP">JP</option>
+						
+						<option value="KR">KR</option>
+						
+						<option value="LATAM">LATAM</option>
+						
+						<option value="MediaMarkt">MediaMarkt</option>
+						
+						<option value="Morocco">Morocco</option>
+						
+						
+						<option value="NAM (Canada)">NAM (Canada)</option>
+						
+						<option value="NL">NL</option>
+						
+						<option value="Nordic">Nordic</option>
+						
+						<option value="Nordic Wifi">Nordic Wifi</option>
+						
+						<option value="NZ">NZ</option>
+						
+						<option value="NZ WWE">NZ WWE</option>
+						
+						<option value="PL">PL</option>
+						
+						<option value="PTB">PTB</option>
+						
+						<option value="PTG">PTG</option>
+						
+						<option value="ROI">ROI</option>
+						
+						<option value="RU MTS">RU MTS</option>
+						
+						<option value="RUS">RUS</option>
+						
+						<option value="RUS CIS">RUS CIS</option>
+						
+						<option value="Sasktel Canada">Sasktel Canada</option>
+						
+						<option value="SEA WWE">SEA WWE</option>
+						
+						<option value="SFR">SFR</option>
+						
+						<option value="SPA (ES)">SPA (ES)</option>
+						
+						<option value="SWE">SWE</option>
+						
+						<option value="Telcel">Telcel</option>
+						
+						<option value="Telefonica">Telefonica</option>
+						
+						<option value="Tesco">Tesco</option>
+						
+						<option value="Thailand">Thailand</option>
+						
+						<option value="TR">TR</option>
+						
+						<option value="TUR">TUR</option>
+						
+						<option value="TUR Wifi">TUR Wifi</option>
+						
+						<option value="TW">TW</option>
+						
+						<option value="TW Wifi">TW Wifi</option>
+						
+						<option value="UK">UK</option>
+						
+						<option value="UK NFC">UK NFC</option>
+						
+						<option value="UKR">UKR</option>
+						
+						<option value="UKR">UKR</option>
+						
+						<option value="UL">UL</option>
+						
+						<option value="USA">USA</option>
+						
+						<option value="WEND EU">WEND EU</option>
+						
+						<option value="WEND Europe">WEND Europe</option>
+						
+						<option value="WWE">WWE</option>
+						
+						<option value="WWE Boost">WWE Boost</option>
+						
+						<option value="WWE DEMO">WWE DEMO</option>
+						
+						<option value="WWE EastEurope">WWE EastEurope</option>
+						
+						<option value="WWE Harman">WWE Harman</option>
+						
+						<option value="WWE ME">WWE ME</option>
+						
+						<option value="WWE MMR">WWE MMR</option>
+						
+						<option value="WWE Prepaid">WWE Prepaid</option>
+						
+						<option value="WWE S.Africa">WWE S.Africa</option>
+						
+						<option value="WWE Tesco">WWE Tesco</option>
+						
+						<option value="WWE UK">WWE UK</option>
+						
+						<option value="WWE US Brightpoint">WWE US Brightpoint</option>
+						
+						<option value="WWE VM">WWE VM</option>
+						
+						<option value="WWE VNM">WWE VNM</option>
+						
+						<option value="WWE WesternEurope">WWE WesternEurope</option>
+						
+						<option value="WWE Wholesale">WWE Wholesale</option>
+						
+						<option value="WWE Wifi">WWE Wifi</option>
+						
+						<option value="ZA WWE">ZA WWE</option>
+						
+		</select>
+
+                <select class="element select medium" id="android_version" name="android_version">
+	                <option value="" selected="selected">Android Version</option>
+			
+						<option value="Beta">Beta</option>
+						
+						
+						<option value="v1.5">v1.5</option>
+						
+						<option value="v1.6">v1.6</option>
+						
+						<option value="v10.0">v10.0</option>
+						
+						<option value="v11.0">v11.0</option>
+						
+						<option value="v12.0">v12.0</option>
+						
+						<option value="v13.0">v13.0</option>
+						
+						<option value="v14.0">v14.0</option>
+						
+						<option value="v15.0">v15.0</option>
+						
+						<option value="v2.1">v2.1</option>
+						
+						<option value="v2.2">v2.2</option>
+						
+						<option value="v2.3">v2.3</option>
+						
+						<option value="v3.0">v3.0</option>
+						
+						<option value="v3.1">v3.1</option>
+						
+						<option value="v3.2">v3.2</option>
+						
+						<option value="v4.0">v4.0</option>
+						
+						<option value="v4.0.3">v4.0.3</option>
+						
+						<option value="v4.0.4">v4.0.4</option>
+						
+						<option value="v4.1">v4.1</option>
+						
+						<option value="v4.1.1">v4.1.1</option>
+						
+						<option value="v4.1.2">v4.1.2</option>
+						
+						<option value="v4.2">v4.2</option>
+						
+						<option value="v4.2.2">v4.2.2</option>
+						
+						<option value="v4.3">v4.3</option>
+						
+						<option value="v4.4">v4.4</option>
+						
+						<option value="v4.4.2">v4.4.2</option>
+						
+						<option value="v4.4.3">v4.4.3</option>
+						
+						<option value="v4.4.4">v4.4.4</option>
+						
+						<option value="v5.0.1">v5.0.1</option>
+						
+						<option value="v5.0.2">v5.0.2</option>
+						
+						<option value="v5.1">v5.1</option>
+						
+						<option value="v6.0">v6.0</option>
+						
+						<option value="v7.0">v7.0</option>
+						
+						<option value="v7.1">v7.1</option>
+						
+						<option value="v8.0">v8.0</option>
+						
+						<option value="v9.0">v9.0</option>
+						
+                </select>
+        <input type="submit" value="Find Files" />
+<a id="fancybox-closebutton" class="white-button cancel" href="downloads.html">
+<span>Reset</span>
+</a>
+
+    <div class="divider">
+    <hr /><br style="clear: both;" />
+    </div>
+
+    <div class="radio-wrapper" />
+
+	<span>
+	    <input id="element_7_1" name="ksc" class="element radio" type="radio" value="Kernel Source Code" />
+            <label class="choice" for="element_7_1">Kernel Source Code</label>
+
+            <input id="element_7_2" name="ksc" class="element radio" type="radio" value="Other" />
+            <label class="choice" for="element_7_2">Other</label>
+
+            <input id="element_7_3" name="ksc" class="element radio" type="radio" value="Kernel Source Code|Other" checked="checked" />
+            <label class="choice" for="element_7_3">All</label>
+
+	</span>
+	
+   </div>
+
+    </form>
+
+   
+
+    <br style="clear: both;" />
+
+
+</div><!-- id="downloads-container" -->
+
+
+
+<div id="downloads-results">
+<div id="downloads-label">  
+  <h1>Downloads</h1>
+</div>
+    <table class="downloads">
+    <thead>
+	<tr class="sortables">
+
+
+
+
+        <th class="download_device">
+	    Device
+	</th>
+
+        <th class="download_carrier">
+            Carrier
+	</th>
+
+        <th class="download_region">
+            Region
+	</th>
+
+        <th class="download_type">
+            Type
+	</th>
+
+        <th class="download_kernel">
+            Kernel
+	</th>
+
+        <th class="download_android-version">
+            Android
+	</th>
+
+        <th class="download_size">
+            Size
+	</th>
+
+        <th class="download_descrip">
+            Description
+	</th>
+
+    </tr></thead>
+ 
+    <tbody>
+
+
+
+
+
+
+
+
+
+	<tr class="light">
+        
+
+	    <td class="download_date"><p>HTC U24 pro</p></td>
+	    <td class="download_carriers">hTC Asia<br /></td>
+	    <td class="download_regions">TW<br /></td>
+	    <td class="download_type">MR<br /></td>
+	    <td class="download_kernel">5.15.123<br /></td>
+	    <td class="download_android-version">v14.0</td>
+	    <td class="download_size">2.5 GB</td>
+            <td class="download_descrip"><p>1.18.2401.4</p></td>
+
+ 					<td class="download_link"><a href="https://dl4.htc.com/RomCode/Source_and_Binaries/enodugls-5.15.153-g0d11c87136f1.tar.gz" class="white-button"><span><img src="../assets/img/search/download.png" style="margin-top: 6px;" /></span></a></td>
+				<div style="display:none"><div id="data"></div></div>
+	    <!--<td class="download_link"><a href="https://dl4.htc.com/RomCode/Source_and_Binaries/enodugls-5.15.153-g0d11c87136f1.tar.gz" class="white-button"><span><img src="../assets/img/search/download.png" style="margin-top: 6px;" /></span></a></td>-->
+        </tr>
+
+
+
+
+	
+
+
+
+
+	<tr class="dark">
+        
+
+	    <td class="download_date"><p>HTC U24 pro</p></td>
+	    <td class="download_carriers">hTC Asia<br /></td>
+	    <td class="download_regions">TW<br /></td>
+	    <td class="download_type">MR<br /></td>
+	    <td class="download_kernel">5.15.123<br /></td>
+	    <td class="download_android-version">v14.0</td>
+	    <td class="download_size">2.5GB</td>
+            <td class="download_descrip"><p>1.18.709.3</p></td>
+
+ 					<td class="download_link"><a href="https://dl4.htc.com/RomCode/Source_and_Binaries/enodugls-5.15.153-g0d11c87136f1.tar.gz" class="white-button"><span><img src="../assets/img/search/download.png" style="margin-top: 6px;" /></span></a></td>
+				<div style="display:none"><div id="data"></div></div>
+	    <!--<td class="download_link"><a href="https://dl4.htc.com/RomCode/Source_and_Binaries/enodugls-5.15.153-g0d11c87136f1.tar.gz" class="white-button"><span><img src="../assets/img/search/download.png" style="margin-top: 6px;" /></span></a></td>-->
+        </tr>
+
+
+
+
+	
+
+
+
+
+	<tr class="light">
+        
+
+	    <td class="download_date"><p>X2-HT</p></td>
+	    <td class="download_carriers">SoftBank<br /></td>
+	    <td class="download_regions">JP<br /></td>
+	    <td class="download_type">MR<br /></td>
+	    <td class="download_kernel">4.4.192<br /></td>
+	    <td class="download_android-version">v10.0</td>
+	    <td class="download_size">519.6 MB</td>
+            <td class="download_descrip"><p>4.75.762.1</p></td>
+
+ 					<td class="download_link"><a href="http://dl4.htc.com/RomCode/Source_and_Binaries/ocluhljapan-4.4.192-perf+.tar.gz" class="white-button"><span><img src="../assets/img/search/download.png" style="margin-top: 6px;" /></span></a></td>
+				<div style="display:none"><div id="data"></div></div>
+	    <!--<td class="download_link"><a href="http://dl4.htc.com/RomCode/Source_and_Binaries/ocluhljapan-4.4.192-perf+.tar.gz" class="white-button"><span><img src="../assets/img/search/download.png" style="margin-top: 6px;" /></span></a></td>-->
+        </tr>
+
+
+
+
+	
+
+
+
+
+	<tr class="dark">
+        
+
+	    <td class="download_date"><p>HTC U23 pro</p></td>
+	    <td class="download_carriers">HTC<br /></td>
+	    <td class="download_regions">Europe<br /></td>
+	    <td class="download_type">MR<br /></td>
+	    <td class="download_kernel">5.10.198<br /></td>
+	    <td class="download_android-version">v13.0</td>
+	    <td class="download_size">2.6 GB</td>
+            <td class="download_descrip"><p>1.17.2401.2</p></td>
+
+ 					<td class="download_link"><a href="https://dl4.htc.com/RomCode/Source_and_Binaries/soodugls-5.10.198-g5caa114f9ddd.tar.gz" class="white-button"><span><img src="../assets/img/search/download.png" style="margin-top: 6px;" /></span></a></td>
+				<div style="display:none"><div id="data"></div></div>
+	    <!--<td class="download_link"><a href="https://dl4.htc.com/RomCode/Source_and_Binaries/soodugls-5.10.198-g5caa114f9ddd.tar.gz" class="white-button"><span><img src="../assets/img/search/download.png" style="margin-top: 6px;" /></span></a></td>-->
+        </tr>
+
+
+
+
+	
+
+
+
+
+	<tr class="light">
+        
+
+	    <td class="download_date"><p>HTC U23 pro</p></td>
+	    <td class="download_carriers">HTC<br /></td>
+	    <td class="download_regions">Europe<br /></td>
+	    <td class="download_type">MR<br /></td>
+	    <td class="download_kernel">5.10.198<br /></td>
+	    <td class="download_android-version">v13.0</td>
+	    <td class="download_size">2.6 GB</td>
+            <td class="download_descrip"><p>1.14.2401.1</p></td>
+
+ 					<td class="download_link"><a href="https://dl4.htc.com/RomCode/Source_and_Binaries/soodugls-5.10.198-g94fa8e1200d1.tar.gz" class="white-button"><span><img src="../assets/img/search/download.png" style="margin-top: 6px;" /></span></a></td>
+				<div style="display:none"><div id="data"></div></div>
+	    <!--<td class="download_link"><a href="https://dl4.htc.com/RomCode/Source_and_Binaries/soodugls-5.10.198-g94fa8e1200d1.tar.gz" class="white-button"><span><img src="../assets/img/search/download.png" style="margin-top: 6px;" /></span></a></td>-->
+        </tr>
+
+
+
+
+	
+
+
+
+
+	<tr class="dark">
+        
+
+	    <td class="download_date"><p>HTC U23 pro</p></td>
+	    <td class="download_carriers">HTC<br /></td>
+	    <td class="download_regions">Europe<br /></td>
+	    <td class="download_type">MR<br /></td>
+	    <td class="download_kernel">5.10.136<br /></td>
+	    <td class="download_android-version">v13.0</td>
+	    <td class="download_size">2.6 GB</td>
+            <td class="download_descrip"><p>1.10.2401.1</p></td>
+
+ 					<td class="download_link"><a href="https://dl4.htc.com/RomCode/Source_and_Binaries/soodugls-5.10.136-g94fa8e1200d1.tar.gz" class="white-button"><span><img src="../assets/img/search/download.png" style="margin-top: 6px;" /></span></a></td>
+				<div style="display:none"><div id="data"></div></div>
+	    <!--<td class="download_link"><a href="https://dl4.htc.com/RomCode/Source_and_Binaries/soodugls-5.10.136-g94fa8e1200d1.tar.gz" class="white-button"><span><img src="../assets/img/search/download.png" style="margin-top: 6px;" /></span></a></td>-->
+        </tr>
+
+
+
+
+	
+
+
+
+
+	<tr class="light">
+        
+
+	    <td class="download_date"><p>HTC U23 pro</p></td>
+	    <td class="download_carriers">HTC<br /></td>
+	    <td class="download_regions">Europe<br /></td>
+	    <td class="download_type">MR<br /></td>
+	    <td class="download_kernel">5.10.136<br /></td>
+	    <td class="download_android-version">v13.0</td>
+	    <td class="download_size">2.6 GB</td>
+            <td class="download_descrip"><p> 1.08.2401.2</p></td>
+
+ 					<td class="download_link"><a href="https://dl4.htc.com/RomCode/Source_and_Binaries/soodugls-5.10.136-g82e7b0b7aac6.tar.gz" class="white-button"><span><img src="../assets/img/search/download.png" style="margin-top: 6px;" /></span></a></td>
+				<div style="display:none"><div id="data"></div></div>
+	    <!--<td class="download_link"><a href="https://dl4.htc.com/RomCode/Source_and_Binaries/soodugls-5.10.136-g82e7b0b7aac6.tar.gz" class="white-button"><span><img src="../assets/img/search/download.png" style="margin-top: 6px;" /></span></a></td>-->
+        </tr>
+
+
+
+
+	
+
+
+
+
+	<tr class="dark">
+        
+
+	    <td class="download_date"><p>HTC U23 pro</p></td>
+	    <td class="download_carriers">HTC<br /></td>
+	    <td class="download_regions">Europe<br /></td>
+	    <td class="download_type">CRC<br /></td>
+	    <td class="download_kernel">5.10.136<br /></td>
+	    <td class="download_android-version">v13.0</td>
+	    <td class="download_size">2.6 GB</td>
+            <td class="download_descrip"><p>1.01.2401.1</p></td>
+
+ 					<td class="download_link"><a href="https://dl4.htc.com/RomCode/Source_and_Binaries/soodugls-5.10.136-gc08f0660fc97.tar.gz" class="white-button"><span><img src="../assets/img/search/download.png" style="margin-top: 6px;" /></span></a></td>
+				<div style="display:none"><div id="data"></div></div>
+	    <!--<td class="download_link"><a href="https://dl4.htc.com/RomCode/Source_and_Binaries/soodugls-5.10.136-gc08f0660fc97.tar.gz" class="white-button"><span><img src="../assets/img/search/download.png" style="margin-top: 6px;" /></span></a></td>-->
+        </tr>
+
+
+
+
+	
+
+
+
+
+	<tr class="light">
+        
+
+	    <td class="download_date"><p>HTC U23 pro</p></td>
+	    <td class="download_carriers">hTC Asia<br /></td>
+	    <td class="download_regions">TW<br /></td>
+	    <td class="download_type">MR<br /></td>
+	    <td class="download_kernel">5.10.198<br /></td>
+	    <td class="download_android-version">v13.0</td>
+	    <td class="download_size">2.6 GB</td>
+            <td class="download_descrip"><p>1.17.709.2</p></td>
+
+ 					<td class="download_link"><a href="https://dl4.htc.com/RomCode/Source_and_Binaries/soodugls-5.10.198-g8d7a8c7238e0.tar.gz" class="white-button"><span><img src="../assets/img/search/download.png" style="margin-top: 6px;" /></span></a></td>
+				<div style="display:none"><div id="data"></div></div>
+	    <!--<td class="download_link"><a href="https://dl4.htc.com/RomCode/Source_and_Binaries/soodugls-5.10.198-g8d7a8c7238e0.tar.gz" class="white-button"><span><img src="../assets/img/search/download.png" style="margin-top: 6px;" /></span></a></td>-->
+        </tr>
+
+
+
+
+	
+
+
+
+
+	<tr class="dark">
+        
+
+	    <td class="download_date"><p>HTC U23 pro</p></td>
+	    <td class="download_carriers">hTC Asia<br /></td>
+	    <td class="download_regions">TW<br /></td>
+	    <td class="download_type">MR<br /></td>
+	    <td class="download_kernel">5.10.198<br /></td>
+	    <td class="download_android-version">v13.0</td>
+	    <td class="download_size">2.6 GB</td>
+            <td class="download_descrip"><p>1.14.709.2</p></td>
+
+ 					<td class="download_link"><a href="https://dl4.htc.com/RomCode/Source_and_Binaries/soodugls-5.10.198-g4062753f346d.tar.gz" class="white-button"><span><img src="../assets/img/search/download.png" style="margin-top: 6px;" /></span></a></td>
+				<div style="display:none"><div id="data"></div></div>
+	    <!--<td class="download_link"><a href="https://dl4.htc.com/RomCode/Source_and_Binaries/soodugls-5.10.198-g4062753f346d.tar.gz" class="white-button"><span><img src="../assets/img/search/download.png" style="margin-top: 6px;" /></span></a></td>-->
+        </tr>
+
+
+
+
+	
+
+
+
+
+	<tr class="light">
+        
+
+	    <td class="download_date"><p>HTC U23 pro</p></td>
+	    <td class="download_carriers">hTC Asia<br /></td>
+	    <td class="download_regions">TW<br /></td>
+	    <td class="download_type">MR<br /></td>
+	    <td class="download_kernel">5.10.136<br /></td>
+	    <td class="download_android-version">v13.0</td>
+	    <td class="download_size">2.6 GB</td>
+            <td class="download_descrip"><p>1.10.709.1</p></td>
+
+ 					<td class="download_link"><a href="https://dl4.htc.com/RomCode/Source_and_Binaries/soodugls-5.10.136-g4062753f346d.tar.gz" class="white-button"><span><img src="../assets/img/search/download.png" style="margin-top: 6px;" /></span></a></td>
+				<div style="display:none"><div id="data"></div></div>
+	    <!--<td class="download_link"><a href="https://dl4.htc.com/RomCode/Source_and_Binaries/soodugls-5.10.136-g4062753f346d.tar.gz" class="white-button"><span><img src="../assets/img/search/download.png" style="margin-top: 6px;" /></span></a></td>-->
+        </tr>
+
+
+
+
+	
+
+
+
+
+	<tr class="dark">
+        
+
+	    <td class="download_date"><p>HTC U23 pro</p></td>
+	    <td class="download_carriers">hTC Asia<br /></td>
+	    <td class="download_regions">TW<br /></td>
+	    <td class="download_type">MR<br /></td>
+	    <td class="download_kernel">5.10.136<br /></td>
+	    <td class="download_android-version">v13.0</td>
+	    <td class="download_size">2.6 GB</td>
+            <td class="download_descrip"><p>1.08.709.2</p></td>
+
+ 					<td class="download_link"><a href="https://dl4.htc.com/RomCode/Source_and_Binaries/soodugls-5.10.136-ga4ad89992c7e.tar.gz" class="white-button"><span><img src="../assets/img/search/download.png" style="margin-top: 6px;" /></span></a></td>
+				<div style="display:none"><div id="data"></div></div>
+	    <!--<td class="download_link"><a href="https://dl4.htc.com/RomCode/Source_and_Binaries/soodugls-5.10.136-ga4ad89992c7e.tar.gz" class="white-button"><span><img src="../assets/img/search/download.png" style="margin-top: 6px;" /></span></a></td>-->
+        </tr>
+
+
+
+
+	
+
+
+
+
+	<tr class="light">
+        
+
+	    <td class="download_date"><p>HTC U23 pro</p></td>
+	    <td class="download_carriers">hTC Asia<br /></td>
+	    <td class="download_regions">TW<br /></td>
+	    <td class="download_type">CRC<br /></td>
+	    <td class="download_kernel">5.10.136<br /></td>
+	    <td class="download_android-version">v13.0</td>
+	    <td class="download_size">2.6 GB</td>
+            <td class="download_descrip"><p>1.01.709.1</p></td>
+
+ 					<td class="download_link"><a href="https://dl4.htc.com/RomCode/Source_and_Binaries/soodugls-5.10.136-g1c206754fa4d.tar.gz" class="white-button"><span><img src="../assets/img/search/download.png" style="margin-top: 6px;" /></span></a></td>
+				<div style="display:none"><div id="data"></div></div>
+	    <!--<td class="download_link"><a href="https://dl4.htc.com/RomCode/Source_and_Binaries/soodugls-5.10.136-g1c206754fa4d.tar.gz" class="white-button"><span><img src="../assets/img/search/download.png" style="margin-top: 6px;" /></span></a></td>-->
+        </tr>
+
+
+
+
+	
+
+
+
+
+	<tr class="dark">
+        
+
+	    <td class="download_date"><p>HTC U23</p></td>
+	    <td class="download_carriers">hTC Asia<br /></td>
+	    <td class="download_regions">TW<br /></td>
+	    <td class="download_type">MR<br /></td>
+	    <td class="download_kernel">5.10.198<br /></td>
+	    <td class="download_android-version">v13.0</td>
+	    <td class="download_size">2.6 GB</td>
+            <td class="download_descrip"><p>1.17.709.2</p></td>
+
+ 					<td class="download_link"><a href="https://dl4.htc.com/RomCode/Source_and_Binaries/twrdugls-5.10.198-gf446fd07f0aa.tar.gz" class="white-button"><span><img src="../assets/img/search/download.png" style="margin-top: 6px;" /></span></a></td>
+				<div style="display:none"><div id="data"></div></div>
+	    <!--<td class="download_link"><a href="https://dl4.htc.com/RomCode/Source_and_Binaries/twrdugls-5.10.198-gf446fd07f0aa.tar.gz" class="white-button"><span><img src="../assets/img/search/download.png" style="margin-top: 6px;" /></span></a></td>-->
+        </tr>
+
+
+
+
+	
+
+
+
+
+	<tr class="light">
+        
+
+	    <td class="download_date"><p>HTC U23</p></td>
+	    <td class="download_carriers">hTC Asia<br /></td>
+	    <td class="download_regions">TW<br /></td>
+	    <td class="download_type">MR<br /></td>
+	    <td class="download_kernel">5.10.198<br /></td>
+	    <td class="download_android-version">v13.0</td>
+	    <td class="download_size">2.6 GB</td>
+            <td class="download_descrip"><p>1.14.709.2</p></td>
+
+ 					<td class="download_link"><a href="https://dl4.htc.com/RomCode/Source_and_Binaries/twrdugls-5.10.198-g4062753f346d.tar.gz" class="white-button"><span><img src="../assets/img/search/download.png" style="margin-top: 6px;" /></span></a></td>
+				<div style="display:none"><div id="data"></div></div>
+	    <!--<td class="download_link"><a href="https://dl4.htc.com/RomCode/Source_and_Binaries/twrdugls-5.10.198-g4062753f346d.tar.gz" class="white-button"><span><img src="../assets/img/search/download.png" style="margin-top: 6px;" /></span></a></td>-->
+        </tr>
+
+
+
+
+	
+
+
+
+
+    </tbody>
+    <tfoot>
+	<tr>
+	<td colspan="9">
+        <div class="Paginator">
+<!--	 {abp_pagination_html} -->
+        </div>
+    </td></tr>
+    </tfoot>
+
+</table> 
+</div> <!-- id="downloads-results" -->
+
+
+
+<div class="clear"></div>
+    </div>
+  </div>
+
+
+
+
+    	<div class="clear"></div>
+    </div>
+  </div>
+
+  <div id="footer_container">
+    <div id="footer">
+    	<a href="http://www.htc.com/" id="footer_logo" style="background: none"><img src="../assets/img/htc-logo-footer.svg" style="width:67px; height:37px"/></a>
+	    <div class="left">
+		    Copyright &copy; 2026 HTC Corporation. All rights reserved.
+		    <ul>
+		      <li><a href="../terms.html">Terms of Use</a></li>
+		      
+		      <li><a href="https://www.htc.com/us/terms/privacy/">Privacy Policy</a></li>
+		      <li><a href="../about.html">About HTCdev</a></li>
+		      
+		    </ul>
+	    </div>
+    	<div class="right" id="footer_twitter">
+	      <a href="http://www.twitter.com/htcdev">Follow Us</a>
+	</div>  
+
+    	<div class="clear"></div>
+     </div>
+   </div>
+
+
+<div id="eol-notice" style="position:fixed;top:0;left:0;right:0;z-index:99999;background:#c8102e;color:#fff;text-align:center;font-size:15px;line-height:1.5;padding:10px 16px;box-shadow:0 2px 6px rgba(0,0,0,.3);">
+  <strong>Service Termination Notice:</strong> HTCdev will cease operations on December 31, 2026. Thank you for your continued support! If you have any questions, please contact <a href="https://www.htc.com/us/support/" target="_blank" style="color:#fff;text-decoration:underline;">Customer Support</a>.
+</div>
+<script>(function(){var h=document.getElementById('eol-notice').offsetHeight;document.body.style.paddingTop=h+'px';var c=document.getElementById('container');if(c&&getComputedStyle(c).position==='static'){c.style.position='relative';}})();</script>
+
+ 
+<script type="text/javascript" src="../assets/js/libs/jquery-1.6.2.min.js"></script>
+<script type="text/javascript" src="../assets/js/libs/jquery-ui-1.8.16.min.js"></script>
+<script type="text/javascript" src="../assets/js/htc.global.js"></script>
+<script type="text/javascript" src="../assets/js/plugins/jquery.fi.ui.button.js"></script>
+<script type="text/javascript" src="../assets/js/plugins/jquery.fi.checkbox.js"></script>
+<script type="text/javascript" src="../assets/js/plugins/jquery.fi.paginate-dropdown.js"></script>
+<script type="text/javascript" src="../assets/js/plugins/jquery.fi.validate.js"></script>
+<script type="text/javascript" src="../assets/js/plugins/jquery.fi.placeholder.js"></script>
+<script type="text/javascript" src="../assets/js/plugins/jquery.cycle.lite.mod.js"></script>
+<script type="text/javascript" src="../assets/js/fancybox/jquery.fancybox-1.3.4.js"></script>
+<script type="text/javascript" src="../assets/js/jquery.form.js"></script>
+<script type="text/javascript" src="../assets/js/plugins/jquery.ui.selectmenu.js"></script>
+<script type="text/javascript" src="../assets/js/plugins/downloads.js"></script>
+<script type="text/javascript" src="../assets/js/plugins/customInput.jquery.js"></script>
+
+<script type="text/javascript">
+
+/**
+ * HTC Developer Center
+ * 
+ * 
+ * @author Andreas Zecher (Fantasy Interactive)
+ * @version 0.1
+ * 
+ * @uses js/jquery-1.5.js
+ * @uses js/plugins/jquery.fi.ui.button.js
+ * @uses js/plugins/jquery.fi.checkbox.js
+ * @uses js/plugins/jquery.cycle.lite.js
+ * 
+ * @method
+ * init()
+ * - Initializes the component 
+ * 
+ */
+
+
+$(function() {
+  
+    // Style checkboxes  
+
+    $('input[type="checkbox"]:not(.nostyle)').checkbox();
+    
+    // Style buttons
+    
+    $('#user_login').button({
+        buttonClass: "green-button-small"
+    });
+    
+    $('.large_form input[type="submit"]').button({
+        buttonClass: "green-button-big"
+    });
+    
+    $('#bootloader_accept_terms_submit').button({
+        buttonClass: "green-button"
+    });
+	
+    // Handle default values and focus state for input fields and textareas
+
+	$('.large_form input, #feedback_form textarea, #bootloader_form textarea, .small_form input, #nav form input, .compact_form input' ).placeholder();
+
+      $('#registration_form').validate(); 
+$('#legal-terms').validate();
+   
+/*    // Show success popup in large forms
+        
+    $('#feedback_form, #login_form, #user_tool_bar, #bootloader_form, #bootloader_accept_terms').validate(  );    
+	
+	$('.trigger-modal').live('click', function(e) {
+		e.preventDefault();
+		$(this).modal();
+	});
+	
+    $('#feedback_form, #registration_form, #bootloader_form').submit( function(e) {
+      e.preventDefault();
+      $('#feedback_form, #registration_form').confirmationPopup();            
+    });
+*/
+              
+// Handle thumbnail navigation in homepage marquee
+    $('#homepage_marquee_nav li').click(function(e) {
+      e.preventDefault();
+ if(!$(this).hasClass('active')) {
+      $('.homepage_marquee').fadeOut(200);
+     var classname = $(this).attr('class');
+     $('.homepage_marquee.' + classname).delay(200).fadeIn(200); 
+     $(this).siblings().removeClass('active');    
+     $(this).addClass('active');
+}
+    });   
+
+ 
+    // Handle cycling of events panel
+    
+    $('.events').cycle({ 
+        fx:    'fade', 
+        timeout: 6000,
+        speed:  900,
+        sync:   0,
+        pause:  0
+     });
+    
+     // Style country select dropdown in user registration form
+
+     $('#registration_country').paginateDropDown();
+
+     $('#registration_email').bind('change', function(e) {
+       var disposable_email_error_div = $('#disposable-email-error');
+       var email_field = $('#registration_email');
+       var current_email_value = $.trim(email_field.val());
+       if(current_email_value) {
+         $.ajax({
+           url: '/_register_email_check.php',
+           type: 'POST',
+           data: 'email=' + current_email_value,
+           dataType: 'json',
+           success: function(data, statusCode, xhr) {
+             if(data.success) {
+               email_field.addClass('valid');
+               email_field.removeClass('invalid');
+               disposable_email_error_div.text('');
+             } else {
+               email_field.addClass('invalid');
+               email_field.removeClass('valid');
+               disposable_email_error_div.text('Sorry, email addresses from that domain are not allowed.');
+             }
+           },
+           error: function() {
+             disposable_email_error_div.text('An error occured. Please try again.');
+           }
+         });
+       }
+     });
+});
+
+</script>
+
+<script type="text/javascript">
+ 
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-8738086-4']);
+  _gaq.push(['_setDomainName', 'none']);
+  _gaq.push(['_setAllowLinker', true]);
+  _gaq.push(['_trackPageview']);
+ 
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+ 
+</script>
+
+
+<script type="text/javascript">
+	jQuery(document).ready(function() {
+	$("a#license-form").fancybox(
+		{
+		'width'		: 525,
+		'height'	: 525,
+		'padding'	: 0,
+		'type'		:'iframe',
+		'scrolling'	:'auto',
+		'hideOnOverlayClick': true
+		}
+	);	
+	});
+
+</script>
+
+</body>
+</html>

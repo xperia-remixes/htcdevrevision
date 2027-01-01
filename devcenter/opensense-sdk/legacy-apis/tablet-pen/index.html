@@ -1,0 +1,625 @@
+
+
+
+<!DOCTYPE html> 
+<html lang="en">
+
+<head>
+<style id="antiClickjack">body{display:none !important;}</style>
+
+<script type="text/javascript">
+   if (self === top) {
+       var antiClickjack = document.getElementById("antiClickjack");
+       antiClickjack.parentNode.removeChild(antiClickjack);
+   } else {
+       top.location = self.location;
+   }
+</script>
+
+	<title>
+
+	HTCdev - OpenSense SDK |
+
+
+Legacy APIs
+
+
+		</title>
+
+	<meta charset="UTF-8">
+<meta name="referrer" content="always">
+<link rel="shortcut icon" href="../../../../favicon.ico" type="image/x-icon" />
+	
+
+
+<link rel="stylesheet" href="../../../../assets/css/global/reset.css">
+<link rel="stylesheet" href="../../../../assets/css/global/htc.gui.css">
+<link rel="stylesheet" href="../../../../assets/css/htc.developer.style.css">
+<link rel="stylesheet" href="../../../../assets/css/htc.developer.gbc.style.css">
+<link rel="stylesheet" href="../../../../assets/css/htc.developer.gui-en.css">
+<link rel="stylesheet" href="../../../../assets/js/fancybox/jquery.fancybox-1.3.4.css">
+<!--[if IE 7]> <link rel="stylesheet" type="text/css" href="../../../../assets/css/global/ie7.css" /> <![endif]-->
+<!--[if IE 8]> <link rel="stylesheet" type="text/css" href="../../../../assets/css/global/ie8.css" /> <![endif]--> 
+
+</head>
+
+<body class="en
+
+
+">
+
+  <div id="container">
+    <div id="nav">
+      <h1><a href="../../../../index.html"><span>HTCdev</span></a></h1>
+      <ul>
+        <li><a href="../../../../devcenter.html" id="nav_dev_center"><span>Developer Center</span></a></li>
+        <li><a href="../../../../resources.html" id="nav_quick_start"><span>Resources</span></a></li>
+      </ul>
+      <form id="user_tool_bar" method="post" action="../../../../index.html"  >
+<div class='hiddenFields'>
+<input type="hidden" name="XID" value="db3ba56a15750e979c9a087df789d30ab113e2ff" />
+<input type="hidden" name="ACT" value="9" />
+<input type="hidden" name="RET" value="index.html" />
+<input type="hidden" name="site_id" value="1" />
+</div>
+
+
+       <a href="../../../../register/index.html" id="user_register" name="user_register">Register</a>
+	<input type="text" id="user_email" name="username" placeholder="Username" ><input type="password" id="user_password" name="password" placeholder="Password" class="login-password">
+	<input type="submit" id="user_login" value="Login">
+      </form>
+    </div>
+
+    <div id="main">
+
+
+  
+      <div id="content_header">
+
+        <h2>Legacy APIs</h2>
+
+
+
+	
+
+      </div>
+  
+      
+      <div id="content_divider"></div>      
+      <div id="content_container">
+
+
+
+	
+        <div id="side_navigation_container">
+          <div id="side_navigation_border_top"></div>
+            <div id="side_navigation">
+
+<ul class="topnav">
+<!-- <li id="no-children"><a href="https://www.htcdev.com/devcenter/opensense-sdk">OpenSense SDK</a></li> -->
+
+<li class="current"
+ id="no-children">
+<a href="../../../opensense-sdk.1.html"
+
+
+>HTC OpenSense Overview</a>
+</li>
+
+
+<li class="current"
+>
+<a href="../../htc-dual-lens-api.html"
+
+
+>HTC Dual Lens SDK</a>
+
+
+<ul class="subnav">
+
+<li>
+<a href="../../htc-dual-lens-api/sdk-overview-sample-code/index.html"
+
+
+>Overview + Sample Code</a>
+
+</li>
+</ul><!-- End of level2 closing tags -->
+</li>
+
+
+<li class="current"
+>
+<a href="../../bluetooth-smart.html"
+
+
+>Bluetooth Low Energy</a>
+
+
+<ul class="subnav">
+
+<li>
+<a href="../../bluetooth-smart/htc-fetch/index.html"
+
+ class="updated"
+>HTC Fetch</a>
+
+</li>
+
+
+
+<li>
+<a href="../../bluetooth-smart/htc-ble-api-and-4.3/index.html"
+
+
+>HTC BLE API and 4.3</a>
+
+</li>
+
+
+
+<li>
+<a href="../../bluetooth-smart/ble-additional-samples/index.html"
+
+
+>HTC BLE API Samples</a>
+
+</li>
+
+
+
+<li>
+<a href="../../bluetooth-smart/ble-faq/index.html"
+
+
+>BLE FAQ</a>
+
+</li>
+</ul><!-- End of level2 closing tags -->
+</li>
+
+
+<li class="current"
+>
+<a href="../../legacy-apis.html"
+
+
+>Legacy APIs</a>
+
+
+<ul class="subnav">
+
+<li>
+<a href="../htc-ir-api/index.html"
+
+
+>HTC IR API</a>
+
+</li>
+
+
+
+<li>
+<a href="../stereoscopic-3d/index.html"
+
+
+>Stereoscopic 3D</a>
+
+</li>
+
+
+
+<li class="subcurrent">
+<a href="index.html"
+
+
+>HTC Scribe</a>
+
+</li>
+
+
+
+<li>
+<a href="../lock-screen/index.html"
+
+
+>Lock Screen</a>
+
+</li>
+
+
+
+<li>
+<a href="../common-controls/index.html"
+
+
+>Common Controls</a>
+
+</li>
+
+
+
+<li>
+<a href="../sound-enhancer/index.html"
+
+
+>Sound Enhancer</a>
+
+</li>
+
+
+
+<li>
+<a href="../media-link-hd/index.html"
+
+
+>Media Link HD</a>
+
+</li>
+
+
+
+<li>
+<a href="../video-call/index.html"
+
+
+>Video Call</a>
+
+</li>
+
+
+
+<li>
+<a href="../api-reference/index.html"
+
+
+>API Reference</a>
+
+</li>
+
+
+
+<li>
+<a href="../release-notes/index.html"
+
+
+>Release Notes</a>
+
+</li>
+</ul><!-- End of level2 closing tags -->
+</li>
+
+
+</ul>
+
+
+
+            </div>
+          <div id="side_navigation_border_bottom"></div>
+        </div>
+
+
+
+
+        <div id="content_article" class="wider">
+
+
+      
+        <img src="../../../../images/uploads/bootloader/tabletpen_icon.png" alt="" height="152" width="250" style="margin: 0 0 20px 0;" alt="image" />
+
+<h2>HTC Scribe Pen API Overview</h2>
+
+<p>The HTC Scribe Pen API consists of a rich framework for creating drawing applications using HTC tablets that provide HTC Scribe technology, such as the HTC Flyer, HTC EVO View and the HTC Jetstream.  As illustrated by the preloaded native pen applications such as the notepad application, this framework provides the ability to interact with the pen's buttons and provides the pen controls, settings and properties that are available to the native applications, for example, the pen menu and features such as the ability to provide history and undo.</p>
+
+<p><i><b>Note:</b> the HTC Scribe Pen API targets Android 3.1 (HoneyComb - API Level 12) and above only - except where noted below for the low level api only where a compatibility example is provided. ICS (Android 4.0) support is forthcoming and will only effect the low level api but existing api will continue to be supported in parallel (more information below).</i></p>
+
+<h3>API Packages</h3>
+
+<p>The following packages comprise the Pen API portion of the Open Sense SDK</p>
+
+<ul>
+<li><span class="code">com.htc.painting.engine</span></li>
+<li><span class="code">com.htc.painting.engine.render</span></li>
+<li><span class="code">com.htc.painting.engine.stroke</span></li>
+<li><span class="code">com.htc.painting.penmenu</span></li>
+<li><span class="code">com.htc.painting.tool.pen</span></li>
+<li><span class="code">com.htc.pen</span></li>
+</ul>
+
+<p>The <strong><em>com.htc.painting.engine</em></strong> package and its subpackages handle all aspects of the drawing stroke events and properties such as handling the painting view and associated view port.</p>
+
+<p>The <strong><em>com.htc.painting.penmenu</em></strong> package provides the UI widget for selecting pen settings for drawing on a painting view and to execute functions such as undo, redo, clear.</p>
+
+<p>The <strong><em>com.htc.painting.tool.pen</em></strong> package handles all the core pen properties and associated utilities.</p>
+
+<p>The <strong><em>com.htc.pen</em></strong> package provides the low level support for handling pen events.</p>
+
+<img src="../../../../images/uploads/penoverview.png" alt="" width="600" alt="image" />
+
+<p>The following chart illustrated the various options available when using the OpenSense SDK vs rolling your own code and the combinations available.</p>
+
+<img src="../../../../images/uploads/penapichoices.png" alt="" width="600" alt="image" />
+
+<p>Beginning with Android 4.0 (ICS = Ice Cream Sandwich), there is low level pen api provided by the Android platform, specifically using the MotionEvent class. The HTC low level pen API, provided in the PenEvent class similarly uses the MotionEvent class and will be replaced by the standard Android Pen API. Since the rest of the framework is built on top of the low level api as shown in the overview above, the majority of the Pen framework will not be affected. Support for HTC's low level API provided in PenEvent will continue giving developers the option of both APIs. </p>
+
+<p><strong><em>The SDK includes the following example code projects to help you familiarize yourself with the Pen API portion of the SDK:</em></strong></p>
+
+<h3>HelloPen sample<h3>
+<p> The basic "hello world" application illustrating a basic drawing application. </p>
+<img src="../../../../images/uploads/hellopen.png" width="600" alt="" alt="image" />
+
+
+<h3>PenMenu example</h3>
+
+<p>This example project illustrates a drawing application that can bring up and hide the PenMenu UI control and how to interact with the PenMenu to select pen properties.</p>
+
+<img src="../../../../images/uploads/PenMenuDemo.png" alt="" width="600" alt="image" />
+
+<h3>PaintScrollingView example</h3>
+
+<p>This example is a drawing application that illustrates the ability to create a scrollable view surface for drawing beyond the visible area as well as how to interact with custom controls instead of the PenMenu for selecting pen properties.</p>
+
+<img src="../../../../images/uploads/penscrollpainting.png" alt="" width="600" style="border: 0;" alt="image" />
+
+<h3>PenEvent example</h3>
+
+<p>This example illustrates how to use the low level access to the pen functionality, namely the PenEvent class.  PenEvents are handled similarly to standard MotionEvents, both of which are handled in the onTouch method for the specific surface view that will handle pen events.</p>
+
+<p>This example is provided for those who do not require the full framework as illustrated by the previous two examples which is the preferred way to use the pen APIs for all drawing applications.  This example is a simple drawing application that shows how to access the pen's buttons and basic PenEvent actions and also illustrates how to handle both touch and pen events in the same drawing view.</p>
+
+<p>Examples where only the low level access to the PenEvent API are applications that do not need to draw or already have drawing functionality. For example porting existing applications such as photo editing applications or applications that only need basic access to pen input for custom applications.</p>
+
+<img src="../../../../images/uploads/PenEventDemo.png" width="600" alt="image" />
+
+<h3>PenEventCompatibility example</h3>
+
+<p>This example provides the same functionality as the previous PenEvent example with the exception that with the provided compatibility jar library it is a modification of the previous example which works only on Android 3.x (Honeycomb) and above to accommodate also running on Android 2.3 (Gingerbread) devices (note: most tablet devices on 3.x have already updated to 3.x)  to bring applications to market targeting devices that have yet to be updated to Android 3.x (Honeycomb).   Note: currently this compatibility example also adds fallback support for non pen scribe devices such as the emulator (i.e. to simulate a pen in the emulator, use the standard touch input and a specific modifier key to differentiate from standard touch events - see Sample Code section for specific key support provided). </p>
+
+<h3>SingleAPKDemo example</h3>
+
+<p>This example demonstrates how to provide pen api functionality for pen enabled devices as well as support for non-pen enabled devices using the same codebase and providing only one (a single) apk application file. </p>
+
+<img src="../../../../images/uploads/SingleAPKDemo.png" alt="" width="600" style="border: 0;" alt="image" />
+
+<p><em>Note: For more detailed information of the sample code projects see the Sample Code section.</em></p>
+        
+  
+
+
+        </div>
+
+
+      </div>
+
+
+
+    	<div class="clear"></div>
+    </div>
+  </div>
+
+  <div id="footer_container">
+    <div id="footer">
+    	<a href="http://www.htc.com/" id="footer_logo" style="background: none"><img src="../../../../assets/img/htc-logo-footer.svg" style="width:67px; height:37px"/></a>
+	    <div class="left">
+		    Copyright &copy; 2026 HTC Corporation. All rights reserved.
+		    <ul>
+		      <li><a href="../../../../terms.html">Terms of Use</a></li>
+		      
+		      <li><a href="https://www.htc.com/us/terms/privacy/">Privacy Policy</a></li>
+		      <li><a href="../../../../about.html">About HTCdev</a></li>
+		      
+		    </ul>
+	    </div>
+    	<div class="right" id="footer_twitter">
+	      <a href="http://www.twitter.com/htcdev">Follow Us</a>
+	</div>  
+
+    	<div class="clear"></div>
+     </div>
+   </div>
+
+
+<div id="eol-notice" style="position:fixed;top:0;left:0;right:0;z-index:99999;background:#c8102e;color:#fff;text-align:center;font-size:15px;line-height:1.5;padding:10px 16px;box-shadow:0 2px 6px rgba(0,0,0,.3);">
+  <strong>Service Termination Notice:</strong> HTCdev will cease operations on December 31, 2026. Thank you for your continued support! If you have any questions, please contact <a href="https://www.htc.com/us/support/" target="_blank" style="color:#fff;text-decoration:underline;">Customer Support</a>.
+</div>
+<script>(function(){var h=document.getElementById('eol-notice').offsetHeight;document.body.style.paddingTop=h+'px';var c=document.getElementById('container');if(c&&getComputedStyle(c).position==='static'){c.style.position='relative';}})();</script>
+
+    
+<script type="text/javascript" src="../../../../assets/js/libs/jquery-1.5.2.min.js"></script>
+<script type="text/javascript" src="../../../../assets/js/htc.global.js"></script>
+<script type="text/javascript" src="../../../../assets/js/plugins/jquery.fi.ui.button.js"></script>
+<script type="text/javascript" src="../../../../assets/js/plugins/jquery.fi.checkbox.js"></script>
+<script type="text/javascript" src="../../../../assets/js/plugins/jquery.fi.paginate-dropdown.js"></script>
+<script type="text/javascript" src="../../../../assets/js/plugins/jquery.fi.validate.js"></script>
+<script type="text/javascript" src="../../../../assets/js/plugins/jquery.fi.placeholder.js"></script>
+<script type="text/javascript" src="../../../../assets/js/plugins/jquery.cycle.lite.mod.js"></script>
+<script type="text/javascript" src="../../../../assets/js/fancybox/jquery.fancybox-1.3.4.pack.js"></script>
+
+<script type="text/javascript">
+
+/**
+ * HTC Developer Center
+ * 
+ * 
+ * @author Andreas Zecher (Fantasy Interactive)
+ * @version 0.1
+ * 
+ * @uses js/jquery-1.5.js
+ * @uses js/plugins/jquery.fi.ui.button.js
+ * @uses js/plugins/jquery.fi.checkbox.js
+ * @uses js/plugins/jquery.cycle.lite.js
+ * 
+ * @method
+ * init()
+ * - Initializes the component 
+ * 
+ */
+
+
+$(function() {
+  
+    // Style checkboxes  
+
+    $('input[type="checkbox"]:not(.nostyle)').checkbox();
+    
+    // Style buttons
+    
+    $('#user_login').button({
+        buttonClass: "green-button-small"
+    });
+    
+    $('.large_form input[type="submit"]').button({
+        buttonClass: "green-button-big"
+    });
+    
+    $('#bootloader_accept_terms_submit').button({
+        buttonClass: "green-button"
+    });
+	
+    // Handle default values and focus state for input fields and textareas
+
+	$('.large_form input, #feedback_form textarea, #bootloader_form textarea, .small_form input, #nav form input, .compact_form input' ).placeholder();
+
+      $('#registration_form').validate(); 
+$('#legal-terms').validate();
+   
+/*    // Show success popup in large forms
+        
+    $('#feedback_form, #login_form, #user_tool_bar, #bootloader_form, #bootloader_accept_terms').validate(  );    
+	
+	$('.trigger-modal').live('click', function(e) {
+		e.preventDefault();
+		$(this).modal();
+	});
+	
+    $('#feedback_form, #registration_form, #bootloader_form').submit( function(e) {
+      e.preventDefault();
+      $('#feedback_form, #registration_form').confirmationPopup();            
+    });
+*/
+              
+// Handle thumbnail navigation in homepage marquee
+    $('#homepage_marquee_nav li').click(function(e) {
+      e.preventDefault();
+ if(!$(this).hasClass('active')) {
+      $('.homepage_marquee').fadeOut(200);
+     var classname = $(this).attr('class');
+     $('.homepage_marquee.' + classname).delay(200).fadeIn(200); 
+     $(this).siblings().removeClass('active');    
+     $(this).addClass('active');
+}
+    });   
+
+ 
+    // Handle cycling of events panel
+    
+    $('.events').cycle({ 
+        fx:    'fade', 
+        timeout: 6000,
+        speed:  900,
+        sync:   0,
+        pause:  0
+     });
+    
+     // Style country select dropdown in user registration form
+
+     $('#registration_country').paginateDropDown();
+
+     $('#registration_email').bind('change', function(e) {
+       var disposable_email_error_div = $('#disposable-email-error');
+       var email_field = $('#registration_email');
+       var current_email_value = $.trim(email_field.val());
+       if(current_email_value) {
+         $.ajax({
+           url: '/_register_email_check.php',
+           type: 'POST',
+           data: 'email=' + current_email_value,
+           dataType: 'json',
+           success: function(data, statusCode, xhr) {
+             if(data.success) {
+               email_field.addClass('valid');
+               email_field.removeClass('invalid');
+               disposable_email_error_div.text('');
+             } else {
+               email_field.addClass('invalid');
+               email_field.removeClass('valid');
+               disposable_email_error_div.text('Sorry, email addresses from that domain are not allowed.');
+             }
+           },
+           error: function() {
+             disposable_email_error_div.text('An error occured. Please try again.');
+           }
+         });
+       }
+     });
+});
+
+</script>
+
+<script type="text/javascript">
+ 
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-8738086-4']);
+  _gaq.push(['_setDomainName', 'none']);
+  _gaq.push(['_setAllowLinker', true]);
+  _gaq.push(['_trackPageview']);
+ 
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+ 
+</script>
+
+<script>
+    $(document).ready(function(){  
+
+		$("a[href^='http://www.htcdev.com']")
+   .each(function()
+   { 
+      this.href = this.href.replace(/^http:\/\/www\.htcdev\.com\/devcenter\/opensense-sdk\/\?/, 
+         "http://www.htcdev.com/devcenter/opensense-sdk");
+   });
+
+$(".topnav > li > .subnav").each(function(){ if($(this).children().length > 0) { $('<span class="none"></span>').insertBefore($(this)); } else { $(this).parent().attr('id', 'no-children'); }});        
+//$('<span class="none"></span>').insertBefore('ul.subnav');
+
+		$("ul.topnav li.current span.none").removeClass('none').addClass('subhover');
+
+		$("ul.topnav li span").click(function() {
+			var $this = $(this);
+			if ($this.hasClass("none")) {
+				// already been clicked once, hide it
+				$this.parent().find("ul.subnav").slideDown('fast').show();
+				$this.removeClass("none").addClass("subhover");
+			}
+			else {
+				// first time this is clicked, mark it
+				$this.parent().find("ul.subnav").slideUp('fast');
+				$this.removeClass("subhover").addClass("none");
+			}
+		});
+
+    });
+</script>
+
+<script>
+function getParameterByName(name) {
+    var match = RegExp('[?&]' + name + '=([^&]*)').exec(window.location.search);
+    return match && decodeURIComponent(match[1].replace(/\+/g, ' '));
+}
+
+var packageUrl = getParameterByName('package');
+if(packageUrl && $("#api")){
+  $("#api").attr("src", packageUrl);
+}
+
+</script>
+
+<script type="text/javascript" src="../../../../assets/js/menu.js"></script>
+
+</body>
+</html>
+
+	
