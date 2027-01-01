@@ -6,12 +6,18 @@
 # The 14th linked file, ocluhljapan-4.4.192-perf+.tar.gz, is no longer served: dl4.htc.com
 # redirects it to www.htc.com (also with a Range header and with %2B), so it cannot be saved.
 #
+# Usage: bash tools/download-htc-kernel-sources.sh [OUTPUT_DIR]
+# OUTPUT_DIR defaults to <repo>/kernels, which is in .gitignore so downloads do not dirty
+# the Git working tree. Pass another folder to store the files elsewhere.
+#
 # Note: dl4.htc.com sends a plain GET to www.htc.com. It returns the real file only when the
 # request has a Range header, so every request below sends one (-r 0- for a new file,
 # -C - for a partial file). Each finished file must pass gzip -t before it gets its final name.
-cd "$(dirname "$0")" || exit 1
-DEST="dl4.htc.com/RomCode/Source_and_Binaries"
-mkdir -p "$DEST"
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)" || exit 1
+OUT_DIR="${1:-$SCRIPT_DIR/../kernels}"
+mkdir -p "$OUT_DIR" || exit 1
+DEST="$OUT_DIR/RomCode/Source_and_Binaries"
+mkdir -p "$DEST" || exit 1
 cd "$DEST" || exit 1
 BASE="https://dl4.htc.com/RomCode/Source_and_Binaries"
 

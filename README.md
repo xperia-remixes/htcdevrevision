@@ -30,7 +30,7 @@ It is an **unofficial fan archive for historical and educational purposes only**
 
 ## What is in this repository
 
-- **254 HTML pages** and **482 mirrored site files** (about **36 MB**), including:
+- **254 HTML pages** and **483 mirrored site files** (about **36 MB**), including:
   - the home page, About, Developer Center, Resources, Events, Terms, My Apps, and Register pages;
   - Bootloader unlock pages and instructions;
   - Dev Center pages, downloads list, OpenSense SDK pages, and Android API reference docs;
@@ -39,7 +39,7 @@ It is an **unofficial fan archive for historical and educational purposes only**
 - A `tools/` folder with the Wget mirror log and a helper script for the large kernel source tarballs.
 - GitHub Pages files: `index.html` is the entry page and `.nojekyll` keeps GitHub from processing the site with Jekyll.
 
-All links inside the saved pages were changed to relative paths so that they work in this copy. The site was built with server-rendered HTML, so the pages do not need a server to show their content.
+Local links and form actions inside the saved pages use relative paths so that they work in this copy. The original site used server-rendered HTML, so the pages do not need a server to show their content.
 
 ### Run it locally
 
@@ -55,19 +55,19 @@ Then open `http://127.0.0.1:8000/`.
 
 **GitHub Pages is a static host. It cannot run a server. All server-side features of the original site are broken in this archive.**
 
-The following features do **not** work here:
+Saved forms can be viewed, but their actions now point to local files, so no form data is sent to HTC. The following features do **not** work here:
 
 - **Login, registration, logout, and password reset.** Account creation and account pages need HTC's old backend, which no longer exists. Forms show the saved markup only.
 - **Bootloader unlock and legal agreement flows.** Buttons that submit a form (POST requests) do nothing. The unlock instructions and disclaimer pages are saved, but the real process cannot run.
-- **Device support checks, downloads filter submission, and other forms.** They can be viewed, but submitting them does not work. No data is sent.
+- **Device support checks, downloads filter submission, and other forms.** They can be viewed, but submitting them does not work.
 - **Search and other dynamic features.** Anything that needed PHP, a database, or a live session is unavailable.
 - **Kernel source downloads from HTC's file server.** The download buttons on the Downloads page point to `dl4.htc.com`. That server is external and may stop working at any time. The 13 large kernel source tarballs (about **33 GB** total) are **not hosted in this repository** because GitHub blocks files over 100 MB and limits repository and Pages size. You can try to fetch them with:
   ```bash
   bash tools/download-htc-kernel-sources.sh
   ```
-  The script saves files under `tools/dl4.htc.com/RomCode/Source_and_Binaries/`.
+  By default, the script saves files under `kernels/RomCode/Source_and_Binaries/`, which is ignored by Git. To save them somewhere else, pass a folder: `bash tools/download-htc-kernel-sources.sh /path/to/folder`.
 - **One listed kernel tarball is missing.** `ocluhljapan-4.4.192-perf+.tar.gz` was already unavailable before the site closed: HTC's server redirects it to `www.htc.com`.
-- **Some original absolute links are dead.** A few links in the pages still point to `https://www.htcdev.com/...`. Their targets returned 403 or 404 even before the shutdown, or needed a login. These include admin-only paths, some old sprite/document URLs, and `/bootloader/process-legal` (which only accepted POST requests).
+- **Many API reference links are dead.** The API reference docs contain about **5,400 links** (73 unique URLs) that point to pages which were not captured before the shutdown. Most point to the API levels guide (`api-levels.html`), and the rest point to missing package and class pages, `android/null` entries, and a few guide pages. These links still use `https://www.htcdev.com/...` and do not work. All other local links and form actions in the archive use relative paths.
 - **Login-only pages** (for example, some `bootloader/unlock-instructions/` pages) show the saved "Please Log In" page because the original required an account.
 
 ## Copyright and disclaimer
